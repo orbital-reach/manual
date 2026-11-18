@@ -1,0 +1,101 @@
+# The manual's settings. Pages live in docs/; this file says how they are
+# put together into the website. Most edits never touch this file: the one
+# part you will change is `nav`, the menu on the left, when you add a page.
+
+[project]
+site_name = "Orbital Reach Robot Arm"
+site_description = "Operating and maintenance manual for the Orbital Reach robot arm exhibit"
+# Where the site lives, and the GitHub repo it is built from. Every push to
+# main rebuilds the site (.github/workflows/docs.yml).
+site_url = "https://orbital-reach.github.io/manual/"
+repo_url = "https://github.com/orbital-reach/manual"
+repo_name = "orbital-reach/manual"
+# The pencil button on each page opens that page in GitHub's editor.
+edit_uri = "edit/main/docs/"
+
+extra_css = ["stylesheets/extra.css"]
+
+# The menu on the left. Each section's first entry is its landing page.
+nav = [
+  { "Home" = "index.md" },
+  { "Operate" = [
+      "operate/index.md",
+      { "Start the day" = "operate/start-the-day.md" },
+  ] },
+  { "Fix & maintain" = [
+      "fix/index.md",
+      { "The arm is floppy" = "fix/arm-is-floppy.md" },
+  ] },
+  { "Teach" = [
+      "teach/index.md",
+      { "Mission: First Flight" = "teach/first-flight.md" },
+  ] },
+  { "Reproduce" = [
+      "reproduce/index.md",
+      { "Print a tag for a new object" = "reproduce/print-a-tag.md" },
+      { "Add a part's files" = "reproduce/add-a-part.md" },
+  ] },
+  { "Hardware" = "hardware/index.md" },
+  { "Software" = "software/index.md" },
+  { "Project records" = "records/index.md" },
+]
+
+[project.theme]
+language = "en"
+logo = "assets/logo.png"
+favicon = "assets/logo.png"
+features = [
+  "content.action.edit",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "search.highlight",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "indigo"
+accent = "light blue"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "indigo"
+accent = "light blue"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light mode"
+
+# The trailer has no internet: build a copy that opens straight from a
+# folder (offline), with every font and script it needs inside it (privacy
+# downloads them at build time instead of loading them from the web).
+[project.plugins.offline]
+[project.plugins.privacy]
+# Left out of the download: the video player (and the Google ad scripts it
+# pulls in after it), and the in-browser code runner. The manual uses
+# neither; videos, if any, will be plain files.
+assets_exclude = [
+  "cdn.plyr.io/*",
+  "unpkg.com/pyodide*",
+  "unpkg.com/ace-builds*",
+]
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}           # the coloured boxes: !!! warning, !!! tip ...
+attr_list = {}            # sizes and alignment on pictures
+md_in_html = {}           # picture grids
+def_list = {}
+toc.permalink = true
+pymdownx.details = {}     # boxes that fold open: ??? note
+pymdownx.keys = {}        # keyboard keys: ++w++
+pymdownx.superfences = {}
+pymdownx.tabbed.alternate_style = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"

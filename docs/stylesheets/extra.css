@@ -1,0 +1,52 @@
+/* Two boxes of our own, beside the built-in note/tip/warning ones:
+
+     !!! photo "Photo needed: ..."   a spot where a picture still has to go
+     !!! check "To check"            a draft's claims, for a person to confirm
+
+   Once a page is finished, neither should be left on it. */
+
+:root {
+  --md-admonition-icon--photo: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>');
+  --md-admonition-icon--check: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>');
+}
+
+.md-typeset .admonition.photo,
+.md-typeset details.photo {
+  background-color: rgba(156, 39, 176, 0.08);
+  border: 2px dashed rgba(156, 39, 176, 0.55);
+}
+.md-typeset .photo > .admonition-title::before,
+.md-typeset .photo > summary::before {
+  background-color: rgb(156, 39, 176);
+  -webkit-mask-image: var(--md-admonition-icon--photo);
+  mask-image: var(--md-admonition-icon--photo);
+}
+
+.md-typeset .admonition.check,
+.md-typeset details.check {
+  background-color: rgba(255, 145, 0, 0.10);
+}
+.md-typeset .check > .admonition-title::before,
+.md-typeset .check > summary::before {
+  background-color: rgb(255, 145, 0);
+  -webkit-mask-image: var(--md-admonition-icon--check);
+  mask-image: var(--md-admonition-icon--check);
+}
+
+/* The logo on the home page sits on a night sky, light mode or dark. */
+.hero {
+  background: #0b1026;
+  border-radius: 12px;
+  padding: 1.25rem;
+  text-align: center;
+}
+.hero img {
+  width: 100%;
+  max-width: 380px;
+}
+
+/* Mission pictures: a thin frame so dark images do not melt into dark mode. */
+.md-typeset img.framed {
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 6px;
+}
