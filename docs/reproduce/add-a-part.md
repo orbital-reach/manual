@@ -5,11 +5,14 @@ download page called
 [Parts files](https://github.com/orbital-reach/manual/releases/tag/parts).
 You can add to it from any web browser, with no software to install.
 
+The download page also lists two **Source code** files. GitHub adds those
+by itself; they hold this manual's own text, not any parts.
+
 **You need:** a free GitHub account, added to the **orbital-reach**
 organization. Ask one of its owners to add you.
 
 !!! check "To check: draft, not yet followed by anyone"
-    - [ ] Create the Parts files download page (tag `parts`), so the links
+    - [x] Create the Parts files download page (tag `parts`), so the links
           on this page work
     - [ ] Follow the steps once, start to finish, and fix anything that
           differs
