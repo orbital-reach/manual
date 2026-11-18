@@ -21,6 +21,27 @@ file. Stop it with Ctrl+C.
 That writes `site/`, a folder that opens with no internet: double-click
 `site/index.html`. This is the copy for the station computer.
 
+## Put it on the station computer
+
+The trailer has no internet, so the station computer keeps its own copy,
+opened from a **Manual** icon on its desktop. Once, while that computer has
+internet:
+
+```bash
+git clone https://github.com/orbital-reach/manual.git ~/arm_manual
+~/arm_manual/scripts/install-offline.sh
+```
+
+That builds the copy and installs the icon. To bring the copy up to date
+later (needs internet for the pull):
+
+```bash
+cd ~/arm_manual && git pull && scripts/install-offline.sh --build
+```
+
+Keep the folder out of hidden folders (names starting with a dot): Firefox
+cannot open pages there, and the script refuses.
+
 ## Publish it
 
 The website is <https://orbital-reach.github.io/manual/>. Push to `main`
