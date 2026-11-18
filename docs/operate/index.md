@@ -4,9 +4,11 @@ Everything you need to run a session, in the order you will need it.
 
 | Page | When |
 |---|---|
+| [Find your way around the screens](the-screens.md) | Read once, before your first session |
 | [Start the day](start-the-day.md) | Before the students arrive |
-| *Run a mission* | *coming* |
-| *The controls: gamepad, control panel and keyboard* | *coming* |
-| *Assisted mode* | *coming* |
+| [The real arm and the arm on the screen](real-arm-and-screen-arm.md) | Before your first session |
+| [Control the arm](control-the-arm.md) | Before your first session, and to show students |
+| [Run a mission](run-a-mission.md) | During a session |
+| [End the day](end-the-day.md) | After the last group |
+| [The station PIN](the-pin.md) | When the station asks for it |
 | *Block coding* | *coming* |
-| *End the day: shutting down* | *coming* |

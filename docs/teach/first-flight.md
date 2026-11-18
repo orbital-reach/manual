@@ -11,28 +11,33 @@ other.
 > the arm. You will move it forward, side to side and up and down, then
 > bring it safely home.*
 
-Then four steps, each with its own picture on the screen:
+Then four steps, each with its own picture on the screen. The controls are
+Manual mode's: see [Control the arm](../operate/control-the-arm.md).
+
+!!! warning "The steps on the screen name keyboard keys"
+    Each step says a key, like "(keyboard: W)". At the station the keyboard
+    does not move the arm: tell students to use the controls below instead.
 
 <div class="grid" markdown>
 
 <figure markdown>
 ![An arrow pointing forward](images/first-flight/forward.png){ .framed }
-<figcaption markdown="span">**1. Forward and back:** ++w++ and ++s++</figcaption>
+<figcaption markdown="span">**1. Forward and back:** the **Forward and back** slider</figcaption>
 </figure>
 
 <figure markdown>
 ![Arrows pointing left and right](images/first-flight/left-right.png){ .framed }
-<figcaption markdown="span">**2. Left and right:** ++a++ and ++d++</figcaption>
+<figcaption markdown="span">**2. Left and right:** **Local move**, left and right</figcaption>
 </figure>
 
 <figure markdown>
 ![Arrows pointing up and down](images/first-flight/up-down.png){ .framed }
-<figcaption markdown="span">**3. Up and down:** ++q++ and ++e++</figcaption>
+<figcaption markdown="span">**3. Up and down:** **Local move**, up and down</figcaption>
 </figure>
 
 <figure markdown>
 ![The home picture](images/first-flight/home.png){ .framed }
-<figcaption markdown="span">**4. Home:** ++h++, and the arm finds its own way back</figcaption>
+<figcaption markdown="span">**4. Home:** **ARM POSES**, then **GO HOME**, and the arm finds its own way back</figcaption>
 </figure>
 
 </div>
@@ -49,7 +54,7 @@ Then four steps, each with its own picture on the screen:
 - Before step 4, ask them to guess the path the arm will take home.
 
 !!! check "To check"
-    - [ ] Gamepad and control-panel names for each move, next to the keys
+    - [ ] The game controller and control panel for each move
     - [ ] How long a student usually takes
     - [ ] A photo of a student flying it (with permission), or of the
           screen during step 1

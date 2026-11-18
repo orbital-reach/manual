@@ -20,11 +20,22 @@ nav = [
   { "Home" = "index.md" },
   { "Operate" = [
       "operate/index.md",
+      { "Find your way around the screens" = "operate/the-screens.md" },
       { "Start the day" = "operate/start-the-day.md" },
+      { "The real arm and the arm on the screen" = "operate/real-arm-and-screen-arm.md" },
+      { "Control the arm" = "operate/control-the-arm.md" },
+      { "Run a mission" = "operate/run-a-mission.md" },
+      { "End the day" = "operate/end-the-day.md" },
+      { "The station PIN" = "operate/the-pin.md" },
   ] },
   { "Fix & maintain" = [
       "fix/index.md",
+      { "What the MISSION LOG says" = "fix/messages.md" },
+      { "The arm stopped" = "fix/arm-stopped.md" },
       { "The arm is floppy" = "fix/arm-is-floppy.md" },
+      { "The arm will not switch on" = "fix/arm-wont-switch-on.md" },
+      { "A camera shows no picture" = "fix/no-camera-picture.md" },
+      { "Restart the station" = "fix/restart-the-station.md" },
   ] },
   { "Teach" = [
       "teach/index.md",
