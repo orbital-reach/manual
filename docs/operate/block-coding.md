@@ -1,0 +1,110 @@
+# Block coding
+
+Students can drive the arm with a program made of blocks, the way Scratch
+works. The blocks are in **TurboWarp**, a Scratch editor that runs on the
+station computer without the internet. A block program only ever moves
+the **arm on the screen**, never the real arm.
+
+!!! check "To check: draft written by Claude from the station's code"
+    Nobody has yet followed this page on the station in the trailer. Before
+    teachers use it:
+
+    - [ ] Check TurboWarp is installed on the station computer (pressing
+          **BLOCK CODE** opens it; if it is missing, the station says so)
+    - [ ] Press **BLOCK CODE**, run the starter program with the green
+          flag, and stop it with the red stop sign
+    - [ ] Press **BLOCK CODE** while the real arm is in use, and check it
+          switches to the simulation after the PIN
+    - [ ] Replace each "Photo needed" box with a picture
+
+## Start block coding
+
+1. Press **BLOCK CODE**, at the top of the main window's right-hand side,
+   just left of **SHUT DOWN**.
+2. If the real arm is in use, the station first asks for the PIN to switch
+   to the arm on the screen, as **SWITCH TO SIMULATION** does. Then the
+   button reads **STARTING BLOCK CODE** for a moment.
+3. The button changes to **STOP BLOCK CODE**, the MISSION LOG says
+   **BLOCK CODE ON**, and the cameras window changes to **SIMULATION**.
+4. TurboWarp opens on a project called **Robot arm**. The arm's blocks are
+   at the bottom of the list on the left, in five coloured groups, and the
+   picture on the right shows the arm.
+
+!!! photo "Photo needed: TurboWarp open on the Robot arm project"
+
+## Run a program
+
+- Click the **green flag** to run a program. The starter project already
+  has a short one under the green flag, with a note beside it.
+- The MISSION LOG says **PROGRAM CONNECTED** once the program can move the
+  arm. The on-screen controls move as the program drives.
+- Each block waits until it is finished before the next one starts.
+- A block that cannot finish (the arm cannot reach there, or it would go
+  past the invisible walls) stops the program. Why shows for a few seconds
+  over the arm's picture, or in a speech bubble if the program is on a
+  sprite.
+
+## Stop it
+
+Any of these stops the program at once:
+
+- the **red stop sign** in TurboWarp
+- **STOP** on the station
+- **STOP BLOCK CODE**
+- closing TurboWarp
+
+**STOP BLOCK CODE** leaves TurboWarp open, so nothing a student made is
+lost; the arm just stops listening to it.
+
+## Keep a student's program
+
+The **Robot arm** project is put back as it was every time TurboWarp is
+opened, so every class starts from the same one. To keep a program, use
+TurboWarp's **File**, then **Save to your computer**, with a different
+name. Opening that file later brings the blocks back.
+
+## The blocks
+
+One **square** is 5 cm: one square of the floor grid. **x** is forward,
+**y** is left, and **z** is up, all measured from the arm's base.
+
+| Group | Blocks | What they do |
+|---|---|---|
+| **Arm** (blue) | move [forward, back, left, right, up, down] (N) squares; move to x y z; move above the [thing]; move down until the arm stops; point the gripper [down, level, free]; go home; set arm speed to [slow, normal, fast, fastest] | move the arm |
+| | tool [x, y, z]; arm ready?; arm message; [show, hide] the arm picture | where the arm is, and whether it can move |
+| **Tool** (orange) | use the [gripper, magnet, nothing]; [open, close] the gripper; turn the magnet [on, off]; magnet on?; tool on the arm; holding something?; what the gripper holds | the gripper or magnet on the arm on the screen |
+| **Things** (green) | add a [colour] [thing] at x y height; move the [thing] to x y; make the [thing] colour; remove the [thing]; the last thing added; [thing] [x, y, z] | add and move things in the simulation |
+| **World** (purple) | set the background to [plain, space, the Moon, Mars, Earth, a spaceship bay]; set the [sky, ground] colour; set the light to [day, sunset, night, dark]; set the light colour; turn the flashlight [on, off]; [show, hide] the walls; turn the invisible walls [on, off]; [show, hide] the floor grid; start the scene over | change the simulation's world |
+| **Mission** (pink) | when the mission's tower is built; tower built?; blocks in the tower; put the blocks back; say [phrase] out loud; say my own words out loud | the mission's goal, and the station's voice |
+
+**use the [tool]** changes the tool of the arm on the screen only, and
+restarts the simulation with it, so anything a program added is gone. Put
+it first in a program. The real arm's tool is never changed by a program.
+
+**The World blocks change only the simulation.** They never touch the
+room's real lights or the real arm.
+
+### Blocks that need a mission
+
+The tower blocks, **move above the [thing]** and the lists of things need
+a mission with a simulation scene open, such as **Block Tower Training**,
+and the cameras window on **SIMULATION**. Without one, the block says what
+to do first. The World and Things blocks also work with no mission open.
+
+### The say blocks
+
+**say [phrase] out loud** picks from the station's own list of phrases,
+and the station's voice reads it. **say my own words** only shows while a
+grown-up has ticked **Let block code say typed words** in the mission
+list's **Options** (it asks for the PIN). That lasts until the station
+closes. Rude words are refused, but no filter catches everything: turn it
+on only while you are watching.
+
+## Messages
+
+The MISSION LOG's block code messages, and what to do about each, are in
+[What the MISSION LOG says](../fix/messages.md#block-code).
+
+If the station says **TurboWarp is not installed on this computer**, block
+code is on but there is nothing to make programs in: ask whoever looks
+after the station computer to install it.

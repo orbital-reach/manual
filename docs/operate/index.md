@@ -13,4 +13,4 @@ Everything you need to run a session, in the order you will need it.
 | [Music and sound](music-and-sound.md) | To add songs, or turn the sound down |
 | [End the day](end-the-day.md) | After the last group |
 | [The station PIN](the-pin.md) | When the station asks for it |
-| *Block coding* | *coming* |
+| [Block coding](block-coding.md) | When students program the arm with blocks |

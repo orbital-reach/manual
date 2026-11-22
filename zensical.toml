@@ -27,6 +27,7 @@ nav = [
       { "Run a mission" = "operate/run-a-mission.md" },
       { "Make or change a mission" = "operate/make-a-mission.md" },
       { "Music and sound" = "operate/music-and-sound.md" },
+      { "Block coding" = "operate/block-coding.md" },
       { "End the day" = "operate/end-the-day.md" },
       { "The station PIN" = "operate/the-pin.md" },
   ] },
