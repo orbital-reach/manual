@@ -40,5 +40,35 @@ use its own buttons instead: Power Switches says so.
     whether it has finished or not, which can damage its memory card. Use
     it only when told to by whoever looks after the station.
 
-!!! check "To write"
-    - [ ] Power Switches step by step, with a screenshot
+### Use it, step by step
+
+1. Close the station first if you can, with **SHUT DOWN**. If the station
+   is still open, Power Switches says so: switching still works, but the
+   station is not told.
+2. Double-click **Power Switches** on the desktop. Its window lists the
+   plugs this station has: **REAL ARM**, **CAMERAS** and **ROOM LIGHTS**.
+3. Wait while it reads them. Each row says **PLUG ON**, **PLUG OFF** or
+   **PLUG: NO ANSWER**. The arm and the cameras also say whether their
+   computer answers: **COMPUTER ANSWERS** or **COMPUTER SILENT**.
+4. Press a row's button:
+
+    | Button | What it does |
+    |---|---|
+    | **TURN ON** | switches that plug on. The arm's computer then takes about two minutes to start. |
+    | **TURN OFF** | for the arm or the cameras: asks you to confirm, shuts that computer down, then switches its plug off, about 45 seconds. The room lights switch off at once. |
+    | **TURN EVERYTHING OFF** | the real arm, then the camera computer, then the room lights: about two minutes. If one cannot be switched off, the ones after it are left on. |
+    | **CUT POWER NOW** | shows only after a TURN OFF did not work. See the warning above. |
+    | **READ THE PLUGS AGAIN** | reads every plug again, if a row looks wrong. |
+
+5. **WHAT HAPPENED**, at the bottom, lists everything it did, with times.
+   If you call for help, read it out or take a photo of it.
+
+| If it says | Then |
+|---|---|
+| *Power Switches is already open.* | It is open in another window: find that one. |
+| *chip-tool is not installed on this machine...* or *This machine has no plugs to switch.* | This computer cannot switch the plugs. Call whoever looks after the station. |
+| *Parts of the station are still running without its window...* | The station did not close properly, and those parts are not told what you switch. Call whoever looks after the station. |
+
+!!! check "To check: steps drafted by Claude from the Power Switches code"
+    - [ ] Follow them once on the station computer, with the station closed
+    - [ ] Add a screenshot of the window
