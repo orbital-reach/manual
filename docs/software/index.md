@@ -1,7 +1,120 @@
 # Software
 
-*Coming:*
+For whoever looks after the station computer, or works on the code next.
+The station runs on **ROS 2 Jazzy**, on **Ubuntu 24.04**, and is written
+mostly in Python.
 
-- How the pieces fit together: the station, the arm, the cameras
-- Rebuilding the station computer and the camera computer from scratch
-- The engineering notes, for whoever works on the code next
+!!! check "To check: draft written by Claude from the project's code"
+    - [ ] Set up a spare computer from scratch with
+          [the steps below](#set-up-a-computer-from-scratch), and correct
+          anything that differs
+    - [ ] Decide where someone new finds the code and the engineering
+          notes, and who gives them access
+
+## What runs where
+
+| Computer | Runs |
+|---|---|
+| **Station computer** | The station: its two windows, the 3D ARM VIEW, the software that moves the arm, and the simulation behind the arm on the screen. |
+| **Camera computer** | The cameras: it captures their pictures and sends them to the station computer over the trailer's network. |
+| **The arm's own computer** | The arm maker's own software, which talks to the motors. Nothing of the project's is installed on it: the station sends it a small relay program each time it connects, and the relay writes no file there. The lidar, and the board for the flashlight, magnet and door switch, are plugged into it. |
+| **Lights board** | A small controller (an ESP32) for the room's LED strips, with its own web page. |
+| **Smart plugs** | Switched by the station computer, over Wi-Fi. |
+| **Control panel** | A small computer of its own, which reads the panel's sticks and switches. Still being built. |
+
+## How a command reaches the arm
+
+```text
+on-screen controls ─┐
+game controller ────┤
+control panel ──────┼──▶ one topic, /joy ──▶ arm_teleop ──▶ controllers ──▶ the real arm
+block code ─────────┘                                                    or the arm on the screen
+```
+
+Every way of controlling the arm sends the same message on the same
+topic, `/joy`, as if it were a game controller. `arm_teleop` turns that
+into the arm's motion, keeping the arm inside its invisible walls. That is
+why a new kind of controller can be added without changing anything
+after it.
+
+The real arm and the arm on the screen are the same control software with
+a different last step. On the screen, a simulation (Gazebo) follows the
+arm and draws the cameras window's SIMULATION views, with each mission's
+scene.
+
+## The packages
+
+The code is one ROS 2 workspace, `~/arm_ws`, in ten packages:
+
+| Package | What it holds |
+|---|---|
+| `arm_station` | the station's windows: missions, controls, cameras, sound, lights, power, block code |
+| `arm_teleop` | turns `/joy` into arm motion: the walls, home and rest, assisted mode, the lidar's scan |
+| `arm_hardware` | the drivers for real devices: the arm, the magnet, the flashlight board, the lidar's link |
+| `arm_bringup` | the launch files that start the control software |
+| `arm_description` | the arm's 3D model, with each tool |
+| `arm_gazebo` | the simulation, and the missions' scenes |
+| `arm_lidar` | the lidar's driver, and the 3D picture built from its scans |
+| `arm_vision` | finds the printed tags in the camera pictures |
+| `arm_interfaces` | the project's own ROS message types |
+| `arm_moveit_config` | MoveIt's set-up for the arm |
+
+### Rules the code keeps
+
+- `/joy` is the only way anything drives the arm.
+- The station's windows never touch hardware. They ask, and a separate
+  program owns each device.
+- Nothing the station writes goes under `install/`: a rebuild erases it.
+- The windows can run with no screen at all, so nearly everything can be
+  tested on its own.
+
+## Where the station keeps its things
+
+| Folder on the station computer | Holds |
+|---|---|
+| `~/.local/share/arm_station` | missions, songs, tagged objects, high scores |
+| `~/.config/arm_station` | the station's settings: this computer's network set-up, the tool fitted, the scan choices, the PIN |
+
+Copy both when you back the station up, or move it to a new computer.
+Neither is in the code repository.
+
+## Set up a computer from scratch
+
+1. Install **Ubuntu 24.04**.
+2. Clone the code repository into `~/arm_ws`.
+3. Run `scripts/bootstrap.sh`. It adds ROS 2, installs everything the
+   station needs, and builds it. It picks what to install from the
+   computer: everything, the simulation included, on an ordinary PC; less
+   on a Raspberry Pi. It is safe to run again.
+4. Write this computer's settings into `~/.config/arm_station/ros.env`.
+   The values (network, the arm, the plugs) are in the engineering notes,
+   not on this public website.
+5. Run `scripts/run_station.sh --check`. It checks everything and starts
+   nothing.
+6. Run `scripts/run_station.sh --install-launcher`, for the station's
+   icon on the desktop and in the menu.
+
+The camera computer has its own steps, in the engineering notes'
+camera runbook.
+
+## The engineering notes
+
+The project's own notes are kept with the code, in its `docs/` folder.
+They are written for whoever works on the code, and they record what was
+measured, what was decided, and what went wrong. Start with:
+
+| File | For |
+|---|---|
+| `CLAUDE.md` | an overview of the project, and the traps already met |
+| `docs/station-roadmap.md` | what is done, and what is next |
+| `docs/station-contracts.md` | the fixed seams between the parts |
+| `docs/station-decisions.md` | each decision, what was rejected, and why |
+| `docs/station-gui-testing.md` | how to test the station's windows |
+
+Most of the files there start with a **STATUS** line, saying whether what
+they say was measured or is still only planned.
+
+## This manual
+
+This manual is its own small repository, in Markdown. Its `README.md`
+says how to change a page, preview it, and publish it.
