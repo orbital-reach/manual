@@ -32,11 +32,29 @@ The **TOOL** menu in the ARM VIEW lists what can be fitted: **Flexible
 gripper**, **Adaptive gripper**, **Lidar** (a spinning laser that measures
 distances in one flat slice; the station builds a 3D picture of the room
 from its slices as the arm moves it), **Magnet**, and **Nothing**. Change it only after fitting
-that tool; see [Find your way around the screens](../operate/the-screens.md#the-arm-views-buttons).
+that tool; see [Change the tool](../operate/change-the-tool.md).
 
-!!! check "To write"
-    - [ ] How to change the tool on the arm, step by step, with photos
-    - [ ] The flashlight on the arm, and the enclosure door's switch
+### The flashlight and the door switch
+
+The **flashlight** is a small light on the arm, beside its camera. The
+**Flashlight** slider in CONTROLS dims it (see
+[Control the arm](../operate/control-the-arm.md#manual-mode)). It is
+wired to a small controller board (an ESP32), which is plugged into the
+arm's own computer, so the station can reach it only while the arm is on.
+The magnet is switched by the same board.
+
+The **door switch** is a magnetic switch on the enclosure's door, wired to
+the same board. When the door opens or shuts, the MISSION LOG says **THE
+DOOR IS OPEN** or **THE DOOR IS SHUT**.
+
+!!! warning "The door switch does not stop the arm"
+    It only reports the door. The arm keeps moving with the door open, so
+    keep hands out of the enclosure while it can move, and press **STOP**
+    first if someone has to reach in.
+
+!!! check "To check"
+    - [ ] Photos of the flashlight, the board, and the door switch
+    - [ ] Whether the door's messages appear on the station in the trailer
 
 ## Power
 

@@ -103,7 +103,7 @@ lines come back by themselves once the device answers again.
 |---|---|---|
 | **FLASHLIGHT CONNECTED** | the light on the arm answers | nothing |
 | **NO CONTACT WITH THE FLASHLIGHT** | the station cannot reach it | check its cable; if it is plugged into the arm, the arm has to be on |
-| **THE DOOR IS OPEN** | the enclosure door is open | close it; keep hands clear of the arm |
+| **THE DOOR IS OPEN** | the enclosure door is open. **The arm does not stop by itself**: this is only a message | close it; keep hands clear of the arm |
 | **THE DOOR IS SHUT** | | nothing |
 | **MISSION: (name)** | a mission started | |
 | **STEP 2 OF 4** | the step the class is on | |

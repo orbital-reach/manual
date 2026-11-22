@@ -39,13 +39,20 @@ When the station opens, only the mission area is out:
 
 **TOOL**
 :   What is on the end of the arm. Change it only when you have fitted
-    that tool. It asks for the PIN.
+    that tool. It asks for the PIN. See
+    [Change the tool](change-the-tool.md).
+
+**SCAN OPTIONS** and **SCAN THE ROOM**
+:   Only while the lidar is the tool: how it scans, and a button for the
+    arm to scan by itself. See
+    [Scan the room with the lidar](scan-with-the-lidar.md).
 
 **ARM POSES**
 :   A menu: **GO HOME** sends the arm to its home position, and
     **GO TO REST POSE** sends it home and then down to rest. The
     **SET** items are for grown-ups: they change where home and rest are,
-    and ask for the PIN.
+    and ask for the PIN. See
+    [Home and rest, for each tool](change-the-tool.md#home-and-rest-for-each-tool).
 
 **SWITCH TO REAL ARM** / **SWITCH TO SIMULATION**
 :   Which arm the controls move: the real one, or the one in the

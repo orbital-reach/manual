@@ -53,7 +53,9 @@ controls back.
 2. **TURN ARM OFF** (see [The real arm and the arm on the screen](real-arm-and-screen-arm.md))
 3. The sticks and sliders (below)
 4. **Open** and **Close**: hold to open or close the gripper, a little at a
-   time
+   time. With the magnet on the arm they say **Magnet off** and **Magnet
+   on**, and with the lidar **Pause scan** and **Record scan**: see
+   [Change the tool](change-the-tool.md).
 5. **STOP**
 6. **Invisible walls**: an invisible box that keeps the arm from hitting
    the enclosure. It is on (lit) when the station opens. **Leave it on.**
@@ -63,8 +65,12 @@ controls back.
    keeps it pointing at the floor, and **Free** lets it point anywhere.
    The choice stays until another is pressed, or until the arm leaves
    Manual mode, which sets it back to Free.
-9. **Flashlight**: the light on the arm. All the way left is off. It lights
-   the real flashlight only while the real arm is being controlled.
+9. **Flashlight**: the light on the arm. All the way left is off. Unlike
+   the sticks, it stays where you leave it. It lights the real flashlight
+   only while the real arm is being controlled, and says **on the screen
+   only** while the arm on the screen is. **not connected** means the
+   station cannot reach the real flashlight. It is reached through the
+   arm's own computer, so it is not connected while the arm is off.
 10. **Volume**: the station's sound.
 
 | Control | What it moves |
