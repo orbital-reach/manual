@@ -14,3 +14,4 @@ Everything you need to run a session, in the order you will need it.
 | [End the day](end-the-day.md) | After the last group |
 | [The station PIN](the-pin.md) | When the station asks for it |
 | [Block coding](block-coding.md) | When students program the arm with blocks |
+| [The landing game](exploration-descent.md) | For a group waiting at a finished mission |

@@ -47,6 +47,9 @@ Where a page has a **LISTEN** button, it reads the page aloud.
 After the last step, the station says **MISSION ACCOMPLISHED**. Press
 **CHOOSE ANOTHER MISSION** for the next group.
 
+A mission can also offer **PLAY EXPLORATION DESCENT** here, a game for
+students waiting for you: see [The landing game](exploration-descent.md).
+
 ## Options
 
 **Options**, at the top right of the mission list, is for grown-ups. Most
