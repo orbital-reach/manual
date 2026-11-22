@@ -7,6 +7,9 @@ it is the newest thing that happened. Press **▲** at its right end to see
 the history of what has happened, each line with its time.
 
 **Click any message** to see what it means, in words for the students.
+The explanation ends with the page of this manual that covers it, for
+example *(Manual: Restart the station)*: find that title in the menu on
+the left, or in the binder.
 
 ![A red message in the MISSION LOG, clicked to show what it means](images/log-problem.png){ .framed }
 
