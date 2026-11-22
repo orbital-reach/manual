@@ -24,6 +24,10 @@ On the WELCOME page, press **CHOOSE A MISSION**.
 
 Click a mission's name once to open it.
 
+A **simulation mission** is flown on the arm on the screen: if the real
+arm is in use, press **SWITCH TO SIMULATION** first. See
+[Simulation missions](../teach/index.md#simulation-missions).
+
 ## 2. Read the briefing
 
 ![A mission's briefing](images/mission-briefing.png){ .framed width="480" }

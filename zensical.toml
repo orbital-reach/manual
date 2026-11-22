@@ -46,6 +46,18 @@ nav = [
   { "Teach" = [
       "teach/index.md",
       { "Mission: First Flight" = "teach/first-flight.md" },
+      { "Mission: Mars Sample Return" = "teach/mars-sample.md" },
+      { "Mission: Space Telescope" = "teach/space-telescope.md" },
+      { "Mission: Sound Hunt" = "teach/sound-hunt.md" },
+      { "Mission: The Invisible Wall" = "teach/invisible-wall.md" },
+      { "Mission: Block Tower Training" = "teach/block-tower.md" },
+      { "Mission: Astronaut Rescue" = "teach/astronaut-rescue.md" },
+      { "Mission: Comet Catcher" = "teach/comet-catcher.md" },
+      { "Mission: Moon Base Builder" = "teach/moon-base.md" },
+      { "Mission: Space Station Resupply" = "teach/station-resupply.md" },
+      { "Mission: Satellite Panel Pickup" = "teach/satellite-panel.md" },
+      { "Mission: Planet Order" = "teach/planet-order.md" },
+      { "Mission: Build the Rocket" = "teach/rocket-launch.md" },
   ] },
   { "Reproduce" = [
       "reproduce/index.md",
