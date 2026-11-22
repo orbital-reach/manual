@@ -21,7 +21,7 @@ it.
 | ARM VIEW | **SWITCH TO SIMULATION** (SWITCH TO REAL ARM does not) |
 | ARM VIEW | changing the **TOOL** |
 | ARM VIEW, ARM POSES | **SET HOME** and **SET REST POSE** |
-| Mission list, Options | making, changing and deleting missions; objects and tags; music and lighting between missions; the objects' sounds; the arm's stop on a hard hit; letting block code say typed words; clearing the Exploration Descent high scores |
+| Mission list, Options | making, changing and deleting missions; objects and tags; music and lighting between missions; muting the music; the objects' sounds; the arm's stop on a hard hit; letting block code say typed words; clearing the Exploration Descent high scores |
 
 ## Change it
 

@@ -9,6 +9,8 @@ Everything you need to run a session, in the order you will need it.
 | [The real arm and the arm on the screen](real-arm-and-screen-arm.md) | Before your first session |
 | [Control the arm](control-the-arm.md) | Before your first session, and to show students |
 | [Run a mission](run-a-mission.md) | During a session |
+| [Make or change a mission](make-a-mission.md) | When you want a mission of your own |
+| [Music and sound](music-and-sound.md) | To add songs, or turn the sound down |
 | [End the day](end-the-day.md) | After the last group |
 | [The station PIN](the-pin.md) | When the station asks for it |
 | *Block coding* | *coming* |

@@ -25,6 +25,8 @@ nav = [
       { "The real arm and the arm on the screen" = "operate/real-arm-and-screen-arm.md" },
       { "Control the arm" = "operate/control-the-arm.md" },
       { "Run a mission" = "operate/run-a-mission.md" },
+      { "Make or change a mission" = "operate/make-a-mission.md" },
+      { "Music and sound" = "operate/music-and-sound.md" },
       { "End the day" = "operate/end-the-day.md" },
       { "The station PIN" = "operate/the-pin.md" },
   ] },

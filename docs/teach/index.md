@@ -8,4 +8,7 @@ mission asks the students to do, and what it teaches.
 | First Flight | 1 | [Mission: First Flight](first-flight.md) |
 | *the other missions* | | *coming* |
 
-*Coming too: making your own missions, and lesson ideas.*
+To write your own missions, see
+[Make or change a mission](../operate/make-a-mission.md).
+
+*Coming too: lesson ideas.*

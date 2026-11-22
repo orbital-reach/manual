@@ -52,19 +52,26 @@ After the last step, the station says **MISSION ACCOMPLISHED**. Press
 **Options**, at the top right of the mission list, is for grown-ups. Most
 of its items ask for the [PIN](the-pin.md).
 
+![The Options menu](images/options-menu.png){ .framed width="372" }
+
 | Item | Does |
 |---|---|
-| Make a new mission... | make your own mission |
-| Change this mission... | change the mission picked in the list |
+| Make a new mission... | make your own mission: see [Make or change a mission](make-a-mission.md) |
+| Change this mission... | change the mission picked in the list: the same page |
 | Delete this mission | delete it (**UNDO** brings it back straight after) |
-| Objects and tags... | the tagged objects the cameras recognise: see [Print a tag](../reproduce/print-a-tag.md) |
-| Music between missions | the song that plays while no mission is open |
+| Music between missions | the song that plays while no mission is open, and adding songs: see [Music and sound](music-and-sound.md) |
 | Lighting between missions... | the room lights while no mission is open |
+| Clear the Exploration Descent high scores | for the Exploration Descent game |
+| Objects and tags... | the tagged objects the cameras recognise: see [Print a tag](../reproduce/print-a-tag.md) |
+| Mute the background music | silence every song, until it is unticked: see [Music and sound](music-and-sound.md#turn-the-music-off-for-a-while) |
 | Mute the objects' sounds | silence the sounds tagged objects make |
 | Don't stop the arm when it hits hard | **leave this off**: see [The arm stopped](../fix/arm-stopped.md) |
 | Let block code say typed words | until the station closes |
-| Clear the Exploration Descent high scores | for the Exploration Descent game |
 | Change the station PIN... | |
+
+The picture and the list are in the menu's own order, drawn from the
+station's code on 2026-11-22. An item with a small switch beside it turns
+something on or off; one ending in **...** opens a window.
 
 !!! check "To check"
     - [ ] Open Options on the station and check this list against it
@@ -76,5 +83,5 @@ row. To see hidden missions again, tick **Hidden** beside Options: they
 show with **(hidden)** after their name, and ticking a mission's own box
 brings it back. Hiding deletes nothing.
 
-!!! check "To write"
-    - [ ] How to make a mission with **Make a new mission...**, step by step
+**To make a mission, or change one**, see
+[Make or change a mission](make-a-mission.md).
