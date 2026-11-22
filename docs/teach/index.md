@@ -27,6 +27,10 @@ simulation missions with one thing to pick up (**Mars Sample Return**,
 **Space Telescope**, **Astronaut Rescue**), before the ones that stack or
 sort two, three or four.
 
+For the students themselves, print the
+[Mission Manual](../students/mission-manual.md): the screens, the
+controls, and what to do if something goes wrong, in their words.
+
 To write your own missions, see
 [Make or change a mission](../operate/make-a-mission.md).
 

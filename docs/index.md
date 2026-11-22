@@ -36,6 +36,12 @@ yourself.
 
     The missions, what each one teaches, and how to make your own.
 
+-   :material-rocket-launch: **[Mission Manual](students/mission-manual.md)**
+
+    ---
+
+    For students: the screens and the controls, in their words. Print it for each station.
+
 -   :material-printer-3d: **[Reproduce](reproduce/index.md)**
 
     ---
