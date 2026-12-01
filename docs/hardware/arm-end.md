@@ -1,0 +1,122 @@
+# The arm's printed end
+
+The camera, the flashlight and every tool hang on a 3D printed **camera
+plate** that sits on the arm's end. When the arm is replaced, the plate
+comes off the old arm **whole**, with everything on it, and goes onto the
+new one the same way round. Take it apart only to replace a broken part.
+
+The pictures are drawn from the team's own design files (SolidWorks), so
+they show the parts as designed. Colours are only there to tell the parts
+apart.
+
+!!! check "To check: drafted by Claude from the design files"
+    Nobody has yet followed these steps. Before a teacher relies on this
+    page:
+
+    - [ ] Which screws hold each part (size, length, how many), and
+          whether anything screws to the arm itself
+    - [ ] That the steps below are the order it really goes together, and
+          how the cable guard is held to the plate
+    - [ ] Photos of the real thing at each step
+    - [ ] The LEGO pins (which kind) and the standoffs (thread and length)
+          to buy
+
+![The camera plate on the arm's end: the camera on four standoffs at one end, the flashlight in its strap at the other, two LEGO pins in the middle, and the cable guard hanging down the arm's side under the camera](images/arm-end/arm-end-assembled.png)
+
+**The LEGO pins are where every tool goes on.** A gripper fits straight
+onto them; the lidar and the magnet each sit on a small stack that does
+(below).
+
+!!! photo "Photos needed: the plate on the arm, from above and from each side"
+
+## Take it off
+
+1. Switch the arm off: **TURN ARM OFF** in the station, or **Power
+   Switches** (its **REAL ARM** plug OFF).
+2. **Photograph the arm's end from above and from the side**, so the plate
+   goes back on the same way round.
+3. Take the tool off the pins, and unplug its cable if it has one.
+4. Unplug the camera's USB cable from the USB strip, and the flashlight's
+   and motion sensor's wires from the flashlight board (label them first:
+   see [The arm's cords](arm-cords.md)). Leave the cables on the plate.
+5. Pull the plate straight off the arm's end, with the cable guard and
+   everything on them. Keep it in one piece.
+
+## Put it on
+
+!!! warning "The same way round as before"
+    The station's 3D picture of the arm, and the aim of the camera, assume
+    the camera is where it was on the old arm. Match the photo you took.
+
+![The camera plate taken apart, each part numbered in the order it goes on, from the arm's end at the bottom to the camera at the top](images/arm-end/arm-end-exploded.png)
+
+If it is still in one piece, steps 1 to 3 are all there is: hold the cable
+guard against the arm's side, push the plate onto the arm's end, and push
+the pins home. If it was taken apart:
+
+1. **Cable guard.** Against the arm's side, below its end, where the photo
+   shows it. The camera's cable runs down inside it.
+2. **Camera plate.** Over the arm's end, its camera end above the cable
+   guard, and its holes over the arm's end's holes.
+3. **LEGO pins (2).** Down through the plate's two middle holes into the
+   arm's end, until they stop. They hold the plate on, and their tops are
+   what every tool fits onto.
+4. **Guard clamp bars (2).** On top of the plate at the camera end, along
+   its two long sides, holding the cable guard up against the plate.
+5. **Standoffs (4).** Into the plate at the camera end.
+6. **Camera.** On the standoffs, lens up. Its cable goes down the cable
+   guard to the USB strip.
+7. **Flashlight.** Into its ring at the other end of the plate, light
+   up, the same way as the camera.
+8. **Flashlight strap.** Round the flashlight, holding it in its ring.
+
+Then put the motion sensor back behind the camera, where it was, plug the
+cables in ([The arm's cords](arm-cords.md)), and fit the tool
+([Change the tool](../operate/change-the-tool.md)).
+
+## The lidar and the magnet
+
+These two each sit on a stack that fits onto the LEGO pins' tops: the
+**tool adapter**, four **standoffs**, and the tool's own plate. Either
+stack swaps for the other, or for a gripper, without touching the camera
+plate.
+
+=== "Lidar"
+
+    ![The lidar's stack, taken apart above the camera plate: the tool adapter, four standoffs, the lidar plate and the lidar](images/arm-end/arm-end-lidar.png)
+
+=== "Magnet"
+
+    ![The magnet's stack, taken apart above the camera plate: the tool adapter, four standoffs, the magnet plate and the magnet post, with the magnet at its tip](images/arm-end/arm-end-magnet.png)
+
+## Print a new part
+
+Every printed part is below. The others are bought.
+
+| Part | | How many |
+|---|---|---|
+| ![](images/arm-end/part-camera-mount_v4.png){ width="110" } | **camera plate** | 1 |
+| ![](images/arm-end/part-camera-mount-bottom_v1.png){ width="110" } | **flashlight strap** | 1 |
+| ![](images/arm-end/part-cable-reinforce-top_v1.png){ width="110" } | **cable guard** | 1 |
+| ![](images/arm-end/part-cable-reinforce-bottom_v1.png){ width="110" } | **guard clamp bars** | 2 |
+| ![](images/arm-end/part-intermediate-mnt_v1.png){ width="110" } | **tool adapter**, for the lidar and the magnet | 1 for each |
+| ![](images/arm-end/part-lidar-mount_v3.png){ width="110" } | **lidar plate** | 1 |
+| ![](images/arm-end/part-magnet-mnt_v1.png){ width="110" } | **magnet plate** | 1 |
+| ![](images/arm-end/part-magnet_v2.png){ width="110" } | **magnet post**: the magnet fits in its tip | 1 |
+
+**Bought, not printed:** two LEGO Technic pins; hex standoffs, four for the
+camera and four for each tool stack; the screws; the camera; the flashlight
+(a small three-AAA one, its batteries out).
+
+!!! check "To do: the files to print from"
+    - [ ] Export each printed part from SolidWorks as **STL** and **STEP**,
+          with a **PDF** drawing, and add each one with
+          [Add a part's files](../reproduce/add-a-part.md), so it appears
+          on the [Parts](../reproduce/parts/index.md) page
+    - [ ] How to print them: material, and anything that needs supports
+
+    The team's SolidWorks files are in the code repository, in
+    `additional cad/arm end assem/`. Five parts are there only inside the
+    assemblies, not as files of their own: the camera plate, the tool
+    adapter, the lidar plate, the magnet plate and the magnet post. Their
+    part files are on the computer they were designed on.

@@ -13,6 +13,7 @@ the quickest, safest thing to try.
 | The arm will not switch on, or **ARM POWER DID NOT WORK** | [The arm will not switch on](arm-wont-switch-on.md) |
 | A camera says STANDBY, or shows nothing | [A camera shows no picture](no-camera-picture.md) |
 | The students are told to "restart the station" | [Restart the station](restart-the-station.md) |
+| The arm has worn out, and a new one has come | [Replace the arm](replace-the-arm.md) |
 | A simulation mission shows nothing to pick up | [Simulation missions](../teach/index.md#simulation-missions): press **SWITCH TO SIMULATION** first |
 | No music, or no sound at all | [Music and sound](../operate/music-and-sound.md#how-loud) |
 | The game controller does nothing | [The game controller](../operate/control-the-arm.md#the-game-controller): press its Logitech button |

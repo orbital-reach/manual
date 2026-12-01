@@ -26,6 +26,14 @@ are dated: where a part is still being built, it says so.
 | **Game controller** (Logitech F310) | One way for students to control the arm: see [Control the arm](../operate/control-the-arm.md#the-game-controller). |
 | **Control panel** | A panel of sticks, buttons and switches, with its own small computer. **Still being built.** |
 
+### The arm's cords, and its printed end
+
+- [The arm's cords](arm-cords.md): what plugs into the arm, and where.
+- [The arm's printed end](arm-end.md): the plate that carries the camera,
+  the flashlight and the tools, how it goes together, and its parts to
+  print.
+- [Replace the arm](../fix/replace-the-arm.md): when the arm wears out.
+
 ### The tools on the end of the arm
 
 The **TOOL** menu in the ARM VIEW lists what can be fitted: **Flexible

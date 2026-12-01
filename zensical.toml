@@ -42,6 +42,7 @@ nav = [
       { "The arm will not switch on" = "fix/arm-wont-switch-on.md" },
       { "A camera shows no picture" = "fix/no-camera-picture.md" },
       { "Restart the station" = "fix/restart-the-station.md" },
+      { "Replace the arm" = "fix/replace-the-arm.md" },
   ] },
   { "Teach" = [
       "teach/index.md",
@@ -66,7 +67,11 @@ nav = [
       { "Print a tag for a new object" = "reproduce/print-a-tag.md" },
       { "Add a part's files" = "reproduce/add-a-part.md" },
   ] },
-  { "Hardware" = "hardware/index.md" },
+  { "Hardware" = [
+      "hardware/index.md",
+      { "The arm's cords" = "hardware/arm-cords.md" },
+      { "The arm's printed end" = "hardware/arm-end.md" },
+  ] },
   { "Software" = "software/index.md" },
   { "Project records" = "records/index.md" },
 ]

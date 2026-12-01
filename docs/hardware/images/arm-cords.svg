@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" font-family="Helvetica, Arial, sans-serif" font-size="15">
+  <title>What plugs into the arm, in the lower chamber</title>
+  <rect x="0" y="0" width="960" height="600" fill="#ffffff"/>
+  <defs>
+    <marker id="dot" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7">
+      <circle cx="5" cy="5" r="4" fill="#333"/>
+    </marker>
+  </defs>
+
+  <!-- power -->
+  <g>
+    <rect x="40" y="24" width="230" height="74" rx="8" fill="#fff4d6" stroke="#b7791f" stroke-width="2"/>
+    <text x="155" y="52" text-anchor="middle" font-weight="bold">Smart plug 2</text>
+    <text x="155" y="74" text-anchor="middle">"REAL ARM" in Power Switches</text>
+    <text x="155" y="91" text-anchor="middle" font-size="13" fill="#555">two cords go into it</text>
+  </g>
+  <rect x="40" y="172" width="230" height="56" rx="8" fill="#fff4d6" stroke="#b7791f" stroke-width="2"/>
+  <text x="155" y="196" text-anchor="middle" font-weight="bold">the arm's power adapter</text>
+  <text x="155" y="216" text-anchor="middle" font-size="13" fill="#555">came with the arm</text>
+  <rect x="40" y="404" width="230" height="56" rx="8" fill="#fff4d6" stroke="#b7791f" stroke-width="2"/>
+  <text x="155" y="428" text-anchor="middle" font-weight="bold">the USB strip's power adapter</text>
+  <text x="155" y="448" text-anchor="middle" font-size="13" fill="#555">came with the strip</text>
+  <path d="M 155 98 L 155 172" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <path d="M 40 61 L 18 61 L 18 432 L 40 432" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <path d="M 270 200 L 330 200" stroke="#b7791f" stroke-width="3" fill="none" marker-end="url(#dot)"/>
+  <path d="M 270 432 L 330 432" stroke="#b7791f" stroke-width="3" fill="none" marker-end="url(#dot)"/>
+
+  <!-- the arm's base -->
+  <rect x="330" y="120" width="300" height="190" rx="10" fill="#eef1f5" stroke="#4a5568" stroke-width="2"/>
+  <text x="480" y="150" text-anchor="middle" font-weight="bold" font-size="17">The arm's base</text>
+  <text x="480" y="170" text-anchor="middle" font-size="13" fill="#555">myCobot 280 JN, in the lower chamber</text>
+  <text x="342" y="205">power in</text>
+  <text x="618" y="205" text-anchor="end">network</text>
+  <text x="480" y="300" text-anchor="middle">USB</text>
+  <rect x="380" y="226" width="200" height="50" rx="6" fill="#ffffff" stroke="#c53030" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="480" y="247" text-anchor="middle" font-size="13" fill="#c53030">its own power button:</text>
+  <text x="480" y="265" text-anchor="middle" font-size="13" fill="#c53030">pushed IN, and left in</text>
+
+  <!-- network -->
+  <rect x="720" y="170" width="210" height="60" rx="8" fill="#e6f0ff" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="825" y="196" text-anchor="middle" font-weight="bold">the router</text>
+  <text x="825" y="216" text-anchor="middle" font-size="13" fill="#555">lower chamber, any socket</text>
+  <path d="M 630 200 L 720 200" stroke="#2b6cb0" stroke-width="3" fill="none"/>
+  <text x="675" y="190" text-anchor="middle" font-size="13" fill="#2b6cb0">network cable</text>
+
+  <!-- the USB strip -->
+  <path d="M 480 310 L 480 404" stroke="#2f855a" stroke-width="3" fill="none"/>
+  <text x="470" y="360" text-anchor="end" font-size="13" fill="#2f855a">always the same USB socket on the arm</text>
+  <rect x="330" y="404" width="300" height="56" rx="8" fill="#e8f6ee" stroke="#2f855a" stroke-width="2"/>
+  <text x="480" y="428" text-anchor="middle" font-weight="bold">the USB strip</text>
+  <text x="480" y="448" text-anchor="middle" font-size="13" fill="#555">has its own power</text>
+
+  <!-- what is on the strip -->
+  <g font-size="14">
+    <rect x="20" y="510" width="210" height="70" rx="8" fill="#ffffff" stroke="#2f855a" stroke-width="2"/>
+    <text x="125" y="534" text-anchor="middle" font-weight="bold">flashlight board</text>
+    <text x="125" y="553" text-anchor="middle" font-size="13" fill="#555">flashlight, door switch,</text>
+    <text x="125" y="570" text-anchor="middle" font-size="13" fill="#555">sensors, magnet: any socket</text>
+
+    <rect x="250" y="510" width="210" height="70" rx="8" fill="#ffffff" stroke="#c53030" stroke-width="2.5"/>
+    <text x="355" y="534" text-anchor="middle" font-weight="bold">wrist camera</text>
+    <text x="355" y="553" text-anchor="middle" font-size="13" fill="#c53030">ITS OWN socket only</text>
+    <text x="355" y="570" text-anchor="middle" font-size="13" fill="#555">(the strip's port 2)</text>
+
+    <rect x="480" y="510" width="210" height="70" rx="8" fill="#ffffff" stroke="#c53030" stroke-width="2.5"/>
+    <text x="585" y="534" text-anchor="middle" font-weight="bold">overhead camera</text>
+    <text x="585" y="553" text-anchor="middle" font-size="13" fill="#c53030">ITS OWN socket only</text>
+    <text x="585" y="570" text-anchor="middle" font-size="13" fill="#555">(the strip's port 3)</text>
+
+    <rect x="710" y="510" width="220" height="70" rx="8" fill="#ffffff" stroke="#2f855a" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="820" y="534" text-anchor="middle" font-weight="bold">lidar</text>
+    <text x="820" y="553" text-anchor="middle" font-size="13" fill="#555">only while it is the tool:</text>
+    <text x="820" y="570" text-anchor="middle" font-size="13" fill="#555">any socket</text>
+  </g>
+  <path d="M 400 460 L 125 510" stroke="#2f855a" stroke-width="2" fill="none"/>
+  <path d="M 450 460 L 355 510" stroke="#2f855a" stroke-width="2" fill="none"/>
+  <path d="M 510 460 L 585 510" stroke="#2f855a" stroke-width="2" fill="none"/>
+  <path d="M 560 460 L 820 510" stroke="#2f855a" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+
+  <!-- key -->
+  <g font-size="13" fill="#333">
+    <text x="720" y="272" font-weight="bold">Colours</text>
+    <line x1="720" y1="290" x2="760" y2="290" stroke="#b7791f" stroke-width="3"/><text x="768" y="294">power</text>
+    <line x1="720" y1="312" x2="760" y2="312" stroke="#2b6cb0" stroke-width="3"/><text x="768" y="316">network</text>
+    <line x1="720" y1="334" x2="760" y2="334" stroke="#2f855a" stroke-width="3"/><text x="768" y="338">USB</text>
+    <line x1="720" y1="356" x2="760" y2="356" stroke="#2f855a" stroke-width="2" stroke-dasharray="6 4"/><text x="768" y="360">only sometimes</text>
+  </g>
+</svg>
