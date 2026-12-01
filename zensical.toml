@@ -62,6 +62,7 @@ nav = [
   { "Mission Manual (for students)" = "students/mission-manual.md" },
   { "Reproduce" = [
       "reproduce/index.md",
+      { "Parts" = "reproduce/parts/index.md" },
       { "Print a tag for a new object" = "reproduce/print-a-tag.md" },
       { "Add a part's files" = "reproduce/add-a-part.md" },
   ] },

@@ -1,71 +1,88 @@
 # Add a part's files
 
-The files for 3D parts, posters and decorations are kept on GitHub, on one
-download page called
-[Parts files](https://github.com/orbital-reach/manual/releases/tag/parts).
-You can add to it from any web browser, with no software to install.
+Every part has a folder in this manual, in `docs/reproduce/parts/`, that
+holds its files and a page about it. The website serves the files from
+there, so teachers download them straight from the part's page on the
+[Parts](parts/index.md) list. The offline copy on the station computer has
+them too.
 
-The download page also lists two **Source code** files. GitHub adds those
-by itself; they hold this manual's own text, not any parts.
+There are three ways to add a part, depending on who you are.
 
-**You need:** a free GitHub account, added to the **orbital-reach**
-organization. Ask one of its owners to add you.
+## From the team's computer
 
-!!! check "To check: draft, not yet followed by anyone"
-    - [x] Create the Parts files download page (tag `parts`), so the links
-          on this page work
-    - [ ] Follow the steps once, start to finish, and fix anything that
+**You need:** the manual's folder, `~/arm_manual`, on a computer that can
+send changes to GitHub.
+
+1. From SolidWorks, export the part as **STL** (for printing) and **STEP**
+   (for other CAD programs), and save its drawing as a **PDF**. Put those,
+   the SolidWorks files, and a photo of a printed one if you have it, into
+   one folder.
+2. Add them to the manual:
+
+    ```bash
+    cd ~/arm_manual
+    scripts/parts.py add --name "Moon rock (small)" ~/Downloads/moon-rock/
+    ```
+
+    This makes the part's folder and its page, copies the files in, and
+    adds the part to the [Parts](parts/index.md) list. To add more files
+    later, or newer versions of the same files, run it again with the same
+    name.
+
+3. Fill in the page it made, here
+   `docs/reproduce/parts/moon-rock-small/index.md`: what the part is, where
+   it goes, which tool picks it up, and how to print it. Its
+   **To fill in** boxes say what is still missing.
+4. Look at it: run `.venv/bin/zensical serve`, then open
+   <http://localhost:8000/reproduce/parts/>.
+5. Put it on the website:
+
+    ```bash
+    scripts/parts.py publish
+    ```
+
+    It checks the pages, shows what will go, and asks before it sends
+    anything. It sends only the parts: other changes to the manual stay on
+    this computer until you publish them the usual way.
+
+!!! warning "Keep each file under 50 MB"
+    The script refuses bigger ones. Every version of every file also stays
+    in the manual's history for good, so replace a big file only when the
+    part really changed.
+
+!!! tip "SolidWorks file names"
+    The script keeps each file's name as it is, because a SolidWorks
+    assembly finds its parts by their file names.
+
+## From a web browser, with a GitHub account
+
+Anyone with a free GitHub account can offer a part. GitHub turns it into a
+request, and someone on the team checks it before it goes on the website.
+
+!!! check "To check: not yet followed by anyone"
+    - [ ] Follow these steps once, start to finish, and fix anything that
           differs
     - [ ] Add screenshots of the GitHub pages
 
-## 1. Get the files ready
+1. Name a folder on your computer after the part, in small letters and
+   dashes (`lunar-lander`, not `Lunar Lander`), and put the part's files
+   in it.
+2. Open the
+   [parts folder on GitHub](https://github.com/orbital-reach/manual/tree/main/docs/reproduce/parts)
+   and sign in.
+3. Press **Add file**, then **Upload files**, and drag your folder onto the
+   page. GitHub takes files of up to 25 MB this way.
+4. Press **Propose changes**, then **Create pull request**.
 
-1. From SolidWorks, export the part as **STL** (for printing) and **STEP**
-   (for other CAD programs), and save its drawing as a **PDF**.
-2. Put those, and the SolidWorks files themselves, into one **zip** file
-   named after the part. Use small letters and dashes, no spaces:
-   `lunar-lander.zip`, not `Lunar Lander.zip`.
+**For the team:** check the files, and merge the request on GitHub. Then,
+on the team's computer, `git pull` and `scripts/parts.py publish`: that
+writes the new part's page and adds it to the list. Fill in its page, and
+publish again.
 
-For a poster, zip the print-ready PDF together with the file it was made in.
+## Without a GitHub account
 
-## 2. Add them to the download page
+Send the files to the team, and say what the part is and how you use it.
+We will add it.
 
-1. Open [Parts files](https://github.com/orbital-reach/manual/releases/tag/parts)
-   and sign in to GitHub.
-2. Press **Edit** (the pencil).
-3. Drag the zip onto the box that says **Attach binaries by dropping them
-   here or selecting them**, and wait for it to finish uploading.
-4. Press **Update release**.
-
-The file is now on the download page, at an address that never changes:
-
-```
-https://github.com/orbital-reach/manual/releases/download/parts/lunar-lander.zip
-```
-
-**To replace a file** with a newer version: press **Edit**, delete the old
-file, add the new one **with the same name**, and press **Update release**.
-Links to it keep working.
-
-## 3. Put it in the manual (optional)
-
-The file is already downloadable. To also list it in this manual:
-
-1. Open the [Reproduce](index.md) page and press the **pencil** at its top
-   right. This opens the page in GitHub's editor.
-2. Add a line to the table, copying the lines already there. A download
-   link looks like this:
-
-    ```markdown
-    [Download (ZIP)](https://github.com/orbital-reach/manual/releases/download/parts/lunar-lander.zip)
-    ```
-
-3. Press the **Preview** tab to check it, then **Commit changes**.
-
-The website updates by itself once GitHub has rebuilt it: the
-[Actions](https://github.com/orbital-reach/manual/actions) page shows a
-green tick when it is done.
-
-!!! note "The copy on the station computer does not update by itself"
-    It stays as it was until someone refreshes it, which needs internet or
-    a USB stick. The online manual is always the newest.
+!!! check "To check"
+    - [ ] Who teachers send part files to, and how

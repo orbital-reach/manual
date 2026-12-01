@@ -3,14 +3,13 @@
 Everything here can be made again by a teacher: printed, 3D printed or cut.
 Each page gives the files to download and how to make it.
 
-All the files are also in one place, the
-[Parts files](https://github.com/orbital-reach/manual/releases/tag/parts)
-download page. To add one, see [Add a part's files](add-a-part.md).
+The 3D printed parts are on the [Parts](parts/index.md) page, each with
+its files to download. To add one, see [Add a part's files](add-a-part.md).
 
 | What | Files | Page |
 |---|---|---|
 | Tags for new objects | made by the station | [Print a tag for a new object](print-a-tag.md) |
-| *Payloads* | *STL, STEP, PDF drawings, SolidWorks* | *coming* |
+| Payloads: moon rocks, satellites, floor tiles | STL, STEP, PDF drawings, SolidWorks | [Parts](parts/index.md) |
 | *Posters* | *print-ready PDF* | *coming* |
 | *Enclosure decorations* | | *coming* |
 
