@@ -7,7 +7,12 @@ description: "The 16 tiles of real lunar terrain that cover the enclosure floor,
 
 # Moon floor tiles
 
-The 16 tiles of real lunar terrain that cover the enclosure floor, from NASA height maps of the Apollo landing sites, Linne Crater and the Moon's near and far sides.
+![The floor from above: L1-L8 on the left half, R1-R8 on the right, the red line between the halves, the robot hole in blue](image31.png){ width="450" }
+
+The enclosure floor is covered with 16 printed tiles of real lunar terrain,
+made from NASA height maps of the Apollo landing sites, Linné Crater and the
+Moon's near and far sides. Each floor half has 8 tiles, and every site
+appears once per half.
 
 ## Download
 
@@ -32,19 +37,68 @@ The 16 tiles of real lunar terrain that cover the enclosure floor, from NASA hei
 | [`R8_moon_near_side.stl`](R8_moon_near_side.stl) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 6.6 MB |
 <!-- /parts:files -->
 
-## How to use it
+## The sites
 
-!!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the
-          ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or
-          magnet
-    - [ ] Which missions use it
+| Site | Tiles | NASA's map, and on the tile | | Source |
+|---|---|---|---|---|
+| Apollo 11 landing site (Sea of Tranquility) | L6, R7 | 30 x 30 km, height x60; on the tile, relief capped at 8 mm | The first crewed Moon landing. | [NASA](https://science.nasa.gov/3d-resources/apollo-11-landing-site/) |
+| Apollo 12 landing site (Ocean of Storms) | L1, R4 | 60 x 60 km, height x50; relief at true proportion (about 5.4 mm) |  | [NASA](https://science.nasa.gov/3d-resources/apollo-12-landing-site/) |
+| Apollo 14 landing site (Fra Mauro) | L2, R6 | 30 x 30 km, height x35; relief capped at 8 mm |  | [NASA](https://science.nasa.gov/3d-resources/apollo-14-landing-site/) |
+| Apollo 15 landing site (Apennine Mountains) | L8, R5 | 30 x 30 km, height x25; relief capped at 8 mm (11.6 mm true) | The most mountainous of the floor sites. | [NASA](https://science.nasa.gov/3d-resources/apollo-15-landing-site/) |
+| Apollo 16 landing site (Descartes Highlands) | L3, R1 | 30 x 30 km, height x35; relief at true proportion (about 5.4 mm) |  | [NASA](https://science.nasa.gov/3d-resources/apollo-16-landing-site/) |
+| Apollo 17 landing site (Taurus-Littrow) | L5, R3 | 60 x 60 km, height x30; relief at true proportion (about 6.9 mm) | The last crewed Moon landing. | [NASA](https://science.nasa.gov/3d-resources/apollo-17-landing-site/) |
+| Linné Crater | L4, R2 | no scale given; relief squashed to 8 mm (about 30 mm true) | A young crater, thought to be under ten million years old. | [NASA](https://science.nasa.gov/3d-resources/linne-crater/) |
+| Moon far side | L7 | a 78 mm square; relief at true proportion (about 4.5 mm) | The side that always faces away from Earth, crowded with craters. | NASA 3D Resources |
+| Moon near side | R8 | a 78 mm square, 1.75 mm of relief, stretched to 4.5 mm to match | The side that always faces Earth. | NASA 3D Resources |
 
 ## How to make it
 
-!!! check "To fill in"
-    - [ ] Material and colour
-    - [ ] Layer height, infill, and whether it needs supports
-    - [ ] Its size and weight, measured on a printed one
-    - [ ] Anything added after printing: a magnet, a steel washer, a tag
+| | |
+|---|---|
+| Size | Each tile 7.375 x 7.375 in (187.3 mm). 2.5 mm thick at its lowest, about 5 to 8 mm on average, 10 to 14 mm at the highest peaks |
+| Material and infill | PLA, 10% infill (recommended) |
+| Layer height | 0.2 to 0.28 mm |
+| Colour | Grey |
+
+Print each tile **flat side down, with no supports**. They fit a 256 mm bed
+(the team printed them on a Bambu P1S, each well under 8 hours; check the
+slicer's time).
+
+!!! check "To check"
+    - [ ] These tiles came from a folder named `moon_tiles_before_deep_crater`. Check that they are the version the enclosure uses
+
+## How to lay the floor
+
+The 4 x 4 grid is 29.5 in square, which leaves 0.25 in at each wall of the
+30 x 30 in floor. L1 to L8 go on the left half, R1 to R8 on the right.
+
+1. Decide which wall is the top (far) wall. Every tile goes with its
+   **TOP EDGE** arrow pointing at it.
+2. Sort the tiles. Turn each one over and read the label on its bottom: its
+   code (for example L4), the site, "LEFT HALF - TILE 4 OF 8", and the
+   TOP EDGE arrow.
+3. Each half is 2 columns by 4 rows: 1 top-left, 2 top-right, 3 and 4 in
+   the second row, 5 and 6 in the third, 7 and 8 at the bottom (see the
+   picture).
+4. Start with the four centre tiles, **L4, L6, R3 and R5**. Each has a
+   quarter circle cut from its inner corner, and together they make a
+   2.5 in hole. Centre it over the floor's 2.2 in robot hole, about 0.15 in
+   clear all round.
+5. Work outward, each tile in its numbered spot, arrow to the top wall.
+6. Check the seams. Neighbouring edges are blended to the same height, so
+   a tile lines up only with its own neighbours: a step at a seam means a
+   tile in the wrong spot, or turned.
+7. Even out the gap, about 0.25 in between the tiles and each wall.
+
+## Its tag on the station
+
+The station knows the floor as **tag 480**: scanned on a camera tile, it
+opens a card about the Moon. To print the tag, or change its card:
+**Options**, then **Objects and tags...** (needs the PIN), then
+**SAVE TAG AS...**.
+
+## Where it comes from
+
+Height maps from NASA Science, 3D Resources (the table above), made into
+tiles by the Orbital Reach team. Their scripts (`sample.py`,
+`build_tiles.py`, `preview.py`) and notes are not in this manual yet.

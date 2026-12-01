@@ -7,7 +7,9 @@ description: "NASA's asteroid sample return spacecraft, sent to asteroid Bennu, 
 
 # OSIRIS-REx spacecraft
 
-NASA's asteroid sample return spacecraft, sent to asteroid Bennu, at 1:72 in one piece. From the Canadian Space Agency's 3D printing series.
+![](image15.png){ width="300" }
+
+OSIRIS-REx is NASA's asteroid sample return spacecraft, sent to collect material from asteroid Bennu (see [Asteroid Bennu](../asteroid-bennu/index.md)). It was Canada's first part in an asteroid sample return: Canada built its lidar, OLA, which made a 3D map of Bennu.
 
 ## Download
 
@@ -20,16 +22,27 @@ NASA's asteroid sample return spacecraft, sent to asteroid Bennu, at 1:72 in one
 ## How to use it
 
 !!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the
-          ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or
-          magnet
+    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
+    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
     - [ ] Which missions use it
 
 ## How to make it
 
+| | |
+|---|---|
+| Size | 1:72, one piece. The Canadian Space Agency lists it at 3.9 x 8.2 x 3.6 cm. |
+| Material and infill | PLA, 10% infill (recommended) |
+| Colour | Black |
+
 !!! check "To fill in"
-    - [ ] Material and colour
-    - [ ] Layer height, infill, and whether it needs supports
-    - [ ] Its size and weight, measured on a printed one
+    - [ ] Layer height, and whether it needs supports
+    - [ ] Its weight, measured on a printed one
     - [ ] Anything added after printing: a magnet, a steel washer, a tag
+
+## Its tag on the station
+
+The station knows this part as **tag 494**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.
+
+## Where it comes from
+
+The Canadian Space Agency's 3D printing series: <https://www.asc-csa.gc.ca/eng/multimedia/search/image/10182>

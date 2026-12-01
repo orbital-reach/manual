@@ -7,7 +7,10 @@ description: "A simple satellite for the arm to capture: a box body with a dish 
 
 # Satellite payload
 
-A simple satellite for the arm to capture: a box body with a dish and a steel-washer target for the magnet, and two plug-in solar wings. The team's own design.
+![](image23.png){ width="300" }
+![](image24.png){ width="300" }
+
+A simplified satellite made as a payload for the arm: a box-shaped body (the "bus") with a small dish antenna on one side and sockets for two solar wings. It stands in for capturing a free-flying satellite.
 
 ## Download
 
@@ -20,17 +23,32 @@ A simple satellite for the arm to capture: a box body with a dish and a steel-wa
 
 ## How to use it
 
+The top of the bus has a built-in steel-washer target, so the electromagnet end effector can pick it up, and the gripper can grab the top of the bus between the wings.
+
 !!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the
-          ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or
-          magnet
+    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
+    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
     - [ ] Which missions use it
 
 ## How to make it
 
+| | |
+|---|---|
+| Size | Bus 36 x 45 x 48 mm; each wing 65 x 30 x 5 mm. About 146 mm wide with both wings plugged in. |
+| Material and infill | PLA, 10% infill (recommended) |
+| Colour | Black |
+
+Print the solar wing twice, one for each socket.
+
 !!! check "To fill in"
-    - [ ] Material and colour
-    - [ ] Layer height, infill, and whether it needs supports
-    - [ ] Its size and weight, measured on a printed one
+    - [ ] Layer height, and whether it needs supports
+    - [ ] Its weight, measured on a printed one
     - [ ] Anything added after printing: a magnet, a steel washer, a tag
+
+## Its tag on the station
+
+The station knows this part as **tag 486**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.
+
+## Where it comes from
+
+The Orbital Reach team. Made by `payloads/make_payloads.py`, not a download.

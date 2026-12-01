@@ -7,7 +7,10 @@ description: "Snaps onto the ceiling grate, with no tools, to hang payloads from
 
 # Payload clip
 
-Snaps onto the ceiling grate, with no tools, to hang payloads from fishing line. The team's own design.
+![](image51.png){ width="300" }
+![](image50.png){ width="300" }
+
+What hangs payloads from the ceiling: it snaps onto the metal grate with no tools. The [fishing line clip](../fishing-line-clip/index.md) drops through its hole (second picture, from below).
 
 ## Download
 
@@ -20,16 +23,27 @@ Snaps onto the ceiling grate, with no tools, to hang payloads from fishing line.
 ## How to use it
 
 !!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the
-          ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or
-          magnet
+    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
+    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
     - [ ] Which missions use it
 
 ## How to make it
 
+| | |
+|---|---|
+| Size | About 20 x 9 x 4 mm, with a 6 mm hole through the middle for the fishing line clip. |
+| Material and infill | PLA, 50% infill (recommended) |
+| Colour | Black |
+
 !!! check "To fill in"
-    - [ ] Material and colour
-    - [ ] Layer height, infill, and whether it needs supports
-    - [ ] Its size and weight, measured on a printed one
+    - [ ] Layer height, and whether it needs supports
+    - [ ] Its weight, measured on a printed one
     - [ ] Anything added after printing: a magnet, a steel washer, a tag
+
+## Its tag on the station
+
+None: it is smaller than the smallest tag, 20 mm.
+
+## Where it comes from
+
+The Orbital Reach team.

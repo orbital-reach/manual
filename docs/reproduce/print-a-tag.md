@@ -10,6 +10,12 @@ computer has no printer, so you carry the tag over on a **USB stick**.
 
 **You need:** a USB stick, a printer, a ruler, the station PIN.
 
+!!! tip "The parts in this manual already have one"
+    Most parts on the [Parts](parts/index.md) list come with an object and
+    a tag on the station: each part's page says its tag number. For those,
+    skip step 1: choose the part in **Objects and tags...**, and start at
+    step 2.
+
 !!! check "To check: draft written by Claude from the station's code"
     Nobody has yet followed these steps on the real station. Before teachers
     use this page:

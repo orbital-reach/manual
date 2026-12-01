@@ -70,6 +70,7 @@ of its items ask for the [PIN](the-pin.md).
 | Lighting between missions... | the room lights while no mission is open |
 | Clear the Exploration Descent high scores | for the Exploration Descent game |
 | Objects and tags... | the tagged objects the cameras recognise: see [Print a tag](../reproduce/print-a-tag.md) |
+| Open the teachers' manual... | this manual, in its own window: the copy on the station computer, or the website if that copy has not been built (which needs internet) |
 | Mute the background music | silence every song, until it is unticked: see [Music and sound](music-and-sound.md#turn-the-music-off-for-a-while) |
 | Mute the objects' sounds | silence the sounds tagged objects make |
 | Don't stop the arm when it hits hard | **leave this off**: see [The arm stopped](../fix/arm-stopped.md) |
@@ -82,6 +83,7 @@ something on or off; one ending in **...** opens a window.
 
 !!! check "To check"
     - [ ] Open Options on the station and check this list against it
+    - [ ] Retake the picture: it does not show **Open the teachers' manual...**, added 2026-12-01
 
 ## Make, change or hide a mission
 

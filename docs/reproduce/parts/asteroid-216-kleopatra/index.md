@@ -7,7 +7,9 @@ description: "A metal-rich asteroid about 120 km across, shaped like a dog bone.
 
 # Asteroid 216 Kleopatra
 
-A metal-rich asteroid about 120 km across, shaped like a dog bone. From NASA 3D Resources.
+![](image20.png){ width="300" }
+
+Kleopatra is a large metal-rich (M-type) asteroid about 120 km across, shaped like a dog bone. It was found in 1880, is named after Cleopatra VII, and has two small moons, found in 2008: Alexhelios and Cleoselene.
 
 ## Download
 
@@ -20,16 +22,27 @@ A metal-rich asteroid about 120 km across, shaped like a dog bone. From NASA 3D 
 ## How to use it
 
 !!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the
-          ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or
-          magnet
+    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
+    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
     - [ ] Which missions use it
 
 ## How to make it
 
+| | |
+|---|---|
+| Size | No scale given. The file measures about 97 x 37 x 42 in its own units (likely mm). |
+| Material and infill | PLA, 10% infill (recommended) |
+| Colour | Grey |
+
 !!! check "To fill in"
-    - [ ] Material and colour
-    - [ ] Layer height, infill, and whether it needs supports
-    - [ ] Its size and weight, measured on a printed one
+    - [ ] Layer height, and whether it needs supports
+    - [ ] Its weight, measured on a printed one
     - [ ] Anything added after printing: a magnet, a steel washer, a tag
+
+## Its tag on the station
+
+The station knows this part as **tag 489**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.
+
+## Where it comes from
+
+NASA Science, 3D Resources: <https://science.nasa.gov/3d-resources/asteroid-216-kleopatra/>
