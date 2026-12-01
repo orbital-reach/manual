@@ -1,0 +1,596 @@
+# How to edit the manual
+
+The manual is a website built from plain text files. Each page is a
+Markdown file in `docs/`: ordinary text, with a few symbols for bold,
+headings, pictures and the rest. A program called Zensical turns those
+files into the website. `zensical.toml` holds the settings, including the
+menu on the left.
+
+This guide shows **what to type** and **what you get** for every common
+change. The pictures are screenshots of this manual's own website, built
+from the exact text shown above each one.
+
+**Contents**
+
+1. [Open it and watch your changes live](#1-open-it-and-watch-your-changes-live)
+2. [Where everything is](#2-where-everything-is)
+3. [Text: headings, bold, lists, links](#3-text-headings-bold-lists-links)
+4. [Tables](#4-tables)
+5. [Coloured boxes](#5-coloured-boxes)
+6. [Boxes that fold open](#6-boxes-that-fold-open)
+7. [Tabs inside a page](#7-tabs-inside-a-page)
+8. [Keys, icons, checklists and commands](#8-keys-icons-checklists-and-commands)
+9. [Pictures](#9-pictures)
+10. [Add a new page](#10-add-a-new-page)
+11. [Add a new section to the menu](#11-add-a-new-section-to-the-menu)
+12. [Put your changes on the website](#12-put-your-changes-on-the-website)
+13. [When something looks wrong](#13-when-something-looks-wrong)
+
+---
+
+## 1. Open it and watch your changes live
+
+1. In VS Code: **File → Open Folder…** and choose the `arm_manual` folder.
+   Open that folder itself, not a folder around it: the picture settings in
+   section 9 only work this way.
+2. Open a terminal in VS Code (**Terminal → New Terminal**) and type:
+
+   ```bash
+   .venv/bin/zensical serve
+   ```
+
+3. Open <http://localhost:8000> in a browser. Put the browser beside VS
+   Code.
+4. Edit a page and save it (**Ctrl+S**). The browser shows the change
+   by itself a few seconds later. Menu changes show up too, with no
+   restart.
+5. When you are done, click in the terminal and press **Ctrl+C**.
+
+The terminal also prints a **warning** when a link points to a page that
+does not exist. Keep an eye on it.
+
+> **No `.venv` folder?** That happens on a fresh copy of the repo. Make it
+> once:
+> `python3 -m venv .venv && .venv/bin/pip install zensical==0.1.2`
+>
+> **`Error: Address already in use (os error 98)`** means another program is
+> using the address. On a computer running the station, the block coding
+> (`block_bridge`) needs it. Use another one:
+> `.venv/bin/zensical serve -a localhost:8001`, then open
+> <http://localhost:8001>.
+
+VS Code's own Markdown preview (Ctrl+Shift+V) does not know about the boxes,
+tabs or picture options below, so check the look in the browser.
+
+---
+
+## 2. Where everything is
+
+```
+arm_manual/
+├── zensical.toml              settings, and the menu on the left (nav)
+├── HOW-TO-EDIT.md             this guide
+└── docs/                      every page of the website
+    ├── index.md               the Home page
+    ├── operate/               one folder per section
+    │   ├── index.md           the section's front page
+    │   ├── start-the-day.md   a page
+    │   └── images/            that section's pictures
+    ├── fix/
+    ├── teach/
+    └── stylesheets/extra.css  the manual's own looks: the photo and check
+                               boxes, and the frame around pictures
+```
+
+Three things to remember:
+
+- **A page is a `.md` file** in `docs/`.
+- **The menu is the `nav` list** in `zensical.toml`.
+- **Pictures go in the `images/` folder** next to the page.
+
+**To find the file for a page you're looking at:** the web address gives
+the file's path. `…/manual/operate/start-the-day.html` comes from
+`docs/operate/start-the-day.md`. In VS Code, **Ctrl+P** and a few letters of
+the name opens it. The **pencil** button at the top right of every page
+opens that page's file on GitHub. That's handy for a quick text fix from
+any browser.
+
+---
+
+## 3. Text: headings, bold, lists, links
+
+**Type this:**
+
+```markdown
+## Before the students arrive
+
+Double-click **Arm Station** on the desktop. Then wait: the arm takes
+*a few minutes* to wake up.
+
+These two lines are one paragraph,
+because there is no blank line between them.
+
+A blank line starts a new paragraph.
+
+### Check these
+
+- the gripper is empty
+- nothing is left in the enclosure
+
+### Then, in order
+
+1. Wait for the arm to stop moving.
+2. Press **GO HOME**.
+3. Start the first mission.
+
+Stuck? See [Restart the station](../fix/restart-the-station.md).
+```
+
+**You get:**
+
+![Headings, bold, italic, a list, numbered steps and a link](how-to-edit/text.png)
+
+The rule that matters most: **put a blank line between things.** Between
+paragraphs, before and after a list, and before and after a heading. A
+single Enter does *not* start a new line on the website.
+
+| You want | Type |
+|---|---|
+| **bold** | `**bold**` |
+| *italic* | `*italic*` |
+| the page's title (once, on the first line) | `# Title` |
+| a heading | `## Heading` |
+| a smaller heading under it | `### Smaller heading` |
+| a bullet point | `- item` |
+| a numbered step | `1. step` (the numbers count themselves) |
+| a link to another page | `[Start the day](start-the-day.md)` |
+| a link to a page in another section | `[Restart the station](../fix/restart-the-station.md)` |
+| a link to one heading on a page | `[step 3](start-the-day.md#3-connect-the-real-arm)` |
+| a link to a website | `[GitHub](https://github.com)` |
+
+**Links** point at the `.md` file, starting from the folder of the page
+you are writing in: the same folder needs just the name, and `../` steps
+up one folder into another section. While you type a link, VS Code suggests
+file names.
+
+**For a link to one heading**, the part after `#` is that heading's name.
+On the website, click the **¶** beside the heading (point at the heading if
+you can't see it). The address bar then ends in the part you need
+(`#3-connect-the-real-arm`).
+
+The `##` headings are what the **On this page** list on the right of each
+page shows.
+
+---
+
+## 4. Tables
+
+**Type this:**
+
+```markdown
+| It says | What to do |
+|---|---|
+| **ARM AT THE INVISIBLE WALL** | Steer the arm back the way it came. |
+| A red message | Tap it to read what it means. |
+```
+
+**You get:**
+
+![A two-column table](how-to-edit/table.png)
+
+- The first row is the header. The `|---|---|` line under it is required:
+  one `---` per column.
+- **Leave a blank line above the table**, or it comes out as one line of
+  text full of `|` characters.
+- The columns do not need to line up in the file.
+
+---
+
+## 5. Coloured boxes
+
+**Type this:**
+
+```markdown
+!!! note "Note"
+    Something worth knowing.
+
+!!! tip "Tip"
+    A helpful hint.
+
+!!! warning "Warning"
+    Be careful here.
+
+!!! danger "Danger"
+    This can hurt someone or break something.
+
+!!! photo "Photo needed: the station's desktop"
+    A spot where a picture still has to go.
+
+!!! check "To check"
+    - [ ] Something a person must confirm
+```
+
+**You get:**
+
+![Six boxes: note, tip, warning, danger, photo needed, to check](how-to-edit/boxes.png)
+
+- The words in quotes are the box's title. Write whatever fits.
+- **Everything inside the box is pushed in by 4 spaces.** A line that is
+  not pushed in falls out under the box, and the box is left empty.
+- **photo** and **check** are this manual's own. Use them while a page is
+  unfinished, and take them out once it is done.
+- Other types that work: `info`, `example`, `question`, `success`,
+  `failure`.
+
+---
+
+## 6. Boxes that fold open
+
+For a long explanation that most readers can skip.
+
+**Type this:**
+
+```markdown
+??? note "Why does the arm go home first? (click me)"
+    This text stays hidden until someone clicks the title.
+
+???+ tip "This one starts open"
+    The + after the question marks opens it when the page loads.
+```
+
+**You get:**
+
+![A closed box with an arrow, and an open one](how-to-edit/fold-box.png)
+
+It works like the coloured boxes: `???` in place of `!!!`, any of the same
+types, and the text pushed in by 4 spaces.
+
+---
+
+## 7. Tabs inside a page
+
+For the same instructions in a few versions, where the reader picks one.
+
+**Type this:**
+
+```markdown
+=== "On the screen"
+
+    Press **STOP** in the CONTROLS.
+
+=== "Game controller"
+
+    Press **B**.
+
+=== "Control panel"
+
+    Press the big round button.
+```
+
+**You get:** (click a tab to switch)
+
+![Three tabs: On the screen, Game controller, Control panel](how-to-edit/tabs-in-a-page.png)
+
+- A blank line after each `=== "Name"` line.
+- The tab's text pushed in by 4 spaces, just as in a box. If it isn't, the
+  tab comes out empty, with its text below the tabs.
+- Keep the tabs together, with nothing between them that is not pushed in.
+
+For tabs across the top of the website, see
+[section 11](#tabs-across-the-top-instead).
+
+---
+
+## 8. Keys, icons, checklists and commands
+
+**Type this:**
+
+````markdown
+Press ++ctrl+s++ to save.
+
+:material-wrench: Fix &nbsp; :material-camera: Cameras &nbsp; :material-alert: Careful
+
+- [x] Arm switched on
+- [ ] Cameras checked
+
+Type `zensical serve` in the terminal, or show a whole command:
+
+```bash
+cd ~/arm_manual
+```
+````
+
+**You get:**
+
+![Keyboard keys, three icons, a checklist, and commands](how-to-edit/keys-icons-checklist.png)
+
+- **Keys:** `++ctrl+s++`, `++w++`, `++shift+tab++`.
+- **Icons:** `:material-NAME:`. Find a name at
+  <https://pictogrammers.com/library/mdi/> (search "robot", say, and use the
+  name shown, like `:material-robot-industrial:`). Lucide icons work too:
+  `:lucide-camera:`, names from <https://lucide.dev/icons/>.
+- **Checklist:** `- [x]` is ticked, `- [ ]` is empty.
+- **A file name or command:** one pair of backticks inside a sentence. For
+  a whole command on its own line, put three backticks above and below it.
+
+---
+
+## 9. Pictures
+
+### Add a picture
+
+1. Copy the picture: take a screenshot, or right-click the picture file in
+   your file manager and choose Copy.
+2. In VS Code, click in the page where the picture should go and press
+   **Ctrl+V**. (Or drag the file into the page **while holding Shift**.)
+3. VS Code copies the picture into the `images/` folder beside the page and
+   writes a line like this one:
+
+   ```markdown
+   ![alt text](images/the-picture.png)
+   ```
+
+4. **Replace `alt text` with what the picture shows.** Screen readers read
+   it aloud, and it shows if the picture cannot load.
+5. **Rename the file** so its name says what it shows: right-click it in
+   the Explorer → **Rename**. Use small letters and dashes, no spaces:
+   `arm-power-plug.png`. VS Code offers to fix the link in the page. Say
+   yes.
+
+To do it by hand instead: put the file in the `images/` folder next to the
+page and type `![What it shows](images/the-file.png)`.
+
+- **The name in the link must match the file exactly, capitals too.**
+  `Photo.PNG` and `photo.png` are different files to the website. A wrong
+  name gives a broken picture, and **no warning** in the terminal.
+- **Shrink phone photos before adding them.** About 1500 pixels wide is
+  plenty. Every picture goes into the repo and into the offline copy on the
+  station computer.
+
+### Make it smaller, and give it a frame
+
+**Type this:**
+
+```markdown
+![The main window](images/ops-window.png){ .framed width="350" }
+```
+
+**You get:**
+
+![A screenshot shrunk to 350 pixels wide, with a thin frame](how-to-edit/picture-sized.png)
+
+- `width="350"` is the width in pixels. Without it, the picture fills the
+  page's width (or its own width, if that is smaller).
+- `.framed` adds a thin border. The manual's screenshots all have one, so
+  dark pictures don't blend into the website's dark mode.
+- Keep the `{ … }` on the same line as the picture, straight after it.
+
+### Two pictures side by side
+
+**Type this:**
+
+```markdown
+<div class="grid" markdown>
+
+![The mission list](images/mission-list.png){ .framed }
+
+![A mission's briefing](images/mission-briefing.png){ .framed }
+
+</div>
+```
+
+**You get:**
+
+![Two screenshots next to each other](how-to-edit/pictures-side-by-side.png)
+
+Keep the blank lines exactly as shown. On a computer screen, two pictures
+fit side by side. A third one starts a new row.
+
+### A caption under a picture
+
+**Type this:**
+
+```markdown
+<figure markdown="span">
+  ![The Options menu](images/options-menu.png){ .framed width="300" }
+  <figcaption>The Options menu</figcaption>
+</figure>
+```
+
+**You get:**
+
+![A centred picture with a caption in italics under it](how-to-edit/picture-caption.png)
+
+### A picture beside the text
+
+**Type this:**
+
+```markdown
+![The Options menu](images/options-menu.png){ .framed align=right width="200" }
+
+The text after a picture with `align=right` flows down its left side,
+like a picture in a newspaper. Use `align=left` to put the picture on
+the left instead. This works best with a small picture and a paragraph
+or two of text beside it.
+```
+
+**You get:**
+
+![Text with a small picture on its right](how-to-edit/picture-beside-text.png)
+
+### A picture you don't have yet
+
+Leave a **photo** box where it goes (section 5), saying what the picture
+must show:
+
+```markdown
+!!! photo "Photo needed: the arm's smart plug, with its light on"
+    Take it from the front, so the light shows.
+```
+
+Replace the box with the picture once you have it.
+
+---
+
+## 10. Add a new page
+
+Say the new page is "The arm is noisy", in the **Fix & maintain**
+section.
+
+1. **Make the file.** In VS Code's Explorer, right-click `docs/fix/` →
+   **New File** → `arm-is-noisy.md`. Small letters and dashes, no spaces.
+2. **Give it a title** on its first line, then write the page:
+
+   ```markdown
+   # The arm is noisy
+
+   What to do when the arm hums, clicks or grinds.
+   ```
+
+3. **Add it to the menu.** Open `zensical.toml` and find `nav`. Under
+   `"Fix & maintain"`, add a line where the page should appear (the menu
+   keeps this order):
+
+   ```toml
+       { "The arm is noisy" = "fix/arm-is-noisy.md" },
+   ```
+
+   The words in the first quotes are what the menu shows. The second is the
+   file's path, starting inside `docs/`. Keep the comma at the end, and
+   line it up with the lines around it.
+4. **Save both files** and look at the menu in the browser.
+
+If you skip step 3, the page is still built, but nothing in the menu leads
+to it, and **nothing warns you**. If the path in step 3 has a typo, the
+menu shows the entry but clicking it goes nowhere, also with no warning.
+So click your new entry once in the browser.
+
+---
+
+## 11. Add a new section to the menu
+
+The bold names in the left menu (**Operate**, **Fix & maintain**,
+**Teach**…) are sections. Each is a folder in `docs/`. To add one, say
+**Workshop**:
+
+1. **Make a folder:** `docs/workshop/`.
+2. **Make its front page,** `docs/workshop/index.md`:
+
+   ```markdown
+   # Workshop
+
+   Looking after the arm's parts between classes.
+   ```
+
+   Clicking the section's name in the menu opens this page.
+3. **Add its pages** to the folder, as in section 10.
+4. **Add the section to `nav`** in `zensical.toml`, at the place it should
+   appear in the menu. Here it goes between `"Software"` and
+   `"Project records"`:
+
+   ```toml
+     { "Workshop" = [
+         "workshop/index.md",
+         { "Clean the gripper" = "workshop/clean-the-gripper.md" },
+     ] },
+   ```
+
+   The section's name, then its pages in `[ … ]`: the front page first, on
+   its own line, then one line per page. The `] },` closes the section.
+
+**You get:**
+
+![The menu, with the new Workshop section and its page ringed](how-to-edit/new-section-in-menu.png)
+
+**A section that is only one page,** like Hardware today, is one line:
+
+```toml
+  { "Hardware" = "hardware/index.md" },
+```
+
+**Add it to the Home page too,** if it should have a card there. Copy one of
+the cards in `docs/index.md` and change it:
+
+```markdown
+-   :material-hammer-wrench: **[Workshop](workshop/index.md)**
+
+    ---
+
+    Looking after the arm's parts between classes.
+```
+
+### Tabs across the top instead
+
+To show the sections as tabs across the top of the website, add one line
+to the `features` list in `zensical.toml`:
+
+```toml
+  "navigation.tabs",
+```
+
+**You get:** (Workshop is the example section from above)
+
+![The sections as tabs along the top, with the open tab's pages in the left menu](how-to-edit/tabs-across-the-top.png)
+
+The left menu then lists only the pages of the tab that's open. Delete the
+line to go back.
+
+---
+
+## 12. Put your changes on the website
+
+Two copies need updating: the **website** on GitHub, and the **offline copy**
+on the station computer.
+
+**The website:**
+
+1. Check every page you changed in the browser.
+2. Commit. In VS Code's **Source Control** panel (**Ctrl+Shift+G**), check
+   the list of changed files, type a message that says what changed
+   ("Fix: a page for when the arm is noisy"), and press **Commit**. Then
+   press **Sync Changes** (or **Push**). Or, in the terminal:
+
+   ```bash
+   git add docs zensical.toml
+   git commit -m "Fix: a page for when the arm is noisy"
+   git push
+   ```
+
+3. GitHub rebuilds the website by itself. The repo's **Actions** tab shows
+   the build. When it turns green, the change is on
+   <https://orbital-reach.github.io/manual/>. If it turns red, click it to
+   read why.
+
+**The station computer's copy** (it needs internet for the `git pull`):
+
+```bash
+cd ~/arm_manual && git pull && scripts/install-offline.sh --build
+```
+
+**Small text fix from any browser:** the **pencil** button at the top right
+of a page opens it in GitHub's editor. Committing there rebuilds the website
+in the same way. To see the change on the station computer, run the command
+above.
+
+---
+
+## 13. When something looks wrong
+
+Most mistakes give **no warning**. The page just looks wrong. Find what you
+see:
+
+| You see | Why | Fix |
+|---|---|---|
+| An empty box, with its text under it | The text is not pushed in by 4 spaces | Push each line of the box's text in by 4 spaces |
+| A tab with nothing in it, and its text under the tabs | The same: not pushed in | 4 spaces, and a blank line after the `===` line |
+| A line of text full of `\|` where a table should be | No blank line above the table | Add a blank line above it |
+| Two lines joined into one | A single Enter between them | Leave a blank line between them, or make them a list |
+| A broken-picture icon, or just the picture's description | The path or the capitals in the link don't match the file | Compare the link with the file's name in `images/` |
+| The page is missing from the menu | It is not in `nav` | Section 10, step 3 |
+| A menu entry that goes nowhere | A typo in its path in `nav` | Compare it with the file's path inside `docs/` |
+| `page does not exist` in the terminal, with a file name and line | A link to a page that isn't there | Fix the link on that line |
+| `Error: Address already in use (os error 98)` | Something else is using the address | `.venv/bin/zensical serve -a localhost:8001` |
+| The website hasn't changed | Not pushed, or the build failed | Push. Look at the Actions tab on GitHub |
+
+For anything not covered here, Zensical's own documentation is at
+<https://zensical.org/docs/>.

@@ -1,0 +1,16 @@
+{
+  // Read by VS Code when the arm_manual folder itself is open (File > Open Folder).
+  // HOW-TO-EDIT.md, "Add a picture", describes what these do.
+
+  // A picture pasted (Ctrl+V) or dropped (with Shift held) into a page is copied
+  // into an images folder beside that page, where the manual keeps its pictures:
+  // docs/operate/start-the-day.md -> docs/operate/images/<picture>.
+  // Without this, VS Code puts it beside the page itself.
+  "markdown.copyFiles.destination": {
+    "docs/**/*.md": "${documentDirName}/images/${fileName}"
+  },
+
+  // Renaming or moving a picture or a page in the Explorer offers to fix the
+  // links to it. The default is never to.
+  "markdown.updateLinksOnFileMove.enabled": "prompt"
+}

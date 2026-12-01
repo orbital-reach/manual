@@ -3,6 +3,10 @@
 The teachers' manual, as a website. Pages are Markdown files in `docs/`;
 `zensical.toml` puts them together.
 
+**To edit it:** [HOW-TO-EDIT.md](HOW-TO-EDIT.md) shows what to type for
+text, pictures, boxes, tabs, new pages and new sections, with a picture of
+each result.
+
 ## See it while you write
 
 ```bash
@@ -52,8 +56,10 @@ Actions tab shows each build.
 
 1. Make a `.md` file in the right section folder, e.g. `docs/fix/no-camera.md`.
 2. Add it to `nav` in `zensical.toml`, under its section.
-3. Paste or drag photos straight into the page in VS Code: it copies them
-   in and writes the link.
+3. Paste photos straight into the page in VS Code (Ctrl+V, or drag with
+   Shift held): it copies them into an `images/` folder beside the page
+   and writes the link. This needs the `arm_manual` folder itself open in
+   VS Code, for `.vscode/settings.json`.
 
 ## Boxes you can use
 
