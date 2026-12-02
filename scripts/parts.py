@@ -8,6 +8,7 @@ downloads them from the part's page, and the station computer's offline
 copy of the manual has them too.
 
     scripts/parts.py add --name "Moon rock (small)" ~/Downloads/moon-rock/
+    scripts/parts.py sort ~/Downloads/step-and-solidworks/
     scripts/parts.py refresh      # rewrite the download tables and the list
     scripts/parts.py publish      # check, commit the parts, and push
 
@@ -15,6 +16,13 @@ add      copies files into the part's folder, making the folder and its page
          the first time, then runs refresh. Run it again with the same name
          to add files, or newer versions of the same files. It commits
          nothing.
+
+sort     files a whole download among the parts already here: each file goes
+         into the part folder holding a file of the same name (its STL, say),
+         so "half digger 3.0.SLDPRT" joins "half digger 3.0.STL". It looks
+         in folders inside folders too. Files it cannot place are listed, for
+         `add --name`. Then it runs refresh. It commits nothing.
+         --dry-run says where each file would go and copies nothing.
 
 refresh  rewrites, from what is in the folders, each part page's download
          table (between its <!-- parts:files --> lines) and the list on
@@ -403,6 +411,72 @@ def cmd_add(args):
           f'then put it on the website with `scripts/parts.py publish`.')
 
 
+def cmd_sort(args):
+    """File each file under the given folders into the part with its name."""
+    homes = {}
+    for folder in part_folders():
+        for p in part_files(folder):
+            homes.setdefault(p.stem.casefold(), set()).add(folder)
+    files = []
+    for source in args.files:
+        source = Path(source).expanduser()
+        if source.is_dir():
+            # Only each file's own name is checked for junk: the team's
+            # OneDrive folders are named ".SLDPRT files" and ".STEP files".
+            files += sorted(p for p in source.rglob('*')
+                            if p.is_file() and not is_junk(p))
+        elif source.is_file():
+            files.append(source)
+        else:
+            raise Stop(f'{source}: no such file or folder.')
+    if not files:
+        raise Stop('No files to sort.')
+    placed, same, unplaced = [], [], []
+    for p in files:
+        folders = homes.get(p.stem.casefold(), set())
+        if p.suffix.casefold() in PICTURES:
+            unplaced.append(f'{p}: a picture; add it with `add --name` if a '
+                            f'page should show it')
+        elif p.suffix.casefold() not in KINDS:
+            unplaced.append(f'{p}: not a part file')
+        elif len(folders) != 1:
+            why = ('no part has a file named ' + repr(p.stem) if not folders
+                   else 'parts ' + ', '.join(sorted(f.name for f in folders))
+                   + ' all have a file of that name')
+            unplaced.append(f'{p}: {why}')
+        elif p.stat().st_size / (1024 * 1024) > MAX_MB:
+            unplaced.append(f'{p}: over the {MAX_MB} MB limit')
+        else:
+            target = next(iter(folders)) / p.name
+            if target.exists() and target.read_bytes() == p.read_bytes():
+                same.append(target)
+            else:
+                placed.append((p, target))
+    for p, target in placed:
+        word, done = ('replace', 'replaced') if target.exists() else ('add', 'added')
+        if args.dry_run:
+            print(f'would {word} {target.relative_to(ROOT)}')
+        else:
+            shutil.copy2(p, target)
+            print(f'{done} {target.relative_to(ROOT)}')
+    if same:
+        print(f'{len(same)} already there, the same')
+    for line in unplaced:
+        print(f'not placed: {line}')
+    if unplaced:
+        print('\nAdd each one not placed with '
+              '`scripts/parts.py add --name "<its part>" <file>`.')
+    if args.dry_run:
+        print('\n--dry-run: nothing was copied.')
+        return 0
+    for line in refresh(quiet=True):
+        print(f'check: {line}')
+    if placed:
+        print('\nNext: look at the pages with `.venv/bin/zensical serve`, '
+              'then put them on the website with `scripts/parts.py publish`.')
+    return 0
+
+
 def cmd_refresh(args):
     problems = refresh()
     for line in problems:
@@ -528,6 +602,11 @@ def main():
                      help='the part\'s name, e.g. "Moon rock (small)"')
     add.add_argument('--about', help='a sentence saying what it is')
     add.add_argument('files', nargs='+', help='files, or folders of files')
+    sort = sub.add_parser('sort', help='file a download among the parts '
+                          'by matching names')
+    sort.add_argument('--dry-run', action='store_true',
+                      help='say where each file would go, and copy nothing')
+    sort.add_argument('files', nargs='+', help='files, or folders of files')
     sub.add_parser('refresh', help='rewrite the download tables and the list')
     publish = sub.add_parser('publish', help='check, commit the parts, and push')
     publish.add_argument('--yes', action='store_true',
@@ -536,6 +615,8 @@ def main():
     try:
         if args.command == 'add':
             return cmd_add(args) or 0
+        if args.command == 'sort':
+            return cmd_sort(args)
         if args.command == 'refresh':
             return cmd_refresh(args)
         return cmd_publish(args)

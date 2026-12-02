@@ -54,6 +54,32 @@ send changes to GitHub.
     The script keeps each file's name as it is, because a SolidWorks
     assembly finds its parts by their file names.
 
+## STEP and SolidWorks files for parts already here
+
+!!! check "Still to come"
+    - [ ] The STEP and SolidWorks files of the parts here. The team's
+          OneDrive folders for them, `.STEP files` and `.SLDPRT files`,
+          downloaded empty on 2026-12-01; asked for again.
+
+They go in the same folder as the part's STL. When a download holds
+files for many parts, let the script sort them, from the team's
+computer:
+
+```bash
+cd ~/arm_manual
+scripts/parts.py sort --dry-run ~/Downloads/OneDrive-unzipped/
+scripts/parts.py sort ~/Downloads/OneDrive-unzipped/
+```
+
+The first line only says where each file would go. The second copies
+each file into the folder of the part that has a file of the same
+name: `half digger 3.0.SLDPRT` goes beside `half digger 3.0.STL`. It
+looks inside folders within folders too, and adds each file to its
+part's download table. A file whose name matches no part is listed as
+**not placed**: add it with `scripts/parts.py add --name "<its part>"`,
+naming the part as its page does. Then look at the pages, and
+`scripts/parts.py publish`.
+
 ## From a web browser, with a GitHub account
 
 Anyone with a free GitHub account can offer a part. GitHub turns it into a

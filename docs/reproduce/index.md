@@ -9,13 +9,18 @@ its files to download. To add one, see [Add a part's files](add-a-part.md).
 | What | Files | Page |
 |---|---|---|
 | Tags for new objects | made by the station | [Print a tag for a new object](print-a-tag.md) |
-| Payloads: moon rocks, satellites, floor tiles | STL, STEP, PDF drawings, SolidWorks | [Parts](parts/index.md) |
+| Payloads: moon rocks, satellites, floor tiles | STL; STEP and SolidWorks to come | [Parts](parts/index.md) |
 | *Posters* | *print-ready PDF* | *coming* |
 | *Enclosure decorations* | | *coming* |
 
 ## Which file do I want?
 
-Every 3D part comes in four forms. Most teachers only need the first.
+A 3D part can come in four forms. Most teachers only need the first.
+
+!!! note "So far, STL files only"
+    Every part here has its STL file, to print it. The STEP and
+    SolidWorks files are still to come, and each part's page will offer
+    them once they are added.
 
 | File | Use it to | Opens in |
 |---|---|---|
