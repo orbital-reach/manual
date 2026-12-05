@@ -85,7 +85,7 @@ When the station opens, only the mission area is out:
     | *(a picture)* | the camera is working |
     | **STANDBY** | no picture is coming from this camera |
     | **WAITING** | the camera is on, but its picture has paused; it comes back by itself |
-    | **CAMERA FEED OFF** | the camera feed is switched off on the control panel's startup switches |
+    | **CAMERA FEED OFF** | the camera feed is switched off: switch 3, **CAMERA**, on the control panel, or **3 CAMERA FEED** under Startup switches on the screen |
 
 5. **⇅** turns that picture upside down; press it again to undo.
    **⤢** makes that picture the only one in the big grid; **⇲** shows

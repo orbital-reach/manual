@@ -13,7 +13,7 @@ station computer. The station switches it on when it opens.
 |---|---|---|
 | **STANDBY** | no picture is coming from this camera | see below |
 | **WAITING** | the camera is on, but its picture has paused | wait: it comes back by itself |
-| **CAMERA FEED OFF** | the camera feed is switched off on the control panel's startup switches | switch it back on |
+| **CAMERA FEED OFF** | the camera feed is switched off: switch 3, **CAMERA**, on the control panel, or **3 CAMERA FEED** under Startup switches on the screen | switch it back on |
 | *Starting the simulation...* | the SIMULATION side is still starting | wait a few seconds |
 
 Also check the switch at the top of the cameras window: **SIMULATION**

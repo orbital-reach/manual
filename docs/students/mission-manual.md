@@ -12,15 +12,17 @@ first.
           is described wrong
     - [ ] The control panel's section was rewritten on 2026-12-05 from the
           station's map of the panel: try every row on the panel
-    - [ ] Photos: the game controller and the control panel, with their
-          parts labelled
+    - [ ] The control panel's names come from a picture of its top. The
+          knobs' small words (LOOK DOWN, FREE, LOOK FORWARD; DIRECT, HAND,
+          ASSEMBLY) are not confirmed: read them off the panel
+    - [ ] Photo: the game controller, with its parts labelled
 
 ## Pilot Rules
 
 1. **Hands outside the arm's box.** Never reach in while the arm can move.
 2. **Something wrong? Press STOP.** The arm freezes. On the game
-   controller it is **B**. On the control panel it is the **big round
-   button**. Press it again when it is safe to move.
+   controller it is **B**. On the control panel it is the big red
+   **HELP** button. Press it again when it is safe to move.
 3. **Let go, and the arm stops.** The sticks spring back to the middle
    when you let go.
 4. **Go slowly near things.** Choose **Slow** speed.
@@ -124,64 +126,65 @@ MISSION LOG says **GAME CONTROLLER ON**.
 
 ## The Control Panel
 
-!!! photo "Photo needed: the control panel, with each part labelled"
+![The control panel, each part with its number or letter](../operate/images/control-panel-labelled.jpg){ .framed }
 
-Each part has a number or a letter on the picture. Grown-ups: the full
-list is on the [Control Panel](../operate/control-panel.md) page.
+Each part's name is printed on the panel, and each has a number or a
+letter on the picture. Grown-ups: the full list is on the
+[Control Panel](../operate/control-panel.md) page.
 
-**Switch 6 must be on** to fly the arm. When it is off, the panel works
-the screen instead: see SCREEN MODE, below.
+**INPUT (switch 6) must be on** to fly the arm. When it is off, the
+panel works the screen instead: see SCREEN MODE, below.
 
 **The three sticks:**
 
 | Stick | Does |
 |---|---|
-| **Move** (20) | **Local move**: slide the gripper left, right, up or down |
-| **Aim** (21) | **Global move**: turn the whole arm round, or bend it |
-| **Tilt and turn** (22) | point the gripper another way |
+| **BIG MOVE** (20) | slide the gripper left, right, up or down (**Local move** on the screen). Its FORWARD lifts the gripper up |
+| **SMALL MOVE** (21) | turn the whole arm round, or bend it (**Global move** on the screen) |
+| **TILT/TURN** (22) | point the gripper another way |
 
-Every push of a stick is full speed, so near things choose **Slow**.
+Every push of a stick is full speed, so near things choose **SLOW**.
 
 **The buttons:**
 
 | Button | Does |
 |---|---|
-| **Forward** (9) and **Backward** (10) | push the gripper towards what it points at, or pull it back |
-| **Open gripper** (7) and **Close gripper** (8) | hold to open or close the gripper |
-| **Turn left** (15) and **Turn right** (16) | swing the wrist |
-| **Rotate knob** (19) | spin the gripper round |
-| **Go home** (11) | send the arm home |
-| **Switch joint** (13) | in Single joint mode: pick the next joint |
-| **Help / Freeze** (14), the big round button | the arm stops. Press it again to let it move. |
+| **FORWARD** (9) and **BACK** (10) | push the gripper towards what it points at, or pull it back |
+| **OPEN GRIPPER** (7) and **CLOSE GRIPPER** (8) | hold to open or close the gripper |
+| **TURN LEFT** (15) and **TURN RIGHT** (16) | swing the wrist |
+| **ROTATE** knob (19) | turn it to spin the gripper round |
+| **GO HOME** (11) | send the arm home |
+| **SWITCH JOINT** (13) | in Single joint mode: pick the next joint |
+| **HELP** (14), the big red button | the arm stops. Press it again to let it move. |
 
 Most buttons light up while you hold them and they are doing something.
 
-**The two turning switches:**
+**The two knobs:**
 
-| Switch | Left | Middle | Right |
+| Knob | Left | Middle | Right |
 |---|---|---|---|
-| **Head** (17) | Downward | Free | Horizontal |
-| **Mode** (18) | Single joint mode | Manual mode | Assisted mode |
+| **ARM POSITION** (17) | LOOK DOWN | FREE | LOOK FORWARD |
+| **CONTROL MODE** (18) | DIRECT: Single joint mode | HAND: Manual mode | ASSEMBLY: Assisted mode |
 
-**The sliders:** **Arm speed** (24) sets Slow, Normal or Fast. **Volume**
-(23) and **Flashlight** (25) work too.
+**The sliders:** **SPEED** (24) sets Slow, Normal or Fast. **AUDIO** (23)
+is the sound, and **LIGHTS** (25) the flashlight on the arm.
 
-**Switches 1-6** and **Go to rest** (12) are for grown-ups.
+**The switches** (1-6) and **GO REST** (12) are for grown-ups.
 
 ### SCREEN MODE
 
-When a grown-up turns **switch 6 off**, the arm freezes, and the panel
-works the screen instead of the arm. A yellow ring shows which button
-you are on.
+When a grown-up turns **INPUT** (switch 6) **off**, the arm freezes, and
+the panel works the screen instead of the arm. A yellow ring shows which
+button you are on.
 
 | Control | Does |
 |---|---|
-| **Tilt and turn** stick | jumps to the next button that way |
-| **Aim** stick | moves the pointer |
-| **Move** stick | scrolls |
-| **Open gripper** | presses the button the ring is on |
-| **Close gripper** | goes back, or closes a box |
-| the big round button | freezes the arm, as always |
+| **TILT/TURN** stick | jumps to the next button that way |
+| **SMALL MOVE** stick | moves the pointer |
+| **BIG MOVE** stick | scrolls |
+| **OPEN GRIPPER** | presses the button the ring is on |
+| **CLOSE GRIPPER** | goes back, or closes a box |
+| **HELP**, the big red button | freezes the arm, as always |
 
 ## Problems and Fixes
 
