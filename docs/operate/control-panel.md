@@ -1,4 +1,4 @@
-# The control panel
+# The control panel { .no-section-numbers }
 
 Every switch, button, stick, knob, slider, light and display on the
 control panel, and what it does. Find the part's number or letter in the

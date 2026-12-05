@@ -16,7 +16,7 @@ About **5 minutes**, most of it waiting. Do this before the students arrive.
           changes: switch 1 wakes the computer and switch 2 opens the
           station.
 
-## 1. Open the station
+## Open the station
 
 Double-click **Arm Station** on the desktop.
 
@@ -27,7 +27,7 @@ Two windows open: the **main window** with the missions and controls, and
 the **cameras window**. [Find your way around the screens](the-screens.md)
 shows what is in each.
 
-## 2. Wait for the arm to switch on
+## Wait for the arm to switch on
 
 If the arm and the camera computer are off, the station switches them on by
 itself. **The arm takes about two minutes.** You do not need to press
@@ -42,7 +42,7 @@ move the arm **on the screen**, in the simulation, and nothing a student
 does there moves the real arm. Students can practise like this as long as
 you like. See [The real arm and the arm on the screen](real-arm-and-screen-arm.md).
 
-## 3. Connect the real arm
+## Connect the real arm
 
 1. Press **CHOOSE A MISSION**, so that the ARM VIEW slides out on the left.
 2. At the top of the ARM VIEW, press **SWITCH TO REAL ARM**, then **Yes**.
@@ -52,7 +52,7 @@ you like. See [The real arm and the arm on the screen](real-arm-and-screen-arm.m
 
 !!! photo "Photo needed: SWITCH TO REAL ARM at the top of the ARM VIEW"
 
-## 4. Send the arm home
+## Send the arm home
 
 When you are ready to start, open **ARM POSES** at the top of the ARM VIEW
 and press **GO HOME**.

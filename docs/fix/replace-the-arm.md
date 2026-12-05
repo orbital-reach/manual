@@ -27,7 +27,7 @@ whatever opens the arm's base bolts and the plate's screws.
     280s (M5, Pi, and the rest) look the same but have a different computer,
     and the station cannot use them.
 
-## 1. Rest the arm and switch everything off
+## Rest the arm and switch everything off
 
 1. Open **ARM POSES** in the ARM VIEW and press **GO TO REST POSE**. Wait
    for the arm to stop. (A worn-out arm may not get there: then skip this.)
@@ -36,7 +36,7 @@ whatever opens the arm's base bolts and the plate's screws.
    ARM** row says **PLUG OFF**
    ([Power Switches](arm-wont-switch-on.md#power-switches)).
 
-## 2. Mark everything, then take the old arm out
+## Mark everything, then take the old arm out
 
 The floor of the enclosure lifts off in two halves, once everything on it
 has been taken off. The arm's base and its cords are underneath.
@@ -62,7 +62,7 @@ has been taken off. The arm's base and its cords are underneath.
    somewhere safe with its screws.
 6. Undo the base and lift the old arm out.
 
-## 3. Put the new arm in
+## Put the new arm in
 
 1. Stand it on the marks, facing the arrow, and fix the base down as the
    old one was.
@@ -76,7 +76,7 @@ has been taken off. The arm's base and its cords are underneath.
 !!! danger "Cords only with the power off"
     Plug and unplug the arm's cords only while its plug is OFF.
 
-## 4. Switch the new arm on
+## Switch the new arm on
 
 1. Check the **router** is on: the arm and the station computer talk
    through it.
@@ -85,7 +85,7 @@ has been taken off. The arm's base and its cords are underneath.
 3. **Wait two minutes** for the arm's computer to start. Its own screen,
    if one is plugged in, shows a desktop when it is ready.
 
-## 5. Run the set-up program
+## Run the set-up program
 
 The station must be **closed** (it is, after SHUT DOWN).
 
@@ -167,7 +167,7 @@ Nothing on the arm moves. It:
 This only looks. Use it after moving a cord, or any day the arm seems
 wrong. The station must be closed.
 
-## 6. The first flight
+## The first flight
 
 1. Put the floor back.
 2. Open the station. Check **TOOL** names the tool on the arm.

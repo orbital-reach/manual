@@ -22,7 +22,7 @@ on a USB stick or already on the station computer.
     - [ ] Steps along the path: type a tag's name (`tag_12`) for a mission
           you made, and check assisted mode's PATH offers it
 
-## 1. Open the mission page
+## Open the mission page
 
 - **To make a new mission:** in the mission list, press **Options**, then
   **Make a new mission...**
@@ -35,7 +35,7 @@ rest of it.
 
 ![The top of the mission form](images/editor-top.png){ .framed width="560" }
 
-## 2. Name it, and say what it is about
+## Name it, and say what it is about
 
 | On the form | What to put |
 |---|---|
@@ -44,7 +44,7 @@ rest of it.
 | **What is this mission about?** | The briefing: a few lines the students read before they start. |
 | **Picture shown with the briefing** | Optional. Press **Choose a picture**. |
 
-## 3. Write the steps
+## Write the steps
 
 Each step is one thing for the students to do.
 
@@ -59,14 +59,14 @@ Students see one step at a time, with **NEXT** and **BACK**. Keep each step
 short: one action, in words a seven-year-old can read. LISTEN can read it
 aloud to them.
 
-## 4. The finished page
+## The finished page
 
 | On the form | What it does |
 |---|---|
 | **Picture shown when the mission is finished** | Optional. Shown under MISSION ACCOMPLISHED. |
 | **Offer Exploration Descent on the finished page, for students waiting for the teacher** | Tick it to offer the landing game while the group waits for you. Off for a new mission. |
 
-## 5. Music, lighting, and the path
+## Music, lighting, and the path
 
 ![The bottom of the mission form](images/editor-bottom.png){ .framed width="560" }
 
@@ -98,7 +98,7 @@ Once **Give this mission its own lighting** is ticked:
 If the form says **This station has no LED strips set up**, the lighting is
 still saved with the mission and shows on a station that has them.
 
-## 6. Save it
+## Save it
 
 Press **SAVE**. The station goes back to the mission list with your mission
 picked out. Missions you made are listed under **All missions** and

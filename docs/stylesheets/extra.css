@@ -50,3 +50,88 @@
   border: 1px solid var(--md-default-fg-color--lighter);
   border-radius: 6px;
 }
+
+/* Sections that fold, numbered: javascripts/sections.js.
+
+     <h2 class="fold-heading"><button class="fold-toggle"></button>
+       <span class="fold-num">2</span>Wait for the arm ...</h2>
+     <div class="fold-body">... the section ...</div>
+
+   The arrow sits in the margin left of the heading, so the heading's words
+   line up with the text under them. The same chevron as the ??? boxes. */
+
+.md-typeset .fold-heading {
+  position: relative;
+  cursor: pointer;
+}
+.md-typeset .fold-toggle {
+  position: absolute;
+  top: 0;
+  left: -0.8rem;
+  width: 0.75rem;
+  height: 1.4em;              /* one line of an h2: the arrow centres on it */
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0.1rem;
+  background: none;
+  font-size: inherit;
+  cursor: pointer;
+}
+.md-typeset h3 .fold-toggle {
+  height: 1.5em;              /* an h3's line is taller, for its size */
+}
+.md-typeset .fold-toggle::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--md-default-fg-color--lighter);
+  -webkit-mask: var(--md-details-icon) center / 0.75rem no-repeat;
+  mask: var(--md-details-icon) center / 0.75rem no-repeat;
+  transition: transform 0.25s, background-color 0.25s;
+}
+.md-typeset .fold-toggle[aria-expanded="true"]::before {
+  transform: rotate(90deg);
+}
+.md-typeset .fold-heading:hover .fold-toggle::before,
+.md-typeset .fold-toggle:focus-visible::before {
+  background-color: var(--md-accent-fg-color);
+}
+.md-typeset .fold-toggle:focus-visible {
+  outline: 0.1rem solid var(--md-accent-fg-color);
+  outline-offset: 0.1rem;
+}
+/* Wider screens have more margin: the arrow moves out with it. */
+@media screen and (min-width: 76.25em) {
+  .md-typeset .fold-toggle {
+    left: -1.1rem;
+  }
+}
+
+.md-typeset .fold-num,
+.md-nav--secondary .fold-num {
+  margin-right: 0.45em;
+  color: var(--md-default-fg-color--light);
+  font-variant-numeric: tabular-nums;
+}
+/* In the "On this page" list, a long entry wraps under its words. */
+.md-nav--secondary .fold-numbered {
+  display: flex;
+}
+.md-nav--secondary .fold-numbered > .fold-num {
+  flex: none;
+}
+
+/* Paper gets every section, open, and no arrows. Chrome prints a section
+   closed with hidden="until-found" anyway; a browser that reads it as plain
+   `hidden` leaves the section off the paper without this (tried 2026-12-05:
+   Chrome, the script made to write plain `hidden`, with and without it). */
+@media print {
+  .md-typeset .fold-body[hidden] {
+    display: block !important;
+    content-visibility: visible !important;
+  }
+  .md-typeset .fold-toggle {
+    display: none;
+  }
+}

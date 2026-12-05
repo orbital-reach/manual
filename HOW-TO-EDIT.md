@@ -78,8 +78,11 @@ arm_manual/
     │   └── images/            that section's pictures
     ├── fix/
     ├── teach/
-    └── stylesheets/extra.css  the manual's own looks: the photo and check
-                               boxes, and the frame around pictures
+    ├── stylesheets/extra.css  the manual's own looks: the photo and check
+    │                          boxes, the frame around pictures, and the
+    │                          sections' arrows and numbers
+    └── javascripts/sections.js  numbers each page's sections and makes
+                               them fold (section 3)
 ```
 
 Three things to remember:
@@ -139,13 +142,13 @@ single Enter does *not* start a new line on the website.
 | **bold** | `**bold**` |
 | *italic* | `*italic*` |
 | the page's title (once, on the first line) | `# Title` |
-| a heading | `## Heading` |
+| a heading | `## Heading` (no number: the website adds it) |
 | a smaller heading under it | `### Smaller heading` |
 | a bullet point | `- item` |
 | a numbered step | `1. step` (the numbers count themselves) |
 | a link to another page | `[Start the day](start-the-day.md)` |
 | a link to a page in another section | `[Restart the station](../fix/restart-the-station.md)` |
-| a link to one heading on a page | `[step 3](start-the-day.md#3-connect-the-real-arm)` |
+| a link to one heading on a page | `[step 3](start-the-day.md#connect-the-real-arm)` |
 | a link to a website | `[GitHub](https://github.com)` |
 
 **Links** point at the `.md` file, starting from the folder of the page
@@ -156,10 +159,30 @@ file names.
 **For a link to one heading**, the part after `#` is that heading's name.
 On the website, click the **¶** beside the heading (point at the heading if
 you can't see it). The address bar then ends in the part you need
-(`#3-connect-the-real-arm`).
+(`#connect-the-real-arm`). The number in front of a heading is not part of
+its name.
 
 The `##` headings are what the **On this page** list on the right of each
 page shows.
+
+**Headings number and fold themselves.** On a page with two or more `##`
+headings, the website numbers them 1, 2, 3, and gives each `###` under one
+a letter: 2a, 2b. The **On this page** list shows the same numbers. Click
+a heading to fold its section away, and click it again to open it. Every
+section starts open, and printing a page prints all of it.
+
+![Start the day: section 2 folded away, and the numbers in the On this page list](how-to-edit/sections.png)
+
+- **Don't type the numbers.** Add, move or delete a heading and the rest
+  renumber themselves. A page with only one `##` heading gets none.
+- **To turn the numbers off on one page**, where they would be mixed up
+  with numbers of its own (the control panel page, whose parts are
+  numbered 1-25 and lettered A-M), add `{ .no-section-numbers }` to the
+  end of the title line. Its sections still fold.
+
+  ```markdown
+  # The control panel { .no-section-numbers }
+  ```
 
 ---
 

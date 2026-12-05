@@ -85,5 +85,5 @@ is if it is in the wrong socket. It changes nothing:
 ~/arm_ws/scripts/new_arm_setup.py --check
 ```
 
-See [Replace the arm](../fix/replace-the-arm.md#5-run-the-set-up-program)
+See [Replace the arm](../fix/replace-the-arm.md#run-the-set-up-program)
 for what it says.
