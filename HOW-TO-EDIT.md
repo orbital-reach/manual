@@ -523,8 +523,10 @@ So click your new entry once in the browser.
 
 ## 11. Add a new section to the menu
 
-The bold names in the left menu (**Operate**, **Fix & maintain**,
-**Teach**…) are sections. Each is a folder in `docs/`. To add one, say
+The names with an arrow in the left menu (**Operate**, **Fix &
+maintain**, **Teach**…) are sections. Each is a folder in `docs/`. The
+arrow opens and closes the list of the section's pages; the section
+holding the page you are reading opens by itself. To add one, say
 **Workshop**:
 
 1. **Make a folder:** `docs/workshop/`.
@@ -536,7 +538,8 @@ The bold names in the left menu (**Operate**, **Fix & maintain**,
    Looking after the arm's parts between classes.
    ```
 
-   Clicking the section's name in the menu opens this page.
+   Clicking the section's name in the menu opens this page. Clicking its
+   arrow opens the list of its pages without leaving the page you are on.
 3. **Add its pages** to the folder, as in section 10.
 4. **Add the section to `nav`** in `zensical.toml`, at the place it should
    appear in the menu. Here it goes between `"Software"` and
@@ -556,10 +559,11 @@ The bold names in the left menu (**Operate**, **Fix & maintain**,
 
 ![The menu, with the new Workshop section and its page ringed](how-to-edit/new-section-in-menu.png)
 
-**A section that is only one page,** like Hardware today, is one line:
+**A section that is only one page,** like Software today, is one line,
+with no arrow:
 
 ```toml
-  { "Hardware" = "hardware/index.md" },
+  { "Software" = "software/index.md" },
 ```
 
 **Add it to the Home page too,** if it should have a card there. Copy one of
@@ -582,7 +586,8 @@ to the `features` list in `zensical.toml`:
   "navigation.tabs",
 ```
 
-**You get:** (Workshop is the example section from above)
+**You get:** (with this many sections, the row of tabs runs past the
+right edge, and the example Workshop with it)
 
 ![The sections as tabs along the top, with the open tab's pages in the left menu](how-to-edit/tabs-across-the-top.png)
 

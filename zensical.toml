@@ -96,7 +96,6 @@ features = [
   "navigation.footer",
   "navigation.indexes",
   "navigation.path",
-  "navigation.sections",
   "navigation.top",
   "search.highlight",
 ]
