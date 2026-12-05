@@ -325,8 +325,7 @@ cd ~/arm_manual
 - **Checklist:** `- [x]` is ticked, `- [ ]` is empty.
 - **A file name or command:** one pair of backticks inside a sentence. For
   a whole command on its own line, put three backticks above and below it.
-- **Write every command so it can be pasted without being understood.**
-  A teacher may never have used a terminal. So:
+- **Write every command so it works when pasted as it is:**
     - Put the folder in the command: start it with `cd ~/arm_manual &&`
       (or `cd ~/arm_ws &&`), or give the program's whole path, as in
       `~/arm_ws/scripts/new_arm_setup.py`. A command that works only from

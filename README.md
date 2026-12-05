@@ -9,8 +9,6 @@ each result.
 
 ## How to use the commands on this page
 
-You do not need to understand them: copy each grey box whole and paste it.
-
 1. Open a terminal: press **Ctrl+Alt+T**.
 2. Copy the command (the copy button at the top right of the box).
 3. Paste it into the terminal with **Ctrl+Shift+V**. Plain Ctrl+V does not

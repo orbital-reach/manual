@@ -1,8 +1,8 @@
 # Type a command in the terminal
 
-A few jobs in this manual are done by typing a command into a window
-called the **terminal**: checking the arm's cords, for example. You do not
-need to understand the command. Copy it from the manual and paste it in.
+A few jobs in this manual are done with a command in a window called the
+**terminal**: checking the arm's cords, for example. Copy the command from
+the manual and paste it in.
 
 !!! check "To check: drafted by Claude"
     - [ ] On the station computer, open the Manual icon and check that a
