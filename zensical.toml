@@ -24,7 +24,7 @@ nav = [
   { "Glossary" = "glossary.md" },
   { "Running the Exhibit" = [
       "operate/index.md",
-      { "Daily Tasks" = [
+      { "Startup, Missions and Shutdown" = [
           { "Daily Startup" = "operate/start-the-day.md" },
           { "Running Missions" = "operate/run-a-mission.md" },
           { "Daily Shutdown" = "operate/end-the-day.md" },
@@ -34,15 +34,17 @@ nav = [
           { "Real Arm and Simulation" = "operate/real-arm-and-screen-arm.md" },
           { "Arm Controls" = "operate/control-the-arm.md" },
           { "Control Panel" = "operate/control-panel.md" },
-      ] },
-      { "Occasional Tasks" = [
           { "Station PIN" = "operate/the-pin.md" },
-          { "Mission Editing" = "operate/make-a-mission.md" },
-          { "Music and Sound" = "operate/music-and-sound.md" },
-          { "Arm Tools" = "operate/change-the-tool.md" },
       ] },
-      { "Extra Activities" = [
+      { "Sound and Mission Editing" = [
+          { "Music and Sound" = "operate/music-and-sound.md" },
+          { "Mission Editing" = "operate/make-a-mission.md" },
+      ] },
+      { "Arm Tools and Lidar Scanning" = [
+          { "Arm Tools" = "operate/change-the-tool.md" },
           { "Lidar Scanning" = "operate/scan-with-the-lidar.md" },
+      ] },
+      { "Block Coding and Landing Game" = [
           { "Block Coding" = "operate/block-coding.md" },
           { "Exploration Descent" = "operate/exploration-descent.md" },
       ] },

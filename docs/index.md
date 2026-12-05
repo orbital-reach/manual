@@ -35,8 +35,9 @@ teach with it, and how to make new parts yourself.
 
     ---
 
-    Switching the exhibit on and off, moving the arm, and running
-    missions with a class.
+    Switching the exhibit on and off, running missions with a class, the
+    screens and controls, the sound, writing missions, the arm's tools,
+    and block coding.
 
 -   :material-wrench: **[Troubleshooting & Maintenance](fix/index.md)**
 

@@ -1,11 +1,12 @@
 # Running the Exhibit
 
-How to run the exhibit: switching it on, moving the arm, running missions
-with students, and switching it off. If you have never seen the exhibit,
-read [Project Background](../start-here.md) first. It explains what the
-enclosure, the station and the two monitors are.
+How to run the exhibit: switching it on and off, running missions, the
+screens and controls, the sound, writing missions, changing the tool on
+the arm's end, and the activities besides missions. If you have never seen
+the exhibit, read [Project Background](../start-here.md) first. It explains
+what the enclosure, the station and the two monitors are.
 
-## Daily Tasks
+## Startup, Missions and Shutdown
 
 | Page | What it tells you | How long |
 |---|---|---|
@@ -23,25 +24,31 @@ Read these before your first class.
 | [Real Arm and Simulation](real-arm-and-screen-arm.md) | The controls move either the real arm or a copy of it drawn on the screen. How to tell which one is moving, and how to switch between them. |
 | [Arm Controls](control-the-arm.md) | What each on-screen stick, slider and button does to the arm, the game controller's buttons, the STOP button, and the three ways of moving the arm (modes). |
 | [Control Panel](control-panel.md) | Every switch, stick, button, light and display on the control panel, by the number or letter on its picture. |
+| [Station PIN](the-pin.md) | Which buttons are for teachers only and ask for a number code, the PIN, first; and how to change the PIN. |
 
-## Occasional Tasks
+## Sound and Mission Editing
 
 | Page | Read it when you want to... |
 |---|---|
-| [Station PIN](the-pin.md) | know which buttons are for teachers only and ask for the PIN, or change the PIN. |
-| [Mission Editing](make-a-mission.md) | write a mission of your own, change one the station came with, or hide one from the list. |
 | [Music and Sound](music-and-sound.md) | turn the sound down or off, choose what plays between and during missions, or add songs. |
-| [Arm Tools](change-the-tool.md) | take the gripper off the end of the arm and fit something else (the other gripper, the magnet or the lidar), or change where the arm's starting and resting positions are. |
+| [Mission Editing](make-a-mission.md) | write a mission of your own, change one the station came with, or hide one from the list. |
 
-## Extra Activities
-
-Things to do with the exhibit besides missions.
+## Arm Tools and Lidar Scanning
 
 | Page | Read it when you want to... |
 |---|---|
+| [Arm Tools](change-the-tool.md) | take the gripper off the end of the arm and fit something else (the other gripper, the magnet or the lidar), or change where the arm's starting and resting positions are. |
 | [Lidar Scanning](scan-with-the-lidar.md) | use the lidar, a spinning laser scanner, to build a 3D picture of the inside of the enclosure. |
+
+## Block Coding and Landing Game
+
+Two things for students to do besides missions. Neither moves the real
+arm.
+
+| Page | Read it when you want to... |
+|---|---|
 | [Block Coding](block-coding.md) | let students write a program of blocks, as in Scratch, that moves the arm on the screen. |
-| [Exploration Descent](exploration-descent.md) | offer a group that has finished its mission a short landing game while they wait. It does not move the arm. |
+| [Exploration Descent](exploration-descent.md) | offer a group that has finished its mission a short game while they wait: landing a spacecraft on a pad. |
 
 ## Troubleshooting
 

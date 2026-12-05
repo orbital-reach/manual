@@ -6,8 +6,9 @@
    opens it. Every section starts open.
 
    In the menu on the left, every entry after Home gets a number (3 Running
-   the Exhibit), each entry inside a section a letter (3a Daily Tasks), and
-   each page inside such a group a number again (3a1 Daily Startup), in the
+   the Exhibit), each entry inside a section a letter (3a Startup, Missions
+   and Shutdown), and each page inside such a group a number again (3a1
+   Daily Startup), in the
    order of `nav` in zensical.toml. These numbers are not the page's own
    section numbers.
 

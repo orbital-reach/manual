@@ -542,7 +542,7 @@ holding the page you are reading opens by itself.
 The menu numbers itself, in the order of `nav` in `zensical.toml`: every
 entry after Home gets a number, each entry inside a section a letter, and
 each page inside a group a number again (**3** Running the Exhibit, **3a**
-Daily Tasks, **3a1** Daily Startup). Don't type them; moving an entry in
+Startup, Missions and Shutdown, **3a1** Daily Startup). Don't type them; moving an entry in
 `nav` renumbers the rest. These are not the page's own section numbers
 (section 3).
 
@@ -600,8 +600,8 @@ the cards in `docs/index.md` and change it:
 ### Groups inside a section
 
 A section with many pages is split into groups, so that its list stays
-short: **Running the Exhibit** has Daily Tasks, Screens and Controls,
-Occasional Tasks and Extra Activities, and **Mission Guides** has three.
+short: **Running the Exhibit** has five (Startup, Missions and Shutdown;
+Screens and Controls; and three more), and **Mission Guides** has three.
 A group has an arrow like a section, but no page or folder of its own: its
 pages stay in the section's folder. In `nav`, a group is a name and its
 pages in `[ … ]`, inside the section:
@@ -609,7 +609,7 @@ pages in `[ … ]`, inside the section:
 ```toml
   { "Running the Exhibit" = [
       "operate/index.md",
-      { "Daily Tasks" = [
+      { "Startup, Missions and Shutdown" = [
           { "Daily Startup" = "operate/start-the-day.md" },
           { "Running Missions" = "operate/run-a-mission.md" },
           { "Daily Shutdown" = "operate/end-the-day.md" },
@@ -620,6 +620,14 @@ pages in `[ … ]`, inside the section:
 
 The section's front page (`operate/index.md`) lists the same groups, with
 the same names and its pages in the same order: change both together.
+
+**Name a group by what is in it.** Someone who has never seen the exhibit
+should be able to guess its pages from the name alone: **Sound and Mission
+Editing**, **Block Coding and Landing Game**. Not by how often it is
+needed (*Occasional Tasks*), and not with a word that could hold anything
+(*Extra Activities*, *Other*, *More*). If no short name covers every page in
+a group, the pages belong in different groups, or beside other pages they
+are more like.
 
 ### Tabs across the top instead
 
