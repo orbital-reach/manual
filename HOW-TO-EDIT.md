@@ -188,7 +188,7 @@ a letter: 2a, 2b. The **On this page** list shows the same numbers. Click
 a heading to fold its section away, and click it again to open it. Every
 section starts open, and printing a page prints all of it.
 
-![Start the day: section 2 folded away, and the numbers in the On this page list](how-to-edit/sections.png)
+![Daily Startup: section 2 folded away, and the numbers in the On this page list](how-to-edit/sections.png)
 
 - **Don't type the numbers.** Add, move or delete a heading and the rest
   renumber themselves. A page with only one `##` heading gets none.
@@ -198,7 +198,7 @@ section starts open, and printing a page prints all of it.
   end of the title line. Its sections still fold.
 
   ```markdown
-  # The control panel, part by part { .no-section-numbers }
+  # Control Panel { .no-section-numbers }
   ```
 
 ---
@@ -530,7 +530,15 @@ So click your new entry once in the browser.
 The names with an arrow in the left menu (**Running the Exhibit**,
 **Troubleshooting & Maintenance**, **Mission Guides**…) are sections. Each is a folder in `docs/`. The
 arrow opens and closes the list of the section's pages; the section
-holding the page you are reading opens by itself. To add one, say
+holding the page you are reading opens by itself.
+
+The menu numbers itself, in the order of `nav` in `zensical.toml`: every
+entry after Home gets a number, and each page inside a section a letter
+(**4** Running the Exhibit, **4b** Daily Startup). Don't type them; moving
+an entry in `nav` renumbers the rest. These are not the page's own section numbers
+(section 3).
+
+To add a section, say
 **Workshop**:
 
 1. **Make a folder:** `docs/workshop/`.
@@ -547,7 +555,7 @@ holding the page you are reading opens by itself. To add one, say
 3. **Add its pages** to the folder, as in section 10.
 4. **Add the section to `nav`** in `zensical.toml`, at the place it should
    appear in the menu. Here it goes between `"Software"` and
-   `"Project records"`:
+   `"Project Records"`:
 
    ```toml
      { "Workshop" = [
