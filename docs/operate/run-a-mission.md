@@ -9,7 +9,7 @@ can [make your own](#make-change-or-hide-a-mission).
           anything that differs
     - [ ] Does LISTEN (reading the page aloud) work in the trailer?
 
-## 1. Choose a mission
+## Choose a mission
 
 On the WELCOME page, press **CHOOSE A MISSION**.
 
@@ -28,13 +28,13 @@ A **simulation mission** is flown on the arm on the screen: if the real
 arm is in use, press **SWITCH TO SIMULATION** first. See
 [Simulation missions](../teach/index.md#simulation-missions).
 
-## 2. Read the briefing
+## Read the briefing
 
 ![A mission's briefing](images/mission-briefing.png){ .framed width="480" }
 
 The briefing says what the mission is about. Press **START MISSION**.
 
-## 3. Do the steps
+## Do the steps
 
 ![A mission step](images/mission-step1.png){ .framed width="480" }
 
@@ -44,7 +44,7 @@ class is on (**STEP 1 OF 4**).
 
 Where a page has a **LISTEN** button, it reads the page aloud.
 
-## 4. Finish
+## Finish
 
 ![The finish page](images/mission-complete.png){ .framed width="480" }
 

@@ -9,7 +9,7 @@ About **3 minutes**. You need the station [PIN](the-pin.md).
           left on? Add how.
     - [ ] Anything else to switch off or lock in the trailer
 
-## 1. Rest the arm
+## Rest the arm
 
 If the real arm is being controlled, open **ARM POSES** at the top of the
 ARM VIEW and press **GO TO REST POSE**. The arm goes home, then down into
@@ -23,7 +23,7 @@ If the controls are moving the arm on the screen, press **SWITCH TO REAL
 ARM** first, then GO TO REST POSE. See
 [The real arm and the arm on the screen](real-arm-and-screen-arm.md).
 
-## 2. Press SHUT DOWN
+## Press SHUT DOWN
 
 **SHUT DOWN** is at the top right of the main window.
 
