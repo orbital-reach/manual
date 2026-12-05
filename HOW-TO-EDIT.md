@@ -30,13 +30,19 @@ from the exact text shown above each one.
 
 ## 1. Open it and watch your changes live
 
-1. In VS Code: **File → Open Folder…** and choose the `arm_manual` folder.
-   Open that folder itself, not a folder around it: the picture settings in
-   section 9 only work this way.
-2. Open a terminal in VS Code (**Terminal → New Terminal**) and type:
+**The first time on a computer**, set the manual up as the
+[README](README.md#set-it-up-on-your-computer-once) says (two commands to
+paste), and install VS Code from <https://code.visualstudio.com>. Then,
+each time:
+
+1. In VS Code: **File → Open Folder…**, open **Home**, and choose the
+   `arm_manual` folder. Open that folder itself, not a folder around it:
+   the picture settings in section 9 only work this way.
+2. Open a terminal in VS Code (**Terminal → New Terminal**). Copy this,
+   paste it into the terminal with **Ctrl+Shift+V**, and press **Enter**:
 
    ```bash
-   .venv/bin/zensical serve
+   cd ~/arm_manual && env -u PYTHONPATH .venv/bin/zensical serve
    ```
 
 3. Open <http://localhost:8000> in a browser. Put the browser beside VS
@@ -49,15 +55,22 @@ from the exact text shown above each one.
 The terminal also prints a **warning** when a link points to a page that
 does not exist. Keep an eye on it.
 
-> **No `.venv` folder?** That happens on a fresh copy of the repo. Make it
-> once:
-> `python3 -m venv .venv && .venv/bin/pip install zensical==0.1.2`
+> **`No such file or directory`?** The program that builds the manual is
+> not installed on this computer yet. Paste this once (it needs internet),
+> then step 2's command again:
+>
+> ```bash
+> cd ~/arm_manual && scripts/install-offline.sh --build
+> ```
 >
 > **`Error: Address already in use (os error 98)`** means another program is
 > using the address. On a computer running the station, the block coding
-> (`block_bridge`) needs it. Use another one:
-> `.venv/bin/zensical serve -a localhost:8001`, then open
-> <http://localhost:8001>.
+> (`block_bridge`) needs it. Use this instead, then open
+> <http://localhost:8001>:
+>
+> ```bash
+> cd ~/arm_manual && env -u PYTHONPATH .venv/bin/zensical serve -a localhost:8001
+> ```
 
 VS Code's own Markdown preview (Ctrl+Shift+V) does not know about the boxes,
 tabs or picture options below, so check the look in the browser.
@@ -335,6 +348,20 @@ cd ~/arm_manual
 - **Checklist:** `- [x]` is ticked, `- [ ]` is empty.
 - **A file name or command:** one pair of backticks inside a sentence. For
   a whole command on its own line, put three backticks above and below it.
+- **Write every command so it works when pasted as it is:**
+    - Put the folder in the command: start it with `cd ~/arm_manual &&`
+      (or `cd ~/arm_ws &&`), or give the program's whole path, as in
+      `~/arm_ws/scripts/new_arm_setup.py`. A command that works only from
+      one folder fails from any other with `No such file or directory`.
+    - Keep it on one line, joined with `&&`, so one paste does it all.
+    - Leave nothing in it for the reader to change. If it needs a name,
+      have the program ask for it, or use a fixed folder name the page
+      tells them to make (`~/Downloads/new-part`).
+    - Before it, say to paste it into a terminal and press **Enter**, and
+      link to [Type a command in the terminal](docs/fix/type-a-command.md)
+      (from a page in `docs/`, the link is relative, as in
+      `../fix/type-a-command.md`). After it, say what it prints when it
+      worked, and how long it takes.
 
 ---
 
@@ -571,12 +598,25 @@ on the station computer.
 2. Commit. In VS Code's **Source Control** panel (**Ctrl+Shift+G**), check
    the list of changed files, type a message that says what changed
    ("Fix: a page for when the arm is noisy"), and press **Commit**. Then
-   press **Sync Changes** (or **Push**). Or, in the terminal:
+   press **Sync Changes** (or **Push**). If it asks you to sign in to
+   GitHub, sign in with the account that is in the `orbital-reach`
+   organization.
+
+   **The first time on a computer**, git needs a name and email to put on
+   your changes, and refuses to commit without them. Paste this, but
+   before pressing **Enter**, change `Your Name` and `you@example.com` to
+   your own (use the arrow keys to move back along the line), keeping the
+   quote marks:
 
    ```bash
-   git add docs zensical.toml
-   git commit -m "Fix: a page for when the arm is noisy"
-   git push
+   git config --global user.name "Your Name" && git config --global user.email "you@example.com"
+   ```
+
+   Or, instead of VS Code's buttons, in the terminal (change the message
+   between the quote marks to say what you changed):
+
+   ```bash
+   cd ~/arm_manual && git add docs zensical.toml && git commit -m "Fix: a page for when the arm is noisy" && git push
    ```
 
 3. GitHub rebuilds the website by itself. The repo's **Actions** tab shows
@@ -612,7 +652,8 @@ see:
 | The page is missing from the menu | It is not in `nav` | Section 10, step 3 |
 | A menu entry that goes nowhere | A typo in its path in `nav` | Compare it with the file's path inside `docs/` |
 | `page does not exist` in the terminal, with a file name and line | A link to a page that isn't there | Fix the link on that line |
-| `Error: Address already in use (os error 98)` | Something else is using the address | `.venv/bin/zensical serve -a localhost:8001` |
+| `No such file or directory` when you start it | The build program is not installed here yet | Section 1, "No such file or directory?" |
+| `Error: Address already in use (os error 98)` | Something else is using the address | Section 1: the command with `localhost:8001` |
 | The website hasn't changed | Not pushed, or the build failed | Push. Look at the Actions tab on GitHub |
 
 For anything not covered here, Zensical's own documentation is at

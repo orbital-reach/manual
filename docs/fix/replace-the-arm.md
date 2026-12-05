@@ -90,14 +90,16 @@ has been taken off. The arm's base and its cords are underneath.
 The station must be **closed** (it is, after SHUT DOWN).
 
 1. On the station computer, press **Ctrl+Alt+T**. A terminal window opens.
-2. Type this, exactly, and press **Enter**:
+2. Copy this command with the copy button at the top right of the box,
+   paste it into the terminal with **Ctrl+Shift+V**, and press **Enter**.
+   More: [Type a command in the terminal](type-a-command.md).
 
     ```bash
     ~/arm_ws/scripts/new_arm_setup.py
     ```
 
 3. It works through six steps, and says what it is doing at each. It asks
-   three things; type the answer and press **Enter**:
+   three things. Type the answer and press **Enter**:
 
     | It asks | Type |
     |---|---|
@@ -160,12 +162,13 @@ Nothing on the arm moves. It:
 
 ### Check again, without changing anything
 
+This only looks. Use it after moving a cord, or any day the arm seems
+wrong. The station must be closed. Press **Ctrl+Alt+T**, paste this with
+**Ctrl+Shift+V**, and press **Enter**:
+
 ```bash
 ~/arm_ws/scripts/new_arm_setup.py --check
 ```
-
-This only looks. Use it after moving a cord, or any day the arm seems
-wrong. The station must be closed.
 
 ## The first flight
 

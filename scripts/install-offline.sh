@@ -24,9 +24,19 @@ esac
 
 # 1. The build tool, once, in its own folder (.venv), at the website's version.
 if [ ! -x "$ROOT/.venv/bin/zensical" ]; then
+  # A fresh Ubuntu has no venv module (its package is python3-venv), and
+  # python3 -m venv then stops half-way, with a message about ensurepip.
+  python3 -c 'import ensurepip' 2>/dev/null || die "this computer needs one more package first. Paste this line, press Enter, then type this computer's password and press Enter (nothing shows while you type the password):
+
+  sudo apt install -y python3-venv
+
+Then run this again."
   echo "installing the build tool (needs internet)..."
-  python3 -m venv "$ROOT/.venv"
-  "$ROOT/.venv/bin/pip" install --timeout 120 --retries 5 "zensical==$VERSION"
+  # PYTHONPATH cleared here too: in a ROS terminal pip otherwise prints a
+  # red "ERROR: pip's dependency resolver ..." about ROS's own packages,
+  # harmless, and alarming to whoever is following the manual.
+  env -u PYTHONPATH python3 -m venv "$ROOT/.venv"
+  env -u PYTHONPATH "$ROOT/.venv/bin/pip" install --timeout 120 --retries 5 "zensical==$VERSION"
 fi
 
 # 2. The offline copy. PYTHONPATH is cleared because a ROS shell sets one,

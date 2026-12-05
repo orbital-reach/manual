@@ -79,7 +79,9 @@ board, from the enclosure's door.
 
 With the station closed, the set-up program's check says whether each
 camera, the flashlight's board and the lidar are found, and where a camera
-is if it is in the wrong socket. It changes nothing:
+is if it is in the wrong socket. It changes nothing. Press **Ctrl+Alt+T**,
+paste this with **Ctrl+Shift+V**, and press **Enter**
+([Type a command in the terminal](../fix/type-a-command.md)):
 
 ```bash
 ~/arm_ws/scripts/new_arm_setup.py --check

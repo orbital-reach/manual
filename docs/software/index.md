@@ -76,23 +76,72 @@ The code is one ROS 2 workspace, `~/arm_ws`, in ten packages:
 | `~/.config/arm_station` | the station's settings: this computer's network set-up, the tool fitted, the scan choices, the PIN |
 
 Copy both when you back the station up, or move it to a new computer.
-Neither is in the code repository.
+Neither is in the code repository. Both are hidden folders (their names
+start with a dot).
+
+**Make a backup.** With the station closed, paste this into a terminal
+(**Ctrl+Alt+T**, then **Ctrl+Shift+V**, then **Enter**:
+[Type a command in the terminal](../fix/type-a-command.md)). It puts both
+folders into one file, `station-backup.tar.gz`, in the Home folder, and
+its last line shows the file. Copy that file to a USB stick.
+
+```bash
+cd ~ && tar czf ~/station-backup.tar.gz .local/share/arm_station .config/arm_station && ls -lh ~/station-backup.tar.gz
+```
+
+**Put a backup back**, on the same computer or a new one: copy
+`station-backup.tar.gz` into the Home folder, close the station, and paste
+this. It replaces those two folders' files with the backup's:
+
+```bash
+cd ~ && tar xzf ~/station-backup.tar.gz
+```
+
+On a new computer, check `~/.config/arm_station/ros.env` afterwards (step
+5 below): it holds the old computer's network set-up.
 
 ## Set up a computer from scratch
 
-1. Install **Ubuntu 24.04**.
-2. Clone the code repository into `~/arm_ws`.
-3. Run `scripts/bootstrap.sh`. It adds ROS 2, installs everything the
-   station needs, and builds it. It picks what to install from the
-   computer: everything, the simulation included, on an ordinary PC; less
-   on a Raspberry Pi. It is safe to run again.
-4. Write this computer's settings into `~/.config/arm_station/ros.env`.
+Paste each command into a terminal (**Ctrl+Alt+T**, then
+**Ctrl+Shift+V**, then **Enter**:
+[Type a command in the terminal](../fix/type-a-command.md)), and wait for
+it to finish before the next. A command that asks for a password wants
+this computer's own.
+
+1. Install **Ubuntu 24.04**, and connect the computer to the internet.
+2. Install git, the program that fetches the code:
+
+    ```bash
+    sudo apt update && sudo apt install -y git
+    ```
+
+3. Get the code into `~/arm_ws`. The team gives you access to it, and the
+   command that fetches it (the box at the top of this page).
+4. Install everything the station needs, and build it:
+
+    ```bash
+    ~/arm_ws/scripts/bootstrap.sh
+    ```
+
+    It adds ROS 2, installs everything the station needs, and builds it.
+    It picks what to install from the computer: everything, the simulation
+    included, on an ordinary PC; less on a Raspberry Pi. It is safe to run
+    again. Its last lines say what to do next.
+
+5. Write this computer's settings into `~/.config/arm_station/ros.env`.
    The values (network, the arm, the plugs) are in the engineering notes,
    not on this public website.
-5. Run `scripts/run_station.sh --check`. It checks everything and starts
-   nothing.
-6. Run `scripts/run_station.sh --install-launcher`, for the station's
-   icon on the desktop and in the menu.
+6. Check everything. This starts nothing:
+
+    ```bash
+    ~/arm_ws/scripts/run_station.sh --check
+    ```
+
+7. Put the station's icon on the desktop and in the menu:
+
+    ```bash
+    ~/arm_ws/scripts/run_station.sh --install-launcher
+    ```
 
 The camera computer has its own steps, in the engineering notes'
 camera runbook.
@@ -116,5 +165,9 @@ they say was measured or is still only planned.
 
 ## This manual
 
-This manual is its own small repository, in Markdown. Its `README.md`
-says how to change a page, preview it, and publish it.
+This manual is its own small repository, in Markdown:
+<https://github.com/orbital-reach/manual>. Its
+[README](https://github.com/orbital-reach/manual#readme) says how to set
+it up on a computer, preview it, and publish it, and its
+[HOW-TO-EDIT](https://github.com/orbital-reach/manual/blob/main/HOW-TO-EDIT.md)
+shows how to change a page.
