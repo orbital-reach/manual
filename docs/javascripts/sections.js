@@ -39,9 +39,10 @@
     if (open) {
       fold.body.removeAttribute('hidden');
     } else {
-      // until-found: the browser's Find (Ctrl+F) can still reach the text,
-      // and opens the section when it does. Where a browser does not know
-      // the value, the section is hidden all the same.
+      // until-found is there so the browser's Find (Ctrl+F) can reach the
+      // text and open the section, where the browser supports it (not yet
+      // tried here, 2026-12-05). A browser that does not know the value
+      // reads it as plain `hidden`.
       fold.body.setAttribute('hidden', 'until-found');
     }
     fold.button.setAttribute('aria-expanded', open ? 'true' : 'false');
