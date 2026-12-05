@@ -19,7 +19,7 @@ Drops through the hole in the [payload clip](../payload-clip/index.md) and holds
 | [`fishing line clip v3.STL`](fishing%20line%20clip%20v3.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 41 KB |
 <!-- /parts:files -->
 
-## Usage
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
@@ -45,6 +45,6 @@ To set it up: string the fishing line through the centre hole, pull it through t
 
 None: it is smaller than the smallest tag, 20 mm.
 
-## Source
+## Model Source
 
 The Orbital Reach team.

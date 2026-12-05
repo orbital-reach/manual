@@ -21,7 +21,7 @@ Soyuz ("union" in Russian) is the Russian spacecraft that flies astronauts to an
 | [`Soyuz_public_1-50_SolarArray.STL`](Soyuz_public_1-50_SolarArray.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 25 KB |
 <!-- /parts:files -->
 
-## Usage
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
@@ -47,6 +47,6 @@ Two prints: the body and the solar array, put together after.
 
 The station knows this part as **tag 495**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.
 
-## Source
+## Model Source
 
 The Canadian Space Agency's 3D printing series: <https://www.asc-csa.gc.ca/eng/multimedia/search/image/10190>

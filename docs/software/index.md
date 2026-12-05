@@ -42,7 +42,7 @@ a different last step. On the screen, a simulation (Gazebo) follows the
 arm and draws the cameras window's SIMULATION views, with each mission's
 scene.
 
-## Packages
+## Code Packages
 
 The code is one ROS 2 workspace, `~/arm_ws`, in ten packages:
 

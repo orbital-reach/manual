@@ -19,7 +19,7 @@ The team's end effector that holds an electromagnet on the arm. Instead of squee
 | [`electromagnet end effector 5.STL`](electromagnet%20end%20effector%205.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 138 KB |
 <!-- /parts:files -->
 
-## Usage
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
@@ -45,6 +45,6 @@ It lifts up to 150 g.
 
 The station knows this part as **tag 484**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.
 
-## Source
+## Model Source
 
 The Orbital Reach team.

@@ -126,7 +126,7 @@ they appear on the station's screens. If you are new to the exhibit, read
 **Mission**
 :   A short task for students, done in steps on the main window, each step
     with a picture and a few lines to read. See [Run a
-    mission](operate/run-a-mission.md), and [Teach](teach/index.md) for
+    mission](operate/run-a-mission.md), and [Mission Guides](teach/index.md) for
     the missions that come with the station.
 
 **MISSION LOG**

@@ -1,4 +1,4 @@
-# Teach
+# Mission Guides
 
 A **mission** is a short task that students do with the arm, step by
 step, following the instructions on the main window. The station comes

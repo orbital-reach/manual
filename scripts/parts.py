@@ -121,7 +121,7 @@ description: {description}
 {files_start}
 {files_end}
 
-## Usage
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the

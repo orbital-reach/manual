@@ -19,7 +19,7 @@ Radar images show Toutatis as a long, irregular asteroid with ridges and possibl
 | [`AsteroidToutatis_x2.stl`](AsteroidToutatis_x2.stl) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 625 KB |
 <!-- /parts:files -->
 
-## Usage
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
@@ -43,6 +43,6 @@ Radar images show Toutatis as a long, irregular asteroid with ridges and possibl
 
 The station knows this part as **tag 488**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.
 
-## Source
+## Model Source
 
 NASA Science, 3D Resources: <https://science.nasa.gov/3d-resources/asteroid-4179-toutatis/>

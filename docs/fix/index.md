@@ -1,4 +1,4 @@
-# Fix & Maintain
+# Troubleshooting & Maintenance
 
 Find what you see in the list, and follow its page. Each page starts with
 the quickest, safest thing to try. Most problems show first as a message

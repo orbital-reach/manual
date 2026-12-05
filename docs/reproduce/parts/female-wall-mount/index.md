@@ -19,7 +19,7 @@ The piece that mates with the [double wall peg](../double-wall-peg/index.md): it
 | [`female wall mount.STL`](female%20wall%20mount.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 4 KB |
 <!-- /parts:files -->
 
-## Usage
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
@@ -43,6 +43,6 @@ The piece that mates with the [double wall peg](../double-wall-peg/index.md): it
 
 None: it sits behind whatever it hangs.
 
-## Source
+## Model Source
 
 The Orbital Reach team.

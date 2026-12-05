@@ -31,21 +31,21 @@ teach with it, and how to make new parts yourself.
     What the exhibit is: the arm in its box, the desk and its two
     monitors, and the name this manual uses for each part.
 
--   :material-play-circle: **[Operate](operate/index.md)**
+-   :material-play-circle: **[Running the Exhibit](operate/index.md)**
 
     ---
 
     Switching the exhibit on and off, moving the arm, and running
     missions with a class.
 
--   :material-wrench: **[Fix & Maintain](fix/index.md)**
+-   :material-wrench: **[Troubleshooting & Maintenance](fix/index.md)**
 
     ---
 
     Something looks wrong? Find what you see on the screen or on the
     arm, and follow the steps.
 
--   :material-school: **[Teach](teach/index.md)**
+-   :material-school: **[Mission Guides](teach/index.md)**
 
     ---
 
@@ -58,7 +58,7 @@ teach with it, and how to make new parts yourself.
 
     For students: the screens and the controls, in their words. Print it for each station.
 
--   :material-printer-3d: **[Reproduce](reproduce/index.md)**
+-   :material-printer-3d: **[Printing Parts & Tags](reproduce/index.md)**
 
     ---
 
@@ -85,7 +85,7 @@ teach with it, and how to make new parts yourself.
     This manual works without it. The station computer has its own copy,
     and you can download one for your own computer:
     [Offline Copy](read-offline.md). The
-    [Operate](operate/index.md) and [Fix & Maintain](fix/index.md)
+    [Running the Exhibit](operate/index.md) and [Troubleshooting & Maintenance](fix/index.md)
     sections are also printed in the binder kept in the trailer.
 
 !!! check "To do before this page is true"

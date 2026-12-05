@@ -19,7 +19,7 @@ Kleopatra is a large metal-rich (M-type) asteroid about 120 km across, shaped li
 | [`AsteroidKleopatra_x2.STL`](AsteroidKleopatra_x2.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 200 KB |
 <!-- /parts:files -->
 
-## Usage
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
@@ -43,6 +43,6 @@ Kleopatra is a large metal-rich (M-type) asteroid about 120 km across, shaped li
 
 The station knows this part as **tag 489**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.
 
-## Source
+## Model Source
 
 NASA Science, 3D Resources: <https://science.nasa.gov/3d-resources/asteroid-216-kleopatra/>

@@ -77,7 +77,7 @@ Coloured outlines split the panel into five regions:
 | L | Mission time display | [Mission](#mission) |
 | M | Speed display | [Mission](#mission) |
 
-## Three Essentials
+## Panel Basics
 
 - **Switch 6 decides what the panel drives.** Switch 6 **on**: the panel
   flies the arm. Switch 6 **off**: SCREEN MODE, where the arm is frozen

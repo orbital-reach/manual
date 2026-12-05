@@ -19,7 +19,7 @@ The peg that hangs things on the enclosure wall. Wall-mounted parts, such as the
 | [`double peg for wall v4 +.05.STL`](double%20peg%20for%20wall%20v4%20%2B.05.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 355 KB |
 <!-- /parts:files -->
 
-## Usage
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
@@ -43,6 +43,6 @@ The peg that hangs things on the enclosure wall. Wall-mounted parts, such as the
 
 None: it sits behind whatever hangs on it.
 
-## Source
+## Model Source
 
 The Orbital Reach team.

@@ -19,7 +19,7 @@ One half of the clamshell digger: two curved scoop halves close together to pick
 | [`half digger 3.0.STL`](half%20digger%203.0.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 33 KB |
 <!-- /parts:files -->
 
-## Usage
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
@@ -47,6 +47,6 @@ It carries up to 100 g.
 
 The station knows this part as **tag 483**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.
 
-## Source
+## Model Source
 
 The Orbital Reach team.

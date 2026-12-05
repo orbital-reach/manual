@@ -70,7 +70,7 @@ everything in the box, the arm included.
 
 All three can move the arm, and they all do the same things.
 
-### Behind the Scenes
+### Hidden Equipment
 
 - **The camera computer**: a second, smaller computer (a Raspberry Pi)
   that takes the corner cameras' pictures and sends them to the station
@@ -147,6 +147,6 @@ Some buttons are for teachers only, and ask for a number code first, the
 | learn the buttons on the two monitors | [Screen Layout](operate/the-screens.md) |
 | learn how the controls move the arm | [Arm Controls](operate/control-the-arm.md) |
 | get the exhibit ready for a class | [Daily Startup](operate/start-the-day.md) |
-| choose missions for a class, and know what each teaches | [Teach](teach/index.md) |
-| fix something that has gone wrong | [Fix & Maintain](fix/index.md) |
+| choose missions for a class, and know what each teaches | [Mission Guides](teach/index.md) |
+| fix something that has gone wrong | [Troubleshooting & Maintenance](fix/index.md) |
 | look up a word | [Glossary](glossary.md) |

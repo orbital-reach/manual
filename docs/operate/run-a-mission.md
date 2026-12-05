@@ -28,13 +28,13 @@ A **simulation mission** is flown on the arm on the screen: if the real
 arm is in use, press **SWITCH TO SIMULATION** first. See
 [Simulation missions](../teach/index.md#simulation-missions).
 
-## The Briefing
+## Mission Briefing
 
 ![A mission's briefing](images/mission-briefing.png){ .framed width="480" }
 
 The briefing says what the mission is about. Press **START MISSION**.
 
-## The Steps
+## Mission Steps
 
 ![A mission step](images/mission-step1.png){ .framed width="480" }
 
@@ -44,7 +44,7 @@ class is on (**STEP 1 OF 4**).
 
 Where a page has a **LISTEN** button, it reads the page aloud.
 
-## Finishing
+## Finishing the Mission
 
 ![The finish page](images/mission-complete.png){ .framed width="480" }
 

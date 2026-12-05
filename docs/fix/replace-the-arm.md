@@ -160,7 +160,7 @@ Nothing on the arm moves. It:
 | *The motors did not answer* | See whether the arm is stiff or floppy: [Floppy Arm](arm-is-floppy.md). |
 | *Elephant's relay program ... is not on this arm* | The new arm's software is not the version the station knows. Call for help, and send the record file. |
 
-### Re-Checking
+### Check-Only Run
 
 This only looks. Use it after moving a cord, or any day the arm seems
 wrong. The station must be closed. Press **Ctrl+Alt+T**, paste this with

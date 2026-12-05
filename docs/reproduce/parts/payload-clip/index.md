@@ -20,7 +20,7 @@ What hangs payloads from the ceiling: it snaps onto the metal grate with no tool
 | [`payload clip v3.225-225.STL`](payload%20clip%20v3.225-225.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 23 KB |
 <!-- /parts:files -->
 
-## Usage
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
@@ -44,6 +44,6 @@ What hangs payloads from the ceiling: it snaps onto the metal grate with no tool
 
 None: it is smaller than the smallest tag, 20 mm.
 
-## Source
+## Model Source
 
 The Orbital Reach team.

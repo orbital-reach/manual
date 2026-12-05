@@ -23,7 +23,7 @@ nav = [
   { "Project Background" = "start-here.md" },
   { "Glossary" = "glossary.md" },
   { "Offline Copy" = "read-offline.md" },
-  { "Operate" = [
+  { "Running the Exhibit" = [
       "operate/index.md",
       { "Screen Layout" = "operate/the-screens.md" },
       { "Daily Startup" = "operate/start-the-day.md" },
@@ -40,7 +40,7 @@ nav = [
       { "Daily Shutdown" = "operate/end-the-day.md" },
       { "Station PIN" = "operate/the-pin.md" },
   ] },
-  { "Fix & Maintain" = [
+  { "Troubleshooting & Maintenance" = [
       "fix/index.md",
       { "MISSION LOG Messages" = "fix/messages.md" },
       { "Arm Stopped" = "fix/arm-stopped.md" },
@@ -51,7 +51,7 @@ nav = [
       { "Arm Replacement" = "fix/replace-the-arm.md" },
       { "Terminal Commands" = "fix/type-a-command.md" },
   ] },
-  { "Teach" = [
+  { "Mission Guides" = [
       "teach/index.md",
       { "Mission: First Flight" = "teach/first-flight.md" },
       { "Mission: Mars Sample Return" = "teach/mars-sample.md" },
@@ -68,7 +68,7 @@ nav = [
       { "Mission: Build the Rocket" = "teach/rocket-launch.md" },
   ] },
   { "Student Mission Manual" = "students/mission-manual.md" },
-  { "Reproduce" = [
+  { "Printing Parts & Tags" = [
       "reproduce/index.md",
       { "3D Printed Parts" = "reproduce/parts/index.md" },
       { "Object Tags" = "reproduce/print-a-tag.md" },

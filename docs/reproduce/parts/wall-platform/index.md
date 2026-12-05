@@ -19,7 +19,7 @@ Hangs on the wall as a starting or ending place for payloads. Several side by si
 | [`wall platform v2.STL`](wall%20platform%20v2.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 5 KB |
 <!-- /parts:files -->
 
-## Usage
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
@@ -43,6 +43,6 @@ Hangs on the wall as a starting or ending place for payloads. Several side by si
 
 The station knows this part as **tag 481**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.
 
-## Source
+## Model Source
 
 The Orbital Reach team.

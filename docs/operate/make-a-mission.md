@@ -44,7 +44,7 @@ rest of it.
 | **What is this mission about?** | The briefing: a few lines the students read before they start. |
 | **Picture shown with the briefing** | Optional. Press **Choose a picture**. |
 
-## Steps
+## Writing the Steps
 
 Each step is one thing for the students to do.
 
@@ -98,7 +98,7 @@ Once **Give this mission its own lighting** is ticked:
 If the form says **This station has no LED strips set up**, the lighting is
 still saved with the mission and shows on a station that has them.
 
-## Saving
+## Saving the Mission
 
 Press **SAVE**. The station goes back to the mission list with your mission
 picked out. Missions you made are listed under **All missions** and

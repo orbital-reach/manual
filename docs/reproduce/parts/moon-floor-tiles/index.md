@@ -97,7 +97,7 @@ opens a card about the Moon. To print the tag, or change its card:
 **Options**, then **Objects and tags...** (needs the PIN), then
 **SAVE TAG AS...**.
 
-## Source
+## Model Source
 
 Height maps from NASA Science, 3D Resources (the table above), made into
 tiles by the Orbital Reach team. Their scripts (`sample.py`,

@@ -19,7 +19,7 @@ Bennu is the asteroid the OSIRIS-REx mission visited to collect a sample, its su
 | [`Bennu_OnePiece_1-12000_v01.STL`](Bennu_OnePiece_1-12000_v01.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 4.5 MB |
 <!-- /parts:files -->
 
-## Usage
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
@@ -43,6 +43,6 @@ Bennu is the asteroid the OSIRIS-REx mission visited to collect a sample, its su
 
 The station knows this part as **tag 493**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.
 
-## Source
+## Model Source
 
 The Canadian Space Agency's 3D printing series: <https://www.asc-csa.gc.ca/eng/multimedia/search/image/9643>

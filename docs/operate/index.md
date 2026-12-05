@@ -1,4 +1,4 @@
-# Operate
+# Running the Exhibit
 
 How to run the exhibit: switching it on, moving the arm, running missions
 with students, and switching it off. If you have never seen the exhibit,
@@ -34,7 +34,7 @@ enclosure, the station and the two monitors are.
 | [Block Coding](block-coding.md) | let students write a program of blocks, as in Scratch, that moves the arm on the screen. |
 | [Exploration Descent](exploration-descent.md) | offer a group that has finished its mission a short landing game while they wait. It does not move the arm. |
 
-## Problems
+## Troubleshooting
 
-See [Fix & Maintain](../fix/index.md): find what you see on the screen,
+See [Troubleshooting & Maintenance](../fix/index.md): find what you see on the screen,
 and follow its page.

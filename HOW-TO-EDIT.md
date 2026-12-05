@@ -488,25 +488,29 @@ Replace the box with the picture once you have it.
 
 ## 10. Add a new page
 
-Say the new page is "The arm is noisy", in the **Fix & maintain**
-section.
+Say the new page is "Noisy Arm", in the **Troubleshooting &
+Maintenance** section.
 
 1. **Make the file.** In VS Code's Explorer, right-click `docs/fix/` →
    **New File** → `arm-is-noisy.md`. Small letters and dashes, no spaces.
-2. **Give it a title** on its first line, then write the page:
+2. **Give it a title** on its first line, then write the page. A title is
+   a short name with each main word capitalised, like **Noisy Arm** or
+   **Daily Startup**: not a sentence (*The arm is noisy*), and not a word
+   that says nothing on its own (*Problems*). Headings inside the page
+   follow the same rule.
 
    ```markdown
-   # The arm is noisy
+   # Noisy Arm
 
    What to do when the arm hums, clicks or grinds.
    ```
 
 3. **Add it to the menu.** Open `zensical.toml` and find `nav`. Under
-   `"Fix & maintain"`, add a line where the page should appear (the menu
+   `"Troubleshooting & Maintenance"`, add a line where the page should appear (the menu
    keeps this order):
 
    ```toml
-       { "The arm is noisy" = "fix/arm-is-noisy.md" },
+       { "Noisy Arm" = "fix/arm-is-noisy.md" },
    ```
 
    The words in the first quotes are what the menu shows. The second is the
@@ -523,8 +527,8 @@ So click your new entry once in the browser.
 
 ## 11. Add a new section to the menu
 
-The names with an arrow in the left menu (**Operate**, **Fix &
-maintain**, **Teach**…) are sections. Each is a folder in `docs/`. The
+The names with an arrow in the left menu (**Running the Exhibit**,
+**Troubleshooting & Maintenance**, **Mission Guides**…) are sections. Each is a folder in `docs/`. The
 arrow opens and closes the list of the section's pages; the section
 holding the page you are reading opens by itself. To add one, say
 **Workshop**:
