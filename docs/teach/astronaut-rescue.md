@@ -1,6 +1,6 @@
 # Mission: Astronaut Rescue
 
-**Level 2** · flown in the simulation, on the arm on the screen. See [Simulation missions](index.md#simulation-missions) before you start.
+**Level 2** · flown in the simulation, on the arm on the screen. See [Simulation Missions](index.md#simulation-missions) before you start.
 
 ![Astronaut Rescue's briefing picture](images/astronaut-rescue/briefing.png){ .framed }
 

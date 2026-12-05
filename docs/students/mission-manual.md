@@ -127,7 +127,7 @@ MISSION LOG says **GAME CONTROLLER ON**.
 !!! photo "Photo needed: the control panel, with each part labelled"
 
 Each part has a number or a letter on the picture. Grown-ups: the full
-list is in [The control panel](../operate/control-panel.md).
+list is on the [Control Panel](../operate/control-panel.md) page.
 
 **Switch 6 must be on** to fly the arm. When it is off, the panel works
 the screen instead: see SCREEN MODE, below.

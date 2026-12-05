@@ -1,6 +1,6 @@
 # Mission: Sound Hunt
 
-**Level 1** · flown in the simulation, on the arm on the screen. See [Simulation missions](index.md#simulation-missions) before you start.
+**Level 1** · flown in the simulation, on the arm on the screen. See [Simulation Missions](index.md#simulation-missions) before you start.
 
 ## Learning Goals
 

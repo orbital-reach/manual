@@ -26,7 +26,7 @@ Click a mission's name once to open it.
 
 A **simulation mission** is flown on the arm on the screen: if the real
 arm is in use, press **SWITCH TO SIMULATION** first. See
-[Simulation missions](../teach/index.md#simulation-missions).
+[Simulation Missions](../teach/index.md#simulation-missions).
 
 ## Mission Briefing
 
@@ -79,9 +79,9 @@ of its items ask for the [PIN](the-pin.md).
 | Music between missions | the song that plays while no mission is open, and adding songs: see [Music and Sound](music-and-sound.md) |
 | Lighting between missions... | the room lights while no mission is open |
 | Clear the Exploration Descent high scores | for the Exploration Descent game |
-| Objects and tags... | the tagged objects the cameras recognise: see [Print a tag](../reproduce/print-a-tag.md) |
+| Objects and tags... | the tagged objects the cameras recognise: see [Object Tags](../reproduce/print-a-tag.md) |
 | Open the teachers' manual... | this manual, in its own window: the copy on the station computer, or the website if that copy has not been built (which needs internet) |
-| Mute the background music | silence every song, until it is unticked: see [Music and sound](music-and-sound.md#turn-the-music-off-for-a-while) |
+| Mute the background music | silence every song, until it is unticked: see [Music and Sound](music-and-sound.md#turn-the-music-off-for-a-while) |
 | Mute the objects' sounds | silence the sounds tagged objects make |
 | Don't stop the arm when it hits hard | **leave this off**: see [Arm Stopped](../fix/arm-stopped.md) |
 | Let block code say typed words | until the station closes |

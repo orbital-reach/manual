@@ -87,5 +87,5 @@ paste this with **Ctrl+Shift+V**, and press **Enter**
 ~/arm_ws/scripts/new_arm_setup.py --check
 ```
 
-See [Replace the arm](../fix/replace-the-arm.md#run-the-set-up-program)
+See [Arm Replacement](../fix/replace-the-arm.md#run-the-set-up-program)
 for what it says.

@@ -112,7 +112,7 @@ camera and four for each tool stack; the screws; the camera; the flashlight
     - [ ] Export each printed part from SolidWorks as **STL** and **STEP**,
           with a **PDF** drawing, and add each one with
           [Adding Part Files](../reproduce/add-a-part.md), so it appears
-          on the [Parts](../reproduce/parts/index.md) page
+          on the [3D Printed Parts](../reproduce/parts/index.md) page
     - [ ] How to print them: material, and anything that needs supports
 
     The team's SolidWorks files are in the code repository, in

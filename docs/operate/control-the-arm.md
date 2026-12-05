@@ -5,12 +5,11 @@ sticks and buttons drawn in the main window; with the **game
 controller**; or with the **control panel** on the desk. All three do
 the same things, and the on-screen controls move along when the other
 two are used. This page covers the on-screen controls and the game
-controller; [The control panel](control-panel.md) has a page of its
-own.
+controller; the control panel has a page of its own,
+[Control Panel](control-panel.md).
 
 Whichever is used, it moves either the real arm or the arm on the
-screen: see [The real arm and the arm on the
-screen](real-arm-and-screen-arm.md).
+screen: see [Real Arm and Simulation](real-arm-and-screen-arm.md).
 
 !!! note "The keyboard does not move the arm"
     At the station, the keyboard does nothing to the arm. Some missions'
@@ -143,4 +142,4 @@ down is Forward and back, and D-pad left and right are Previous and Next.
 ## Control Panel
 
 Every part of the physical control panel, by its number or letter, and
-what it does in each mode: [The control panel](control-panel.md).
+what it does in each mode: [Control Panel](control-panel.md).

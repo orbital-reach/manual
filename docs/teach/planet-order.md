@@ -1,6 +1,6 @@
 # Mission: Planet Order
 
-**Level 3** · flown in the simulation, on the arm on the screen. See [Simulation missions](index.md#simulation-missions) before you start.
+**Level 3** · flown in the simulation, on the arm on the screen. See [Simulation Missions](index.md#simulation-missions) before you start.
 
 ![Planet Order's briefing picture](images/planet-order/briefing.png){ .framed }
 

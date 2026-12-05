@@ -1,6 +1,6 @@
 # Mission: Block Tower Training
 
-**Level 2** · flown in the simulation, on the arm on the screen. See [Simulation missions](index.md#simulation-missions) before you start.
+**Level 2** · flown in the simulation, on the arm on the screen. See [Simulation Missions](index.md#simulation-missions) before you start.
 
 ![Block Tower Training's briefing picture](images/block-tower/briefing.png){ .framed }
 

@@ -114,8 +114,7 @@ and opens two windows, one on each monitor:
 ![The main window](operate/images/ops-window.png){ .framed }
 
 When a page here says "the station says...", it means a message in one of
-these windows, usually in the MISSION LOG. [What's on the two
-monitors](operate/the-screens.md) names every part of both windows.
+these windows, usually in the MISSION LOG. [Screen Layout](operate/the-screens.md) names every part of both windows.
 
 ## Real Arm and Simulation
 
@@ -127,14 +126,12 @@ only on the screen.
 When the station opens, the controls move the copy, so nothing students
 do moves the real arm until a teacher switches to it. Ten of the thirteen
 missions that come with the station are done on the copy only: their
-rocks and moon base parts exist only in the simulation. See [The real arm
-and the arm on the screen](operate/real-arm-and-screen-arm.md).
+rocks and moon base parts exist only in the simulation. See [Real Arm and Simulation](operate/real-arm-and-screen-arm.md).
 
 ## A Typical Day
 
 1. **Before the students arrive** (about 5 minutes): open the station,
-   and wait about two minutes while it switches the arm on. See [Start
-   the day](operate/start-the-day.md).
+   and wait about two minutes while it switches the arm on. See [Daily Startup](operate/start-the-day.md).
 2. **For each group of students**: choose a mission and go through its
    steps with them. See [Running Missions](operate/run-a-mission.md).
 3. **After the last group** (about 3 minutes): lower the arm into its

@@ -13,8 +13,7 @@ they appear on the station's screens. If you are new to the exhibit, read
 **Arm on the screen** (also *the simulation*)
 :   A copy of the real arm, drawn by the computer, that moves like the
     real one but exists only on the screen. Students can practise on it
-    without moving the real arm. See [The real arm and the arm on the
-    screen](operate/real-arm-and-screen-arm.md).
+    without moving the real arm. See [Real Arm and Simulation](operate/real-arm-and-screen-arm.md).
 
 **Arm Station**
 :   The icon on the station computer's desktop that opens the station.
@@ -26,8 +25,7 @@ they appear on the station's screens. If you are new to the exhibit, read
 
 **Assisted mode**
 :   A way of moving the arm for missions that come with a path: the arm
-    follows the path, and the student pushes it along or back. See [Move
-    the arm](operate/control-the-arm.md#assisted-mode).
+    follows the path, and the student pushes it along or back. See [Arm Controls](operate/control-the-arm.md#assisted-mode).
 
 **Block coding**
 :   Students moving the arm on the screen with a program made of blocks,
@@ -53,7 +51,7 @@ they appear on the station's screens. If you are new to the exhibit, read
 **Control panel**
 :   A board of sticks, buttons, switches, lights and number displays on
     the students' desk, made for the exhibit. It does what the on-screen
-    controls do. See [The control panel](operate/control-panel.md).
+    controls do. See [Control Panel](operate/control-panel.md).
 
 **Door**
 :   The wall of the enclosure that swings open. A switch on it tells the
@@ -106,18 +104,15 @@ they appear on the station's screens. If you are new to the exhibit, read
 **Lidar**
 :   A small spinning laser scanner that can go on the end of the arm
     instead of the gripper. As the arm moves it around, the station
-    builds a 3D picture of the enclosure. See [Scan the room with the
-    lidar](operate/scan-with-the-lidar.md).
+    builds a 3D picture of the enclosure. See [Lidar Scanning](operate/scan-with-the-lidar.md).
 
 **Magnet**
 :   An electromagnet that can go on the end of the arm instead of the
-    gripper, to pick up things made of steel. See [Change the
-    tool](operate/change-the-tool.md#the-magnet).
+    gripper, to pick up things made of steel. See [Arm Tools](operate/change-the-tool.md#the-magnet).
 
 **Main window**
 :   The window, on one of the two monitors, with the missions, the ARM
-    VIEW, the CONTROLS and the MISSION LOG. See [What's on the two
-    monitors](operate/the-screens.md#the-main-window).
+    VIEW, the CONTROLS and the MISSION LOG. See [Screen Layout](operate/the-screens.md#the-main-window).
 
 **Manual mode**
 :   The usual way of moving the arm: the student moves the gripper
@@ -125,8 +120,7 @@ they appear on the station's screens. If you are new to the exhibit, read
 
 **Mission**
 :   A short task for students, done in steps on the main window, each step
-    with a picture and a few lines to read. See [Run a
-    mission](operate/run-a-mission.md), and [Mission Guides](teach/index.md) for
+    with a picture and a few lines to read. See [Running Missions](operate/run-a-mission.md), and [Mission Guides](teach/index.md) for
     the missions that come with the station.
 
 **MISSION LOG**
@@ -141,12 +135,11 @@ they appear on the station's screens. If you are new to the exhibit, read
 
 **Payload**
 :   A 3D printed object the arm picks up in a mission: a moon rock, a
-    satellite, a piece of cargo. See [Parts](reproduce/parts/index.md).
+    satellite, a piece of cargo. See [3D Printed Parts](reproduce/parts/index.md).
 
 **PIN** (the station PIN)
 :   A number code that teachers type before the buttons students should
-    not press, such as **SHUT DOWN**. See [The station
-    PIN](operate/the-pin.md).
+    not press, such as **SHUT DOWN**. See [Station PIN](operate/the-pin.md).
 
 **Real arm**
 :   The robot arm in the enclosure (a myCobot 280, made by Elephant
@@ -187,8 +180,7 @@ they appear on the station's screens. If you are new to the exhibit, read
 
 **Tag**
 :   A small black-and-white square stuck on an object, so that the
-    cameras can tell which object it is. See [Print a tag for a new
-    object](reproduce/print-a-tag.md).
+    cameras can tell which object it is. See [Object Tags](reproduce/print-a-tag.md).
 
 **Tool**
 :   What is on the end of the arm: a gripper, the magnet, the lidar, or

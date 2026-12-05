@@ -24,7 +24,7 @@ In the tables:
   station's mission list, out of five.
 - **Which arm**: most missions are done on the copy of the arm drawn on
   the screen, because the things they use exist only there. See
-  [Simulation missions](#simulation-missions), below.
+  [Simulation Missions](#simulation-missions), below.
 
 ## Steering Practice
 

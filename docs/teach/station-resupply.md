@@ -1,6 +1,6 @@
 # Mission: Space Station Resupply
 
-**Level 2** · flown in the simulation, on the arm on the screen. See [Simulation missions](index.md#simulation-missions) before you start.
+**Level 2** · flown in the simulation, on the arm on the screen. See [Simulation Missions](index.md#simulation-missions) before you start.
 
 ![Space Station Resupply's briefing picture](images/station-resupply/briefing.png){ .framed }
 

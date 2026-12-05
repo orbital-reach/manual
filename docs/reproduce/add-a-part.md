@@ -3,7 +3,7 @@
 Every part has a folder in this manual, in `docs/reproduce/parts/`, that
 holds its files and a page about it. The website serves the files from
 there, so teachers download them straight from the part's page on the
-[Parts](parts/index.md) list. The offline copy on the station computer has
+[3D Printed Parts](parts/index.md) list. The offline copy on the station computer has
 them too.
 
 There are three ways to add a part, depending on who you are.
@@ -35,7 +35,7 @@ says how to set one up. Each command below is pasted into a terminal
     it, for example `Moon rock (small)`, and press **Enter**.
 
     This makes the part's folder and its page, copies the files in, and
-    adds the part to the [Parts](parts/index.md) list. To add more files
+    adds the part to the [3D Printed Parts](parts/index.md) list. To add more files
     later, or newer versions of the same files, do steps 2 and 3 again and
     type the same name.
 

@@ -59,7 +59,7 @@ When the station opens, only the mission area is out:
     **GO TO REST POSE** sends it home and then down to rest. The
     **SET** items are for grown-ups: they change where home and rest are,
     and ask for the PIN. See
-    [Home and rest, for each tool](change-the-tool.md#home-and-rest-for-each-tool).
+    [Home and Rest Positions](change-the-tool.md#home-and-rest-for-each-tool).
 
 **SWITCH TO REAL ARM** / **SWITCH TO SIMULATION**
 :   Which arm the controls move: the real one, or the one in the
