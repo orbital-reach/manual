@@ -36,8 +36,9 @@ nav = [
           { "Control Panel" = "operate/control-panel.md" },
           { "Station PIN" = "operate/the-pin.md" },
       ] },
-      { "Sound and Mission Editing" = [
+      { "Sound, Lighting and Mission Editing" = [
           { "Music and Sound" = "operate/music-and-sound.md" },
+          { "Room Lighting" = "operate/room-lighting.md" },
           { "Mission Editing" = "operate/make-a-mission.md" },
       ] },
       { "Arm Tools and Lidar Scanning" = [

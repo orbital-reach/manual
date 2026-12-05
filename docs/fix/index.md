@@ -18,7 +18,7 @@ main window: see [Screen Layout](../operate/the-screens.md).
 | A simulation mission shows nothing to pick up | [Simulation Missions](../teach/index.md#simulation-missions): press **SWITCH TO SIMULATION** first |
 | **BLOCK CODE** opens nothing | [Block Coding](../operate/block-coding.md#messages) |
 | No music, or no sound at all | [Music and Sound](../operate/music-and-sound.md#how-loud) |
-| *The lights did not come on* | *coming* |
+| The room lights do not come on, or do not change | [Room Lighting](../operate/room-lighting.md#lights-not-changing) |
 | The students are told to "restart the station" | [Station Restart](restart-the-station.md) |
 | The arm has worn out, and a new one has come | [Arm Replacement](replace-the-arm.md) |
 | A page asks you to paste a command into the terminal | [Terminal Commands](type-a-command.md) |

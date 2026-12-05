@@ -77,7 +77,7 @@ of its items ask for the [PIN](the-pin.md).
 | Change this mission... | change the mission picked in the list: the same page |
 | Delete this mission | delete it (**UNDO** brings it back straight after) |
 | Music between missions | the song that plays while no mission is open, and adding songs: see [Music and Sound](music-and-sound.md) |
-| Lighting between missions... | the room lights while no mission is open |
+| Lighting between missions... | the room lights while no mission is open: see [Room Lighting](room-lighting.md) |
 | Clear the Exploration Descent high scores | for the Exploration Descent game |
 | Objects and tags... | the tagged objects the cameras recognise: see [Object Tags](../reproduce/print-a-tag.md) |
 | Open the teachers' manual... | this manual, in its own window: the copy on the station computer, or the website if that copy has not been built (which needs internet) |

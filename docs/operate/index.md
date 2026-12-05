@@ -1,7 +1,7 @@
 # Running the Exhibit
 
 How to run the exhibit: switching it on and off, running missions, the
-screens and controls, the sound, writing missions, changing the tool on
+screens and controls, the sound and lighting, writing missions, changing the tool on
 the arm's end, and the activities besides missions. If you have never seen
 the exhibit, read [Project Background](../start-here.md) first. It explains
 what the enclosure, the station and the two monitors are.
@@ -26,11 +26,12 @@ Read these before your first class.
 | [Control Panel](control-panel.md) | Every switch, stick, button, light and display on the control panel, by the number or letter on its picture. |
 | [Station PIN](the-pin.md) | Which buttons are for teachers only and ask for a number code, the PIN, first; and how to change the PIN. |
 
-## Sound and Mission Editing
+## Sound, Lighting and Mission Editing
 
 | Page | Read it when you want to... |
 |---|---|
 | [Music and Sound](music-and-sound.md) | turn the sound down or off, choose what plays between and during missions, or add songs. |
+| [Room Lighting](room-lighting.md) | turn the room's lights dark, choose their colour between and during missions, or find why they do not change. |
 | [Mission Editing](make-a-mission.md) | write a mission of your own, change one the station came with, or hide one from the list. |
 
 ## Arm Tools and Lidar Scanning

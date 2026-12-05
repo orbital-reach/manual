@@ -17,8 +17,6 @@ on a USB stick or already on the station computer.
           and a song, then run it
     - [ ] Change a ready-made mission, and check the change shows when it
           runs
-    - [ ] Room lighting: press **TEST LIGHTS** on the station computer.
-          What shows, and when do the lights go back?
     - [ ] Steps along the path: type a tag's name (`tag_12`) for a mission
           you made, and check assisted mode's PATH offers it
 
@@ -78,25 +76,8 @@ aloud to them.
 | **Room lighting** | Optional. Tick **Give this mission its own lighting** to choose how the room's LED strips look during this mission. Left off, the room stays the station's usual dim white. |
 
 Songs can be MP3, M4A, OGG, Opus, FLAC or WAV, up to 50 MB. More on sound:
-[Music and Sound](music-and-sound.md).
-
-### Room Lighting
-
-Once **Give this mission its own lighting** is ticked:
-
-- **Same for all strips**, ticked, sets every strip at once. Untick it to
-  set each strip on its own. The strips' names are this station's own,
-  and will not match the picture above.
-- Click a colour, or **Custom...** for any other.
-- **Brightness**: 0 % is off.
-- **Blink** makes the strips flash, as slowly as you set beside it (from
-  half a second to ten seconds per flash). **Smooth fade** fades instead of
-  switching.
-- **TEST LIGHTS** shows what you chose on the room's lights now, before you
-  save.
-
-If the form says **This station has no LED strips set up**, the lighting is
-still saved with the mission and shows on a station that has them.
+[Music and Sound](music-and-sound.md). More on lighting, and what each
+setting does: [Room Lighting](room-lighting.md).
 
 ## Saving the Mission
 

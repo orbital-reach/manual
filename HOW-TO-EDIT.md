@@ -622,8 +622,8 @@ The section's front page (`operate/index.md`) lists the same groups, with
 the same names and its pages in the same order: change both together.
 
 **Name a group by what is in it.** Someone who has never seen the exhibit
-should be able to guess its pages from the name alone: **Sound and Mission
-Editing**, **Block Coding and Landing Game**. Not by how often it is
+should be able to guess its pages from the name alone: **Sound, Lighting
+and Mission Editing**, **Block Coding and Landing Game**. Not by how often it is
 needed (*Occasional Tasks*), and not with a word that could hold anything
 (*Extra Activities*, *Other*, *More*). If no short name covers every page in
 a group, the pages belong in different groups, or beside other pages they
