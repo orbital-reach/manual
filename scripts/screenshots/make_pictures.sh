@@ -11,9 +11,10 @@
 #     ~/arm_manual/scripts/screenshots/make_pictures.sh --turbowarp <folder>
 #
 # also makes the Block Coding page's TurboWarp pictures, with TurboWarp
-# Desktop from <folder> (its Linux .tar.gz, unpacked). Read the top of
-# capture_turbowarp.py first: on a computer with the station, do not start
-# or close the station while it runs, about a minute.
+# Desktop from <folder> (its Linux .tar.gz, unpacked), about a minute more.
+# No ROS runs: TurboWarp talks to a stand-in for the station's block_bridge,
+# in a network of their own, so a station or preview on the same computer
+# is never reached (the top of capture_turbowarp.py).
 #
 # What each picture rings and says: make_pictures.py.
 
@@ -29,7 +30,11 @@ CLEAN=(env -i HOME="$HOME" PATH=/usr/bin:/bin LANG=C.UTF-8 PYTHONDONTWRITEBYTECO
 
 "${CLEAN[@]}" bash -c "$ROS && python3 '$HERE/capture_station.py' '$RAW'"
 if [ -n "$TURBOWARP" ]; then
-  "${CLEAN[@]}" unshare -rn bash -c "$ROS && python3 '$HERE/capture_turbowarp.py' '$TURBOWARP' '$RAW'"
+  # A network of its own, its loopback up, then back to your own user id:
+  # TurboWarp will not start as root.
+  "${CLEAN[@]}" unshare -rn sh -c \
+    'ip link set lo up && exec unshare --map-user="$1" --map-group="$2" bash -c "$3"' \
+    sh "$(id -u)" "$(id -g)" "$ROS && python3 '$HERE/capture_turbowarp.py' '$TURBOWARP' '$RAW'"
 fi
 PYTHONDONTWRITEBYTECODE=1 python3 "$HERE/make_pictures.py" "$RAW"
 echo "Done. The pictures are in docs/; the unmarked captures in $RAW"

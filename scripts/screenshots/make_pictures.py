@@ -43,34 +43,46 @@ def block_code_on(raw):
     pic.save(OPERATE / 'block-code-on.png')
 
 
-# The two TurboWarp pictures have never been made: capture_turbowarp.py has
-# not run yet, so the box names here (category:..., stack:0, menu:File) are
-# its own guesses, to check against its first .json.
+# TurboWarp 1.17.1 at 1440x900 (capture_turbowarp.py), with the Arm group
+# chosen in the list. Labels go where the window is empty: the menu bar over
+# the green flag, the flyout's foot, the gap under the starter program, and
+# the stage's floor.
 
 @picture
 def turbowarp_editor(raw):
     pic = Picture(raw / 'turbowarp-editor.png')
-    b = pic.boxes
-    pic.label('Green flag: runs the program', near='green_flag', side='below', gap=40,
-              ring=True)
-    pic.label('Stop sign: stops it', near='stop', side='right', gap=60, ring=True)
-    arm_groups = [k for k in b if k.startswith('category:')][-5:]
-    pic.label("The arm's blocks:\nfive coloured groups", near=arm_groups[2], side='right',
-              gap=40, to=(_union(pic, arm_groups),), ring=False)
-    pic.ring(_union(pic, arm_groups))
-    pic.label('The starter program', near='stack:0', side='below', gap=24, ring=True)
-    pic.label('The arm on the screen', near='stage', side='below', gap=-70, to=[])
-    pic.label('File, then Save to\nyour computer', near='menu:File', side='below', gap=50,
-              ring=True)
+    groups = ['category:' + g for g in ('Arm', 'Tool', 'Things', 'World', 'Mission')]
+    assert all(g in pic.boxes for g in groups), sorted(pic.boxes)
+    pic.ring('green_flag')
+    pic.ring('stop')
+    pic.label('Run', at=(1860, 48), to=[])
+    pic.label('Stop', at=(2170, 48), to=[])
+    # Ringed close: the column is only 122 px wide, and a ring at the usual
+    # pad runs off the picture's edge and over My Blocks.
+    x0, y0, x1, y1 = _union(pic, groups)
+    pic.ring((x0 + 12, y0 + 4, x1 - 10, y1), pad=2)
+    # From below, at the ring's foot: an arrow ends 9 px past its target, and
+    # one from the right ended on the list's blocks.
+    pic.label("The arm's\nblocks", at=(215, 1580), to=(x0 + 38, y1 + 4, x1 - 36, y1 + 10))
+    pic.label('The starter program', near='top:event_whenflagclicked', side='below', gap=20,
+              to=(_union(pic, ['top:event_whenflagclicked', 'comment:0']),), ring=True)
+    pic.label('The arm on the screen', at=(2290, 850), to=[])
     pic.save(OPERATE / 'turbowarp-editor.png')
 
 
 @picture
 def turbowarp_file_menu(raw):
-    pic = Picture(raw / 'turbowarp-file-menu.png')
-    save = next(k for k in pic.boxes if k.startswith('file:Save to your computer'))
-    pic.crop(_union(pic, ['menu:File', save]), margin=200)
-    pic.label('Save to your computer', near=save, side='right', gap=40, ring=True)
+    pic = Picture(raw / 'turbowarp-file-menu.png', display=560)
+    pic.crop((0, 0, 1500, 640))
+    # Each arrow ends at its item's right end, not at the corner nearest the label.
+    def right_end(name, out=0):
+        x0, y0, x1, y1 = pic.boxes[name]
+        return (x1 - 12 + out, (y0 + y1) / 2 - 7, x1 + out, (y0 + y1) / 2 + 7)
+    pic.ring('file:Save as...')
+    pic.label('Opens a saved program', at=(1080, 150), to=right_end('file:Load from your computer'))
+    pic.label('Not this one: Robot arm\nis put back every time', at=(1080, 335),
+              to=right_end('file:Save to Robot arm.sb3'))
+    pic.label('This one, with a new name', at=(1080, 540), to=right_end('file:Save as...', 16))
     pic.save(OPERATE / 'turbowarp-file-menu.png')
 
 

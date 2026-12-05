@@ -485,9 +485,9 @@ do, and write the words the screen shows, the way the page names them.
 Any picture editor can do it.
 
 **The station's own windows** (the main window, Exploration Descent,
-Objects and tags) are made by a script instead, so they can be made again
-when the screens change. On a computer with the station built
-in `~/arm_ws`, paste this into a terminal:
+Objects and tags, and TurboWarp's block editor) are made by a script
+instead, so they can be made again when the screens change. On a computer
+with the station built in `~/arm_ws`, paste this into a terminal:
 
 ```bash
 ~/arm_manual/scripts/screenshots/make_pictures.sh

@@ -15,9 +15,11 @@ the **arm on the screen**, never the real arm.
           flag, and stop it with the red stop sign
     - [ ] Press **BLOCK CODE** while the real arm is in use, and check it
           switches to the simulation after the PIN
-    - [ ] Replace each "Photo needed" box with a picture
     - [ ] Check the pictures match the station's screen: they were made
-          from the station's own code, not taken on it
+          from the station's own code, not taken on it, and TurboWarp's
+          from version 1.17.1 (the station had 1.17.0 when last checked)
+    - [ ] Check TurboWarp's **File** menu on the station says **Save
+          as...**, as in the picture under Saving Student Programs
 
 ## Starting Block Code
 
@@ -38,7 +40,7 @@ the **arm on the screen**, never the real arm.
    at the bottom of the list on the left, in five coloured groups, and the
    picture on the right shows the arm.
 
-!!! photo "Photo needed: TurboWarp open on the Robot arm project"
+    ![TurboWarp on the Robot arm project: the green flag and stop sign ringed at the top, the Arm, Tool, Things, World and Mission groups ringed at the left, the starter program ringed in the middle, and the arm drawn on the right](images/turbowarp-editor.png){ .framed }
 
 ## Running a Program
 
@@ -68,8 +70,12 @@ lost; the arm just stops listening to it.
 
 The **Robot arm** project is put back as it was every time TurboWarp is
 opened, so every class starts from the same one. To keep a program, use
-TurboWarp's **File**, then **Save to your computer**, with a different
-name. Opening that file later brings the blocks back.
+TurboWarp's **File**, then **Save as...**, with a different name. Not
+**Save to Robot arm.sb3**: that file is put back the next time TurboWarp
+opens. **File**, then **Load from your computer**, opens a saved program
+again, with its blocks.
+
+![TurboWarp's File menu open: Load from your computer opens a saved program, Save to Robot arm.sb3 is marked not this one, and Save as... is ringed](images/turbowarp-file-menu.png){ .framed }
 
 ## Block Reference
 
