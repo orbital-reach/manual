@@ -63,7 +63,7 @@ and press **GO HOME**.
 
 The station is now ready for a mission. :material-check-circle:{ style="color: #2e7d32" }
 
-## Startup Problems { #unexpected-messages }
+## Startup Problems
 
 | You see | Go to |
 |---|---|

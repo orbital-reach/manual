@@ -53,7 +53,7 @@ do.
 | **ARM POWER DID NOT WORK** | the arm could not be switched on or off | see [Arm Power Problems](arm-wont-switch-on.md) |
 | **COULD NOT SWITCH TO THE SCREEN** | the controls still move the real arm | try again; if it fails, [restart the station](restart-the-station.md) |
 
-## Network
+## Device Connections { #network }
 
 The station checks every few seconds that it can reach each device. These
 lines come back by themselves once the device answers again.

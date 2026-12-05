@@ -122,7 +122,7 @@ Choose a rest pose where the arm can safely go limp. TURN ARM OFF and SHUT
 DOWN switch the arm off wherever it is, and whether it stays put when its
 power goes depends on the pose you chose.
 
-## The Magnet { #the-magnet }
+## Using the Magnet { #the-magnet }
 
 - **Magnet on** switches it on, and stays lit while it is on.
   **Magnet off** switches it off, and drops what it holds.

@@ -23,7 +23,7 @@ computer has no printer, so you carry the tag over on a **USB stick**.
     - [ ] Follow it once, start to finish, and fix anything that differs
     - [ ] Replace each "Photo needed" box with a picture
 
-## Making the Object
+## Adding the Object to the Station
 
 1. In the mission list, press **Options**, then **Objects and tags...**
    It asks for the station PIN.
@@ -35,7 +35,7 @@ computer has no printer, so you carry the tag over on a **USB stick**.
 
 ![The Objects and tags window with a new object filled in, labelled: NEW OBJECT, the Name, What it is and Facts boxes, Tag prints at, The 100 mm bar measured, and SAVE TAG AS...](images/objects-editor.png){ .framed }
 
-## Saving the Tag
+## Saving the Tag to a USB Stick
 
 1. Plug a USB stick into the station computer.
 2. Press **SAVE TAG AS...** and choose the USB stick. This saves the object

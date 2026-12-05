@@ -525,7 +525,10 @@ Maintenance** section.
    a short name with each main word capitalised, like **Noisy Arm** or
    **Daily Startup**: not a sentence (*The arm is noisy*), and not a word
    that says nothing on its own (*Problems*). Headings inside the page
-   follow the same rule.
+   follow the same rule, and each says what its section holds, so a
+   reader can tell it from the ones beside it: **Turning On the Game**,
+   not *Offering the Game*; **Choosing the Song Between Missions**, not
+   *Choosing the Song*.
 
    ```markdown
    # Noisy Arm

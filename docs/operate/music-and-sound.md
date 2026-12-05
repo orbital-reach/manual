@@ -56,7 +56,7 @@ with no finished-page song keeps its own song playing to the end.
 The music plays at half its recorded loudness, so that the LISTEN voice is
 louder than it, and drops lower still while the voice reads.
 
-## Choosing the Song
+## Choosing the Song Between Missions
 
 Press **Options**, point at **Music between missions**, and choose a song.
 The one playing has a tick beside it. **No music** plays nothing between
