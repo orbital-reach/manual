@@ -22,52 +22,6 @@ mostly in Python.
 | **Smart plugs** | Switched by the station computer, over Wi-Fi. |
 | **Control panel** | A small computer of its own, which reads the panel's sticks and switches. Still being built. |
 
-## Command Path
-
-```text
-on-screen controls ─┐
-game controller ────┤
-control panel ──────┼──▶ one topic, /joy ──▶ arm_teleop ──▶ controllers ──▶ the real arm
-block code ─────────┘                                                    or the arm on the screen
-```
-
-Every way of controlling the arm sends the same message on the same
-topic, `/joy`, as if it were a game controller. `arm_teleop` turns that
-into the arm's motion, keeping the arm inside its invisible walls. That is
-why a new kind of controller can be added without changing anything
-after it.
-
-The real arm and the arm on the screen are the same control software with
-a different last step. On the screen, a simulation (Gazebo) follows the
-arm and draws the cameras window's SIMULATION views, with each mission's
-scene.
-
-## Code Packages
-
-The code is one ROS 2 workspace, `~/arm_ws`, in ten packages:
-
-| Package | What it holds |
-|---|---|
-| `arm_station` | the station's windows: missions, controls, cameras, sound, lights, power, block code |
-| `arm_teleop` | turns `/joy` into arm motion: the walls, home and rest, assisted mode, the lidar's scan |
-| `arm_hardware` | the drivers for real devices: the arm, the magnet, the flashlight board, the lidar's link |
-| `arm_bringup` | the launch files that start the control software |
-| `arm_description` | the arm's 3D model, with each tool |
-| `arm_gazebo` | the simulation, and the missions' scenes |
-| `arm_lidar` | the lidar's driver, and the 3D picture built from its scans |
-| `arm_vision` | finds the printed tags in the camera pictures |
-| `arm_interfaces` | the project's own ROS message types |
-| `arm_moveit_config` | MoveIt's set-up for the arm |
-
-### Code Rules
-
-- `/joy` is the only way anything drives the arm.
-- The station's windows never touch hardware. They ask, and a separate
-  program owns each device.
-- Nothing the station writes goes under `install/`: a rebuild erases it.
-- The windows can run with no screen at all, so nearly everything can be
-  tested on its own.
-
 ## Station Data Folders
 
 | Folder on the station computer | Holds |
@@ -145,6 +99,52 @@ this computer's own.
 
 The camera computer has its own steps, in the engineering notes'
 camera runbook.
+
+## Command Path
+
+```text
+on-screen controls ─┐
+game controller ────┤
+control panel ──────┼──▶ one topic, /joy ──▶ arm_teleop ──▶ controllers ──▶ the real arm
+block code ─────────┘                                                    or the arm on the screen
+```
+
+Every way of controlling the arm sends the same message on the same
+topic, `/joy`, as if it were a game controller. `arm_teleop` turns that
+into the arm's motion, keeping the arm inside its invisible walls. That is
+why a new kind of controller can be added without changing anything
+after it.
+
+The real arm and the arm on the screen are the same control software with
+a different last step. On the screen, a simulation (Gazebo) follows the
+arm and draws the cameras window's SIMULATION views, with each mission's
+scene.
+
+## Code Packages
+
+The code is one ROS 2 workspace, `~/arm_ws`, in ten packages:
+
+| Package | What it holds |
+|---|---|
+| `arm_station` | the station's windows: missions, controls, cameras, sound, lights, power, block code |
+| `arm_teleop` | turns `/joy` into arm motion: the walls, home and rest, assisted mode, the lidar's scan |
+| `arm_hardware` | the drivers for real devices: the arm, the magnet, the flashlight board, the lidar's link |
+| `arm_bringup` | the launch files that start the control software |
+| `arm_description` | the arm's 3D model, with each tool |
+| `arm_gazebo` | the simulation, and the missions' scenes |
+| `arm_lidar` | the lidar's driver, and the 3D picture built from its scans |
+| `arm_vision` | finds the printed tags in the camera pictures |
+| `arm_interfaces` | the project's own ROS message types |
+| `arm_moveit_config` | MoveIt's set-up for the arm |
+
+### Code Rules
+
+- `/joy` is the only way anything drives the arm.
+- The station's windows never touch hardware. They ask, and a separate
+  program owns each device.
+- Nothing the station writes goes under `install/`: a rebuild erases it.
+- The windows can run with no screen at all, so nearly everything can be
+  tested on its own.
 
 ## Engineering Notes
 

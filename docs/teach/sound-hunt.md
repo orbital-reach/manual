@@ -2,6 +2,11 @@
 
 **Level 1** · flown in the simulation, on the arm on the screen. See [Simulation missions](index.md#simulation-missions) before you start.
 
+## Learning Goals
+
+- A sound gets louder and clearer the closer you get to where it comes from.
+- Scanning a thing to find out what it is.
+
 ## Student Instructions
 
 > *Three lost space machines are sending out signals: a satellite, a pulsar probe and a moon rover. This mission happens in the simulation. Listen! Once a camera spots a machine, you hear its sound, faint and crackly. Move the arm close to a machine and its sound gets louder and clearer. Scan each one to find out what it is.*
@@ -17,11 +22,6 @@ Then 5 steps:
 !!! warning "The steps on the screen name keyboard keys"
     Some steps say a key, like "(E)". At the station the keyboard does not
     move the arm: tell students to use the controls instead.
-
-## Learning Goals
-
-- A sound gets louder and clearer the closer you get to where it comes from.
-- Scanning a thing to find out what it is.
 
 ## Teaching Tips
 

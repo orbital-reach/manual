@@ -192,6 +192,10 @@ section starts open, and printing a page prints all of it.
 
 - **Don't type the numbers.** Add, move or delete a heading and the rest
   renumber themselves. A page with only one `##` heading gets none.
+- **Put the sections in the order a reader needs them**: what they come
+  for most often first (on Music and Sound, the volume, before how to add
+  a song), with related sections side by side, and reference tables last.
+  Steps that happen in an order stay in that order.
 - **To turn the numbers off on one page**, where they would be mixed up
   with numbers of its own (the control panel page, whose parts are
   numbered 1-25 and lettered A-M), add `{ .no-section-numbers }` to the
@@ -506,8 +510,9 @@ Maintenance** section.
    ```
 
 3. **Add it to the menu.** Open `zensical.toml` and find `nav`. Under
-   `"Troubleshooting & Maintenance"`, add a line where the page should appear (the menu
-   keeps this order):
+   `"Troubleshooting & Maintenance"`, add a line where the page should
+   appear: the menu keeps this order. The pages a reader needs most go
+   first, and a page goes beside the ones most like it.
 
    ```toml
        { "Noisy Arm" = "fix/arm-is-noisy.md" },
@@ -515,7 +520,9 @@ Maintenance** section.
 
    The words in the first quotes are what the menu shows. The second is the
    file's path, starting inside `docs/`. Keep the comma at the end, and
-   line it up with the lines around it.
+   line it up with the lines around it. In a section split into groups,
+   like **Running the Exhibit**, put the line inside its group: see
+   [Groups inside a section](#groups-inside-a-section).
 4. **Save both files** and look at the menu in the browser.
 
 If you skip step 3, the page is still built, but nothing in the menu leads
@@ -533,9 +540,10 @@ arrow opens and closes the list of the section's pages; the section
 holding the page you are reading opens by itself.
 
 The menu numbers itself, in the order of `nav` in `zensical.toml`: every
-entry after Home gets a number, and each page inside a section a letter
-(**4** Running the Exhibit, **4b** Daily Startup). Don't type them; moving
-an entry in `nav` renumbers the rest. These are not the page's own section numbers
+entry after Home gets a number, each entry inside a section a letter, and
+each page inside a group a number again (**3** Running the Exhibit, **3a**
+Daily Tasks, **3a1** Daily Startup). Don't type them; moving an entry in
+`nav` renumbers the rest. These are not the page's own section numbers
 (section 3).
 
 To add a section, say
@@ -588,6 +596,30 @@ the cards in `docs/index.md` and change it:
 
     Looking after the arm's parts between classes.
 ```
+
+### Groups inside a section
+
+A section with many pages is split into groups, so that its list stays
+short: **Running the Exhibit** has Daily Tasks, Screens and Controls,
+Occasional Tasks and Extra Activities, and **Mission Guides** has three.
+A group has an arrow like a section, but no page or folder of its own: its
+pages stay in the section's folder. In `nav`, a group is a name and its
+pages in `[ … ]`, inside the section:
+
+```toml
+  { "Running the Exhibit" = [
+      "operate/index.md",
+      { "Daily Tasks" = [
+          { "Daily Startup" = "operate/start-the-day.md" },
+          { "Running Missions" = "operate/run-a-mission.md" },
+          { "Daily Shutdown" = "operate/end-the-day.md" },
+      ] },
+      # ... then the section's other groups, the same way
+  ] },
+```
+
+The section's front page (`operate/index.md`) lists the same groups, with
+the same names and its pages in the same order: change both together.
 
 ### Tabs across the top instead
 

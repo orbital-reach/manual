@@ -4,6 +4,10 @@
 
 ![Satellite Panel Pickup's briefing picture](images/satellite-panel/briefing.png){ .framed }
 
+## Learning Goals
+
+- The whole pick-up cycle: open, move above, lower, close, lift, carry, let go.
+
 ## Student Instructions
 
 > *A spare panel for the satellite is floating in the workshop: the RED block. Grab it with the gripper and carry it over to the BLUE cylinder, where the engineers are waiting.*
@@ -22,10 +26,6 @@ Then 6 steps:
 !!! warning "The steps on the screen name keyboard keys"
     Some steps say a key, like "(E)". At the station the keyboard does not
     move the arm: tell students to use the controls instead.
-
-## Learning Goals
-
-- The whole pick-up cycle: open, move above, lower, close, lift, carry, let go.
 
 ## Teaching Tips
 

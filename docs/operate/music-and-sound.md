@@ -20,6 +20,23 @@ pages aloud, and make a sound for tagged objects.
     - [ ] The command under [Song Folder](#where-the-songs-are-kept)
           opens the music folder in the file manager
 
+## Volume { #how-loud }
+
+- **Volume**, the sky-blue slider in CONTROLS (see
+  [Arm Controls](control-the-arm.md)), turns all of the station's sound
+  down together, and nothing else on the computer. All the way left is
+  **OFF**. The station remembers where you left it.
+- If the station is too quiet with **Volume** at the top, turn the
+  computer's own volume up: put **Volume** at the top, play a song, and
+  set the computer's volume with that.
+
+## Muting the Music { #turn-the-music-off-for-a-while }
+
+In **Options**, tick **Mute the background music** (it asks for the PIN).
+Every song goes quiet: between missions, in missions, and on finished
+pages. LISTEN and the objects' sounds still play. Untick it to bring the
+music back. The station remembers it, even after a restart.
+
 ## Song Schedule
 
 | Sound | When it plays | Where you set it |
@@ -35,6 +52,12 @@ with no finished-page song keeps its own song playing to the end.
 
 The music plays at half its recorded loudness, so that the LISTEN voice is
 louder than it, and drops lower still while the voice reads.
+
+## Choosing the Song
+
+Press **Options**, point at **Music between missions**, and choose a song.
+The one playing has a tick beside it. **No music** plays nothing between
+missions. Either asks for the PIN.
 
 ## Adding Songs
 
@@ -55,11 +78,13 @@ already on the station computer, and the station PIN.
 The song shows in the menu by its file name. A file called
 `space_walk.mp3` shows as **Space Walk**.
 
-## Choosing the Song
+## Song File Types
 
-Press **Options**, point at **Music between missions**, and choose a song.
-The one playing has a tick beside it. **No music** plays nothing between
-missions. Either asks for the PIN.
+- **Kinds:** MP3, M4A, OGG, Opus, FLAC or WAV.
+- **Size:** up to 50 MB. An MP3 of a song is usually 3 to 10 MB.
+
+A file that is not one of these, is too big, or is not really music inside
+is refused, and the message strip under the mission list says why.
 
 ## Song Folder { #where-the-songs-are-kept }
 
@@ -92,31 +117,6 @@ restart needed. To remove a song, delete it from the folder.
 A mission's own songs are kept with the mission, in
 `~/.local/share/arm_station/missions/<the mission's name>/music`. Change
 those from the mission's page, not from the folder.
-
-## Song File Types
-
-- **Kinds:** MP3, M4A, OGG, Opus, FLAC or WAV.
-- **Size:** up to 50 MB. An MP3 of a song is usually 3 to 10 MB.
-
-A file that is not one of these, is too big, or is not really music inside
-is refused, and the message strip under the mission list says why.
-
-## Muting the Music { #turn-the-music-off-for-a-while }
-
-In **Options**, tick **Mute the background music** (it asks for the PIN).
-Every song goes quiet: between missions, in missions, and on finished
-pages. LISTEN and the objects' sounds still play. Untick it to bring the
-music back. The station remembers it, even after a restart.
-
-## Volume { #how-loud }
-
-- **Volume**, the sky-blue slider in CONTROLS (see
-  [Arm Controls](control-the-arm.md)), turns all of the station's sound
-  down together, and nothing else on the computer. All the way left is
-  **OFF**. The station remembers where you left it.
-- If the station is too quiet with **Volume** at the top, turn the
-  computer's own volume up: put **Volume** at the top, play a song, and
-  set the computer's volume with that.
 
 ## Object Sounds { #an-objects-sound }
 

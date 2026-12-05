@@ -54,6 +54,16 @@ After the last step, the station says **MISSION ACCOMPLISHED**. Press
 A mission can also offer **PLAY EXPLORATION DESCENT** here, a game for
 students waiting for you: see [Exploration Descent](exploration-descent.md).
 
+## Making, Changing and Hiding Missions { #make-change-or-hide-a-mission }
+
+**To hide a mission** from the list, untick the box at the start of its
+row. To see hidden missions again, tick **Hidden** beside Options: they
+show with **(hidden)** after their name, and ticking a mission's own box
+brings it back. Hiding deletes nothing.
+
+**To make a mission, or change one**, see
+[Mission Editing](make-a-mission.md).
+
 ## Options Menu { #options }
 
 **Options**, at the top right of the mission list, is for grown-ups. Most
@@ -84,13 +94,3 @@ something on or off; one ending in **...** opens a window.
 !!! check "To check"
     - [ ] Open Options on the station and check this list against it
     - [ ] Retake the picture: it does not show **Open the teachers' manual...**, added 2026-12-01
-
-## Making, Changing and Hiding Missions { #make-change-or-hide-a-mission }
-
-**To hide a mission** from the list, untick the box at the start of its
-row. To see hidden missions again, tick **Hidden** beside Options: they
-show with **(hidden)** after their name, and ticking a mission's own box
-brings it back. Hiding deletes nothing.
-
-**To make a mission, or change one**, see
-[Mission Editing](make-a-mission.md).

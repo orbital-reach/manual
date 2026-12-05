@@ -86,15 +86,6 @@ real arm, and resting the mouse on it says what the screen arm has. The
 screen arm gets the real arm's tool back when **BLOCK CODE** is switched
 off.
 
-## The Magnet { #the-magnet }
-
-- **Magnet on** switches it on, and stays lit while it is on.
-  **Magnet off** switches it off, and drops what it holds.
-- **Magnet on pressed twice quickly** flips the magnet round for two
-  seconds, to push away something that has a magnet in it. Plain steel
-  stays stuck either way: use Magnet off to drop it.
-- The magnet is always off when the station starts.
-
 ## Home and Rest Positions { #home-and-rest-for-each-tool }
 
 Each tool has its own **home** (where **GO HOME** and **TURN ARM ON**
@@ -130,3 +121,12 @@ SWITCH TO REAL ARM first*.
 Choose a rest pose where the arm can safely go limp. TURN ARM OFF and SHUT
 DOWN switch the arm off wherever it is, and whether it stays put when its
 power goes depends on the pose you chose.
+
+## The Magnet { #the-magnet }
+
+- **Magnet on** switches it on, and stays lit while it is on.
+  **Magnet off** switches it off, and drops what it holds.
+- **Magnet on pressed twice quickly** flips the magnet round for two
+  seconds, to push away something that has a magnet in it. Plain steel
+  stays stuck either way: use Magnet off to drop it.
+- The magnet is always off when the station starts.

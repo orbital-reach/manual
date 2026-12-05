@@ -26,17 +26,38 @@ picture, then look it up in the [index](#index) below.
           **Close** do what the on-screen buttons do then?
     - [ ] **The displays (K, L, M)** have not yet been seen working.
 
+## Panel Basics
+
+- **Switch 6 decides what the panel drives.** Switch 6 **on**: the panel
+  flies the arm. Switch 6 **off**: SCREEN MODE, where the arm is frozen
+  and the sticks work the screen instead. See [SCREEN MODE](#screen-mode).
+- **The sticks are all or nothing.** Each push is full speed, however
+  gently it is pushed. Near anything, set the Arm speed slider (24) to
+  the bottom, Slow.
+- **Most buttons light up while they are held** and doing something. A
+  button that stays dark when pressed is not doing anything in that mode.
+
+## Help / Freeze Button { #help-freeze }
+
+**14, the big round button.** Press it and the arm freezes where it is.
+Press it **again** to let the arm move. It is the same as **STOP** on
+the screen and **B** on the game controller, and it works in every mode,
+SCREEN MODE included, even when the screen has taken charge of the panel.
+
+Its light stays on while the arm is frozen by it. Light E (FROZEN) is on
+whenever the arm is frozen, by anything.
+
 ## Panel Layout
 
 Coloured outlines split the panel into five regions:
 
 | Region | Outline | Where | Holds |
 |---|---|---|---|
-| [Status & Mode](#status-mode) | purple | top | lights A-E, the Head knob (17) and the Mode knob (18) |
 | [Systems](#systems) | orange | left | switches 2-6, each with its light F-J beside it |
-| [Mission](#mission) | light blue | centre | the displays K-M, the sliders 23-25, and Go home, Go to rest and Switch joint (11-13) |
-| [Arm](#arm) | blue-purple | right | Turn left and Turn right (15, 16) and the Tilt and turn stick (22) |
+| [Status & Mode](#status-mode) | purple | top | lights A-E, the Head knob (17) and the Mode knob (18) |
 | [Flight](#flight) | yellow | bottom | the Rotate knob (19), the Move and Aim sticks (20, 21), Open and Close gripper (7, 8), Forward and Backward (9, 10) |
+| [Arm](#arm) | blue-purple | right | Turn left and Turn right (15, 16) and the Tilt and turn stick (22) |
+| [Mission](#mission) | light blue | centre | the displays K-M, the sliders 23-25, and Go home, Go to rest and Switch joint (11-13) |
 
 ## Part Index { #index }
 
@@ -77,27 +98,6 @@ Coloured outlines split the panel into five regions:
 | L | Mission time display | [Mission](#mission) |
 | M | Speed display | [Mission](#mission) |
 
-## Panel Basics
-
-- **Switch 6 decides what the panel drives.** Switch 6 **on**: the panel
-  flies the arm. Switch 6 **off**: SCREEN MODE, where the arm is frozen
-  and the sticks work the screen instead. See [SCREEN MODE](#screen-mode).
-- **The sticks are all or nothing.** Each push is full speed, however
-  gently it is pushed. Near anything, set the Arm speed slider (24) to
-  the bottom, Slow.
-- **Most buttons light up while they are held** and doing something. A
-  button that stays dark when pressed is not doing anything in that mode.
-
-## Help / Freeze Button { #help-freeze }
-
-**14, the big round button.** Press it and the arm freezes where it is.
-Press it **again** to let the arm move. It is the same as **STOP** on
-the screen and **B** on the game controller, and it works in every mode,
-SCREEN MODE included, even when the screen has taken charge of the panel.
-
-Its light stays on while the arm is frozen by it. Light E (FROZEN) is on
-whenever the arm is frozen, by anything.
-
 ## Power and Master Switches { #power }
 
 **Switch 1, POWER.**
@@ -119,6 +119,35 @@ turn the master switch off.
     asks first, with **THE ARM IS STILL STANDING**: turn the switch back
     on, press **Go to rest** (12), wait for the arm to settle, then turn
     the switch off again.
+
+## Systems Region: Startup Switches { #systems }
+
+Orange outline, left side of the panel. Each switch has its light beside
+it: F beside 2, G beside 3, H beside 4, I beside 5, J beside 6.
+
+Lights F-I all work the same way: **off** with the switch off,
+**blinking** while what it switched on gets ready, **steady** once ready.
+
+| Switch | On | Off | Its light is steady once |
+|---|---|---|---|
+| **2, SCREENS** | opens the station program: the loading screen says **PLEASE WAIT**, then the two station windows open | runs **SHUT DOWN**: the real arm, the camera computer and the room's lights switch off, the program closes, and the loading screen comes back | **F**: the station is ready |
+| **3, CAMERA FEED** | shows the cameras | every camera picture says **CAMERA FEED OFF**. The cameras keep running | **G**: a real camera's picture is on the screen |
+| **4, LIGHTS** | the room's lights show what the station or the mission asks for | the room's lights go dark | **H**: the lights' controller answers |
+| **5, REAL ARM** | flies the real arm, and the cameras window shows the real cameras. If the real arm is off, switches it on first: **about two minutes, then it moves home by itself** | flies the arm on the screen instead, and the cameras window shows the simulation's views. The real arm stays where it is | **I**: the real arm is connected |
+| **6, SCREEN MODE** | the panel flies the arm | **SCREEN MODE**: the arm freezes, and the panel works the screen | **J** is on in SCREEN MODE (switch 6 off) |
+
+Switch 2 off asks first if the real arm is standing: see
+[Power](#power). Switch 5 acts once each time it is flipped: if the arm
+is switched to the other one on the screen afterwards, the switch does
+not follow. The screen has its own switches 3, 4 and 5, under **Startup
+switches** in the CONTROLS mode list, and they follow the panel's.
+
+!!! note "THE SCREEN IS IN CHARGE"
+    Under **Startup switches** on the screen there is a box, **THE SCREEN
+    IS IN CHARGE**, behind the PIN. When it is ticked, the station
+    ignores the panel's switches 3-6, sticks and buttons: only switches 1
+    and 2, and Help / Freeze, still work. If the whole panel seems dead,
+    check this box first.
 
 ## Status & Mode Region { #status-mode }
 
@@ -162,34 +191,32 @@ Both knobs light up while the panel is flying the arm (switch 6 on).
     follow, and leaving Manual mode sets the head mode back to Free. To
     make the knob count again, turn it away and back.
 
-## Systems Region: Startup Switches { #systems }
+## Flight Region { #flight }
 
-Orange outline, left side of the panel. Each switch has its light beside
-it: F beside 2, G beside 3, H beside 4, I beside 5, J beside 6.
+Yellow outline, along the bottom of the panel.
 
-Lights F-I all work the same way: **off** with the switch off,
-**blinking** while what it switched on gets ready, **steady** once ready.
+| | Control | Manual mode | Single joint mode | Assisted mode | SCREEN MODE |
+|---|---|---|---|---|---|
+| 20 | **Move** stick | **Local move**: the gripper left and right, up and down | up and down move the chosen joint | Local move | scroll |
+| 21 | **Aim** stick | **Global move**: left and right turn the whole arm on its base; up and down tip the wrist | up and down move the chosen joint | nothing | moves the pointer |
+| 9 | **Forward** | the gripper towards what it points at, while held | nothing | along the path, then straight forward | nothing |
+| 10 | **Backward** | the gripper away from what it points at, while held | nothing | back along the path | nothing |
+| 7 | **Open gripper** | opens the gripper a little at a time, while held | the same | the same | presses the button the ring is on |
+| 8 | **Close gripper** | closes the gripper a little at a time, while held | the same | the same | back, or shuts a box |
+| 19 | **Rotate knob** | spins the gripper round where it points, a little each click | nothing | nothing | nothing |
 
-| Switch | On | Off | Its light is steady once |
-|---|---|---|---|
-| **2, SCREENS** | opens the station program: the loading screen says **PLEASE WAIT**, then the two station windows open | runs **SHUT DOWN**: the real arm, the camera computer and the room's lights switch off, the program closes, and the loading screen comes back | **F**: the station is ready |
-| **3, CAMERA FEED** | shows the cameras | every camera picture says **CAMERA FEED OFF**. The cameras keep running | **G**: a real camera's picture is on the screen |
-| **4, LIGHTS** | the room's lights show what the station or the mission asks for | the room's lights go dark | **H**: the lights' controller answers |
-| **5, REAL ARM** | flies the real arm, and the cameras window shows the real cameras. If the real arm is off, switches it on first: **about two minutes, then it moves home by itself** | flies the arm on the screen instead, and the cameras window shows the simulation's views. The real arm stays where it is | **I**: the real arm is connected |
-| **6, SCREEN MODE** | the panel flies the arm | **SCREEN MODE**: the arm freezes, and the panel works the screen | **J** is on in SCREEN MODE (switch 6 off) |
+The names Local move, Global move, Swing and Spin are the on-screen
+controls' names: see [Arm Controls](control-the-arm.md#manual-mode).
 
-Switch 2 off asks first if the real arm is standing: see
-[Power](#power). Switch 5 acts once each time it is flipped: if the arm
-is switched to the other one on the screen afterwards, the switch does
-not follow. The screen has its own switches 3, 4 and 5, under **Startup
-switches** in the CONTROLS mode list, and they follow the panel's.
+## Arm Region { #arm }
 
-!!! note "THE SCREEN IS IN CHARGE"
-    Under **Startup switches** on the screen there is a box, **THE SCREEN
-    IS IN CHARGE**, behind the PIN. When it is ticked, the station
-    ignores the panel's switches 3-6, sticks and buttons: only switches 1
-    and 2, and Help / Freeze, still work. If the whole panel seems dead,
-    check this box first.
+Blue-purple outline, right side of the panel.
+
+| | Control | Manual mode | Single joint mode | Assisted mode | SCREEN MODE |
+|---|---|---|---|---|---|
+| 15 | **Turn left** | swing the wrist left, while held | the previous joint | the previous waypoint | nothing |
+| 16 | **Turn right** | swing the wrist right, while held | the next joint | the next waypoint | nothing |
+| 22 | **Tilt and turn** stick | the gripper's aim: tilt it up and down, turn it left and right | up and down move the chosen joint | nothing | jump to the next button that way |
 
 ## Mission Region { #mission }
 
@@ -229,33 +256,6 @@ panel's is moved again. The panel's Arm speed has no **Fastest**.
 !!! warning "The arm moves by itself"
     After Go home or Go to rest, keep hands clear until the arm stops.
     Help / Freeze (14) stops it.
-
-## Arm Region { #arm }
-
-Blue-purple outline, right side of the panel.
-
-| | Control | Manual mode | Single joint mode | Assisted mode | SCREEN MODE |
-|---|---|---|---|---|---|
-| 15 | **Turn left** | swing the wrist left, while held | the previous joint | the previous waypoint | nothing |
-| 16 | **Turn right** | swing the wrist right, while held | the next joint | the next waypoint | nothing |
-| 22 | **Tilt and turn** stick | the gripper's aim: tilt it up and down, turn it left and right | up and down move the chosen joint | nothing | jump to the next button that way |
-
-## Flight Region { #flight }
-
-Yellow outline, along the bottom of the panel.
-
-| | Control | Manual mode | Single joint mode | Assisted mode | SCREEN MODE |
-|---|---|---|---|---|---|
-| 20 | **Move** stick | **Local move**: the gripper left and right, up and down | up and down move the chosen joint | Local move | scroll |
-| 21 | **Aim** stick | **Global move**: left and right turn the whole arm on its base; up and down tip the wrist | up and down move the chosen joint | nothing | moves the pointer |
-| 9 | **Forward** | the gripper towards what it points at, while held | nothing | along the path, then straight forward | nothing |
-| 10 | **Backward** | the gripper away from what it points at, while held | nothing | back along the path | nothing |
-| 7 | **Open gripper** | opens the gripper a little at a time, while held | the same | the same | presses the button the ring is on |
-| 8 | **Close gripper** | closes the gripper a little at a time, while held | the same | the same | back, or shuts a box |
-| 19 | **Rotate knob** | spins the gripper round where it points, a little each click | nothing | nothing | nothing |
-
-The names Local move, Global move, Swing and Spin are the on-screen
-controls' names: see [Arm Controls](control-the-arm.md#manual-mode).
 
 ## SCREEN MODE { #screen-mode }
 

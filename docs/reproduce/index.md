@@ -8,8 +8,8 @@ its files to download. To add one, see [Adding Part Files](add-a-part.md).
 
 | What you can make | File types | Page |
 |---|---|---|
-| Tags: printed black-and-white squares that let the cameras recognise an object | made by the station | [Object Tags](print-a-tag.md) |
 | Payloads (the things the arm picks up: moon rocks, satellites) and floor tiles | STL; STEP and SolidWorks to come | [3D Printed Parts](parts/index.md) |
+| Tags: printed black-and-white squares that let the cameras recognise an object | made by the station | [Object Tags](print-a-tag.md) |
 | *Posters* | *print-ready PDF* | *coming* |
 | *Enclosure decorations* | | *coming* |
 

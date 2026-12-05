@@ -4,6 +4,11 @@
 
 ![Build the Rocket's briefing picture](images/rocket-launch/briefing.png){ .framed }
 
+## Learning Goals
+
+- A rocket is built in parts: the engine at the bottom, the fuel tank above it, and the capsule for the crew on top.
+- Building in order, from the bottom up.
+
 ## Student Instructions
 
 > *Mission control needs a rocket! Three rocket parts are waiting on blue carts: the ENGINE, the FUEL TANK and the CAPSULE. Stack them on the launch pad, engine first, to build the rocket. This mission happens in the simulation, so watch the SIMULATION views while you work.*
@@ -19,11 +24,6 @@ Then 7 steps:
 7. *Rocket ready! Press Go home to bring the arm back.*
 
 ![The scene, as step 1 shows it](images/rocket-launch/scene.png){ .framed }
-
-## Learning Goals
-
-- A rocket is built in parts: the engine at the bottom, the fuel tank above it, and the capsule for the crew on top.
-- Building in order, from the bottom up.
 
 ## Teaching Tips
 

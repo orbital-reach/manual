@@ -11,17 +11,17 @@ main window: see [Screen Layout](../operate/the-screens.md).
 |---|---|
 | A message in the MISSION LOG you do not understand | [MISSION LOG Messages](messages.md) |
 | The arm stopped, or will not move | [Arm Stopped or Not Moving](arm-stopped.md) |
-| The arm is floppy even though it is switched on | [Floppy Arm](arm-is-floppy.md) |
+| The game controller does nothing | [The game controller](../operate/control-the-arm.md#the-game-controller): press its Logitech button |
 | The arm will not switch on, or **ARM POWER DID NOT WORK** | [Arm Power Problems](arm-wont-switch-on.md) |
+| The arm is floppy even though it is switched on | [Floppy Arm](arm-is-floppy.md) |
 | A camera says STANDBY, or shows nothing | [No Camera Picture](no-camera-picture.md) |
+| A simulation mission shows nothing to pick up | [Simulation missions](../teach/index.md#simulation-missions): press **SWITCH TO SIMULATION** first |
+| **BLOCK CODE** opens nothing | [Block coding](../operate/block-coding.md#messages) |
+| No music, or no sound at all | [Music and sound](../operate/music-and-sound.md#how-loud) |
+| *The lights did not come on* | *coming* |
 | The students are told to "restart the station" | [Station Restart](restart-the-station.md) |
 | The arm has worn out, and a new one has come | [Arm Replacement](replace-the-arm.md) |
 | A page asks you to paste a command into the terminal | [Terminal Commands](type-a-command.md) |
-| A simulation mission shows nothing to pick up | [Simulation missions](../teach/index.md#simulation-missions): press **SWITCH TO SIMULATION** first |
-| No music, or no sound at all | [Music and sound](../operate/music-and-sound.md#how-loud) |
-| The game controller does nothing | [The game controller](../operate/control-the-arm.md#the-game-controller): press its Logitech button |
-| **BLOCK CODE** opens nothing | [Block coding](../operate/block-coding.md#messages) |
-| *The lights did not come on* | *coming* |
 
 ## Regular Care
 

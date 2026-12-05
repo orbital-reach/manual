@@ -4,6 +4,11 @@
 
 ![Space Station Resupply's briefing picture](images/station-resupply/briefing.png){ .framed }
 
+## Learning Goals
+
+- Astronauts on a space station get food, water and experiments from cargo ships.
+- Stacking three things, one on another, in a small space.
+
 ## Student Instructions
 
 > *A cargo ship has just docked at the space station with supplies for the astronauts: FOOD, WATER and SCIENCE experiments. Unload all three crates from the cargo ship and stack them in the station's cargo hatch. This mission happens in the simulation, so watch the SIMULATION views while you work.*
@@ -18,11 +23,6 @@ Then 6 steps:
 6. *The astronauts have their supplies! Press Go home to bring the arm back.*
 
 ![The scene, as step 1 shows it](images/station-resupply/scene.png){ .framed }
-
-## Learning Goals
-
-- Astronauts on a space station get food, water and experiments from cargo ships.
-- Stacking three things, one on another, in a small space.
 
 ## Teaching Tips
 

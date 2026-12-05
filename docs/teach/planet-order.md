@@ -4,6 +4,11 @@
 
 ![Planet Order's briefing picture](images/planet-order/briefing.png){ .framed }
 
+## Learning Goals
+
+- The four planets nearest the Sun, in order: Mercury, Venus, Earth, Mars.
+- What each of them looks like.
+
 ## Student Instructions
 
 > *Oh no, the planets are all mixed up! Four planets are sitting on space rocks: MERCURY, VENUS, EARTH and MARS. Put each one back on its own orbit, in order from the Sun: Mercury is closest, then Venus, then Earth, then Mars. This mission happens in the simulation, so watch the SIMULATION views while you work.*
@@ -18,11 +23,6 @@ Then 6 steps:
 6. *When every planet is on its own orbit, green lights shine around all four. If they do not, check the order! Press Go home to bring the arm back.*
 
 ![The scene, as step 1 shows it](images/planet-order/scene.png){ .framed }
-
-## Learning Goals
-
-- The four planets nearest the Sun, in order: Mercury, Venus, Earth, Mars.
-- What each of them looks like.
 
 ## Teaching Tips
 

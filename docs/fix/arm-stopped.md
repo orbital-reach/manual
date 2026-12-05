@@ -8,6 +8,13 @@ usually says why.
 Someone pressed **STOP**, and it is lit. Press **STOP** again to let the
 arm move (**B** on the game controller).
 
+## ARM AT THE INVISIBLE WALL
+
+The arm is as far as it is allowed to go that way: an invisible box keeps
+it off the enclosure. Steer it back the other way and it moves again.
+
+Check that **Invisible walls** in CONTROLS is lit. It should always be on.
+
 ## ARM HIT SOMETHING AND STOPPED
 
 The arm pushed hard against something, so it stopped itself.
@@ -23,13 +30,6 @@ The arm pushed hard against something, so it stopped itself.
     Hits still show in red, but the arm no longer stops itself. **It stays
     off until someone unticks it, even after the station closes.** Use it
     only as a last resort, and watch the arm closely while it is off.
-
-## ARM AT THE INVISIBLE WALL
-
-The arm is as far as it is allowed to go that way: an invisible box keeps
-it off the enclosure. Steer it back the other way and it moves again.
-
-Check that **Invisible walls** in CONTROLS is lit. It should always be on.
 
 ## ARM IS PUSHING (HARD) ON SOMETHING
 

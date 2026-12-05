@@ -5,6 +5,12 @@ other.
 
 ![First Flight's briefing picture](images/first-flight/briefing.png){ .framed }
 
+## Learning Goals
+
+- The three directions an arm can move in: forward and back, left and
+  right, up and down.
+- That the arm has a **home**, a safe place it can always go back to.
+
 ## Student Instructions
 
 > *Welcome, pilot! Before any real mission you need to learn how to control
@@ -41,12 +47,6 @@ Manual mode's: see [Arm Controls](../operate/control-the-arm.md).
 </figure>
 
 </div>
-
-## Learning Goals
-
-- The three directions an arm can move in: forward and back, left and
-  right, up and down.
-- That the arm has a **home**, a safe place it can always go back to.
 
 ## Teaching Tips
 

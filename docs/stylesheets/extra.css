@@ -126,13 +126,16 @@
 .md-tabs .fold-num {
   margin-right: 0.45em;
 }
-/* In the menu, a column as wide as the widest number (11, 4m), so the
-   names line up whatever the letter. */
+/* In the menu, a column as wide as the widest number (11, 4h, 5c6), so
+   the names line up whatever the letter. */
 .md-nav .fold-num--menu {
   min-width: 1.3em;
 }
 .md-nav .fold-num--menu-page {
   min-width: 1.5em;
+}
+.md-nav .fold-num--menu-subpage {
+  min-width: 2.1em;
 }
 /* In the menu and the "On this page" list, a long entry wraps under its
    words. */

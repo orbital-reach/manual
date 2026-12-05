@@ -34,10 +34,10 @@ do.
 | **THE ARM IS NOT RESPONDING** | the arm stopped listening to the controls | [restart the station](restart-the-station.md) |
 | **LOST TRACK OF THE ARM** | the station cannot tell where the arm is, so it will not move it | check the arm's cables are plugged in, then [restart the station](restart-the-station.md) |
 | **EMERGENCY STOP IS ON** | someone pressed STOP | press **STOP** again to let the arm move |
+| **ARM AT THE INVISIBLE WALL** | it is as far as it may go that way | steer it back the other way |
 | **THE ARM IS PUSHING ON SOMETHING** | the arm feels something in its way | fine while picking something up; otherwise steer it back the way it came |
 | **ARM IS PUSHING HARD ON SOMETHING** | it pushed hard | let go of the controls, then steer it gently back |
 | **ARM HIT SOMETHING AND STOPPED** | it pushed hard and stopped itself | see [Arm Stopped](arm-stopped.md) |
-| **ARM AT THE INVISIBLE WALL** | it is as far as it may go that way | steer it back the other way |
 | **CONTROLS CONNECTED** | the controls reach the arm | nothing |
 | **CONTROLS UNPLUGGED** | the station cannot hear the controls | [restart the station](restart-the-station.md) |
 
@@ -88,15 +88,6 @@ lines come back by themselves once the device answers again.
 | **CONTROL PANEL ON** / **OFF** | its switch was moved | move it back to switch |
 | **CONTROL PANEL DISCONNECTED** | the station stopped hearing it | check the panel is switched on and its cable is in |
 
-## Block Code
-
-| Message | What it means | What to do |
-|---|---|---|
-| **BLOCK CODE ON** / **OFF** | block code was switched on or off | nothing |
-| **PROGRAM CONNECTED** | a block program can move the arm | press the red stop sign in TurboWarp, or **STOP**, to stop it |
-| **PROGRAM NOT DRIVING** | TurboWarp was closed, or block code switched off | nothing |
-| **BLOCK CODE DISCONNECTED** | the part that runs block programs stopped | [restart the station](restart-the-station.md) |
-
 ## Flashlight, Door and Mission Progress
 
 | Message | What it means | What to do |
@@ -108,3 +99,12 @@ lines come back by themselves once the device answers again.
 | **MISSION: (name)** | a mission started | |
 | **STEP 2 OF 4** | the step the class is on | |
 | **MISSION ACCOMPLISHED** | every step done | |
+
+## Block Code
+
+| Message | What it means | What to do |
+|---|---|---|
+| **BLOCK CODE ON** / **OFF** | block code was switched on or off | nothing |
+| **PROGRAM CONNECTED** | a block program can move the arm | press the red stop sign in TurboWarp, or **STOP**, to stop it |
+| **PROGRAM NOT DRIVING** | TurboWarp was closed, or block code switched off | nothing |
+| **BLOCK CODE DISCONNECTED** | the part that runs block programs stopped | [restart the station](restart-the-station.md) |

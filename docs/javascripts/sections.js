@@ -5,9 +5,11 @@
    page" list. Clicking a heading folds its section away; clicking it again
    opens it. Every section starts open.
 
-   In the menu on the left, every entry after Home gets a number (4 Operate)
-   and each page inside a section a letter (4a, 4b), in the order of `nav`
-   in zensical.toml. These numbers are not the page's own section numbers.
+   In the menu on the left, every entry after Home gets a number (3 Running
+   the Exhibit), each entry inside a section a letter (3a Daily Tasks), and
+   each page inside such a group a number again (3a1 Daily Startup), in the
+   order of `nav` in zensical.toml. These numbers are not the page's own
+   section numbers.
 
    The Markdown is untouched: nobody types the numbers, and a heading added
    or moved renumbers the rest. A page turns the numbers off (keeping the
@@ -193,6 +195,37 @@
     return labels;
   }
 
+  // A phone shows a section's or a group's name over its pages: number it
+  // too.
+  function numberTitle(sub, number) {
+    var title = sub.querySelector(':scope > .md-nav__title');
+    if (!title) return;
+    var words = Array.prototype.filter.call(title.childNodes, function (c) {
+      return c.nodeType === 3 && c.textContent.trim();
+    })[0];
+    if (words) title.insertBefore(numberSpan(number, 'menu'), words);
+  }
+
+  // The entries inside a section (depth 1) get a letter after its number
+  // (3a), and the pages inside a group of a section (depth 2) a number after
+  // the group's (3a1).
+  function numberPages(sub, prefix, depth) {
+    var k = 0;
+    sub.querySelectorAll(':scope > .md-nav__list > .md-nav__item')
+      .forEach(function (page) {
+        k += 1;
+        var number = prefix + (depth % 2 ? letters(k) : String(k));
+        ownLabels(page).forEach(function (label) {
+          prefixLabel(label, number, depth > 1 ? 'menu-subpage' : 'menu-page');
+        });
+        // A group: its own pages. Not a page's "On this page" list.
+        var group = page.querySelector(':scope > nav.md-nav:not(.md-nav--secondary)');
+        if (!group) return;
+        numberTitle(group, number);
+        numberPages(group, number, depth + 1);
+      });
+  }
+
   function numberMenu() {
     var list = document.querySelector('.md-nav--primary > .md-nav__list');
     if (!list) return;
@@ -215,22 +248,8 @@
       // which a phone shows here too.
       var sub = item.querySelector(':scope > nav.md-nav:not(.md-nav--secondary)');
       if (!sub) return;
-      // A phone shows the section's name over its pages: number it too.
-      var title = sub.querySelector(':scope > .md-nav__title');
-      if (title) {
-        var words = Array.prototype.filter.call(title.childNodes, function (c) {
-          return c.nodeType === 3 && c.textContent.trim();
-        })[0];
-        if (words) title.insertBefore(numberSpan(number, 'menu'), words);
-      }
-      var k = 0;
-      sub.querySelectorAll(':scope > .md-nav__list > .md-nav__item')
-        .forEach(function (page) {
-          k += 1;
-          ownLabels(page).forEach(function (label) {
-            prefixLabel(label, number + letters(k), 'menu-page');
-          });
-        });
+      numberTitle(sub, number);
+      numberPages(sub, number, 1);
     });
     // Tabs across the top, if they are ever turned on: the same numbers.
     document.querySelectorAll('a.md-tabs__link').forEach(function (tab) {

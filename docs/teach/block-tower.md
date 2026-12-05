@@ -4,6 +4,11 @@
 
 ![Block Tower Training's briefing picture](images/block-tower/briefing.png){ .framed }
 
+## Learning Goals
+
+- The pick-up cycle: open, move above, lower, close, lift, move, let go.
+- Building in order: each block goes on the one before it, so each has to be placed carefully.
+
 ## Student Instructions
 
 > *Training mission! This one happens in the simulation. Three blocks are waiting on grey stands: red, green and blue. Pick each one up with the gripper and build a tower of all three on the gold pad. The blocks are only in the simulation, so watch the SIMULATION views while you work.*
@@ -24,11 +29,6 @@ Then 8 steps:
 !!! warning "The steps on the screen name keyboard keys"
     Some steps say a key, like "(E)". At the station the keyboard does not
     move the arm: tell students to use the controls instead.
-
-## Learning Goals
-
-- The pick-up cycle: open, move above, lower, close, lift, move, let go.
-- Building in order: each block goes on the one before it, so each has to be placed carefully.
 
 ## Teaching Tips
 

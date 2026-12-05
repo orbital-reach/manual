@@ -22,6 +22,24 @@ another, they stack the three parts of a moon base.
 The whole exhibit, the enclosure and the students' desk, is built into a
 space-themed **trailer** at an elementary school.
 
+## Safety
+
+!!! danger "Keep hands out of the enclosure while the arm is switched on"
+    The arm moves by itself at times, for example when it is sent to its
+    starting position with **GO HOME**. It can pinch.
+
+- **STOP**, the big red button in the on-screen CONTROLS, holds the arm
+  still. Press it again to let the arm move. On the game controller it is
+  **B**.
+- **Lower the arm before its power goes off.** Without power the arm goes
+  limp, and if it is standing up it may fall and damage itself. **GO TO
+  REST POSE** lowers it: see [Daily Shutdown](operate/end-the-day.md).
+- **The emergency stop** on the enclosure cuts the power to everything in
+  the box, the arm included.
+
+!!! check "To check"
+    - [ ] Where the emergency stop is, and what it looks like (photo)
+
 ## Exhibit Equipment
 
 ### The Enclosure
@@ -39,11 +57,6 @@ levels:
   and three **smart plugs** that the station computer can switch on and
   off.
 
-One wall is a **door** that swings open, and a switch on it tells the
-computer whether it is shut. The lid lifts off. LED strips above the rack
-light the inside, and the station can change their colour, for
-example for a mission.
-
 **The arm** stands up through a hole in the middle of the floor. It has
 six **joints**: places where it bends or turns, each with its own motor.
 On its end are a small camera, a small light (the **flashlight**) and a
@@ -55,11 +68,12 @@ instead. See [Arm Tools](operate/change-the-tool.md).
 one looks down from above, and one is in each of the four corners of the
 ceiling.
 
-The enclosure also has an **emergency stop** that cuts the power to
-everything in the box, the arm included.
+One wall is a **door** that swings open, and a switch on it tells the
+computer whether it is shut. The lid lifts off. LED strips above the rack
+light the inside, and the station can change their colour, for
+example for a mission.
 
 !!! check "To check"
-    - [ ] Where the emergency stop is, and what it looks like (photo)
     - [ ] A photo of the whole exhibit: the enclosure and the desk
 
 ### The Student Desk
@@ -130,26 +144,13 @@ and the arm on the screen](operate/real-arm-and-screen-arm.md).
 Some buttons are for teachers only, and ask for a number code first, the
 **station PIN**. See [Station PIN](operate/the-pin.md).
 
-## Safety
-
-!!! danger "Keep hands out of the enclosure while the arm is switched on"
-    The arm moves by itself at times, for example when it is sent to its
-    starting position with **GO HOME**. It can pinch.
-
-- **STOP**, the big red button in the on-screen CONTROLS, holds the arm
-  still. Press it again to let the arm move. On the game controller it is
-  **B**.
-- **Lower the arm before its power goes off.** Without power the arm goes
-  limp, and if it is standing up it may fall and damage itself. **GO TO
-  REST POSE** lowers it: see [Daily Shutdown](operate/end-the-day.md).
-
 ## Further Reading
 
 | If you want to... | Read |
 |---|---|
+| get the exhibit ready for a class | [Daily Startup](operate/start-the-day.md) |
 | learn the buttons on the two monitors | [Screen Layout](operate/the-screens.md) |
 | learn how the controls move the arm | [Arm Controls](operate/control-the-arm.md) |
-| get the exhibit ready for a class | [Daily Startup](operate/start-the-day.md) |
 | choose missions for a class, and know what each teaches | [Mission Guides](teach/index.md) |
 | fix something that has gone wrong | [Troubleshooting & Maintenance](fix/index.md) |
 | look up a word | [Glossary](glossary.md) |

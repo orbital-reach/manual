@@ -4,6 +4,11 @@
 
 ![The Invisible Wall's briefing picture](images/invisible-wall/briefing.png){ .framed }
 
+## Learning Goals
+
+- A robot arm works inside limits that keep it, and everything near it, safe.
+- The arm's space is a box: it has walls on every side, and a floor.
+
 ## Student Instructions
 
 > *The arm lives inside an invisible box that keeps it from bumping into anything. Your job is to find the walls of that box.*
@@ -18,11 +23,6 @@ Then 4 steps:
 !!! warning "The steps on the screen name keyboard keys"
     Some steps say a key, like "(E)". At the station the keyboard does not
     move the arm: tell students to use the controls instead.
-
-## Learning Goals
-
-- A robot arm works inside limits that keep it, and everything near it, safe.
-- The arm's space is a box: it has walls on every side, and a floor.
 
 ## Teaching Tips
 

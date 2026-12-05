@@ -76,7 +76,7 @@ step 3, ready to paste.
     The script keeps each file's name as it is, because a SolidWorks
     assembly finds its parts by their file names.
 
-## STEP and SolidWorks Files
+### STEP and SolidWorks Files
 
 !!! check "Still to come"
     - [ ] The STEP and SolidWorks files of the parts here. The team's
