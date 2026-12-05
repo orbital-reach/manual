@@ -554,13 +554,13 @@ To add a section, say
    arrow opens the list of its pages without leaving the page you are on.
 3. **Add its pages** to the folder, as in section 10.
 4. **Add the section to `nav`** in `zensical.toml`, at the place it should
-   appear in the menu. Here it goes between `"Software"` and
+   appear in the menu. Here it goes between `"Software Docs"` and
    `"Project Records"`:
 
    ```toml
      { "Workshop" = [
          "workshop/index.md",
-         { "Clean the gripper" = "workshop/clean-the-gripper.md" },
+         { "Gripper Cleaning" = "workshop/clean-the-gripper.md" },
      ] },
    ```
 
@@ -571,11 +571,11 @@ To add a section, say
 
 ![The menu, with the new Workshop section and its page ringed](how-to-edit/new-section-in-menu.png)
 
-**A section that is only one page,** like Software today, is one line,
+**A section that is only one page,** like Software Docs today, is one line,
 with no arrow:
 
 ```toml
-  { "Software" = "software/index.md" },
+  { "Software Docs" = "software/index.md" },
 ```
 
 **Add it to the Home page too,** if it should have a card there. Copy one of

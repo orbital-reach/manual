@@ -65,14 +65,14 @@ teach with it, and how to make new parts yourself.
     Files to make things again: the 3D printed things the arm picks up,
     and the printed tags the cameras recognise.
 
--   :material-cog: **[Hardware](hardware/index.md)**
+-   :material-cog: **[Hardware Docs](hardware/index.md)**
 
     ---
 
     What the exhibit is built from, how it is powered and networked, and
     the cords and the plate on the arm's end.
 
--   :material-code-braces: **[Software](software/index.md)**
+-   :material-code-braces: **[Software Docs](software/index.md)**
 
     ---
 

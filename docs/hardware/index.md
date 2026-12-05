@@ -1,4 +1,4 @@
-# Hardware
+# Hardware Docs
 
 What the exhibit is made of, what each part does, and how it is powered.
 Everything on this page comes from the project's engineering notes, which

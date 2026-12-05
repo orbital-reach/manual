@@ -74,12 +74,12 @@ nav = [
       { "Object Tags" = "reproduce/print-a-tag.md" },
       { "Adding Part Files" = "reproduce/add-a-part.md" },
   ] },
-  { "Hardware" = [
+  { "Hardware Docs" = [
       "hardware/index.md",
       { "Arm Cords" = "hardware/arm-cords.md" },
       { "Arm End Plate" = "hardware/arm-end.md" },
   ] },
-  { "Software" = "software/index.md" },
+  { "Software Docs" = "software/index.md" },
   { "Project Records" = "records/index.md" },
 ]
 

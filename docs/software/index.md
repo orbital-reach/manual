@@ -1,4 +1,4 @@
-# Software
+# Software Docs
 
 For whoever looks after the station computer, or works on the code next.
 The station runs on **ROS 2 Jazzy**, on **Ubuntu 24.04**, and is written
