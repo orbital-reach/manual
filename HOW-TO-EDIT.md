@@ -476,6 +476,30 @@ or two of text beside it.
 
 ![Text with a small picture on its right](how-to-edit/picture-beside-text.png)
 
+### Circles, arrows and labels
+
+To show a reader where something is, mark the picture before adding it: a
+ring round the thing, and a short label with an arrow to it. Use the
+manual's amber (`#FFB300`) with a thin black edge, as its other pictures
+do, and write the words the screen shows, the way the page names them.
+Any picture editor can do it.
+
+**The station's own windows** (the main window, Exploration Descent,
+Objects and tags) are made by a script instead, so they can be made again
+when the screens change. On a computer with the station built
+in `~/arm_ws`, paste this into a terminal:
+
+```bash
+~/arm_manual/scripts/screenshots/make_pictures.sh
+```
+
+Nothing opens on the screen. It ends with `Done.`, having written the
+pictures into `docs/` over the old ones. Look at them in the preview
+(section 1), then commit. What each picture rings and says is in
+`scripts/screenshots/make_pictures.py`, one short block per picture.
+TurboWarp's pictures need TurboWarp and one more word: the top of
+`scripts/screenshots/make_pictures.sh` says how.
+
 ### A picture you don't have yet
 
 Leave a **photo** box where it goes (section 5), saying what the picture

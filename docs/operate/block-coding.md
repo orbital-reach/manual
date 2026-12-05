@@ -16,16 +16,24 @@ the **arm on the screen**, never the real arm.
     - [ ] Press **BLOCK CODE** while the real arm is in use, and check it
           switches to the simulation after the PIN
     - [ ] Replace each "Photo needed" box with a picture
+    - [ ] Check the pictures match the station's screen: they were made
+          from the station's own code, not taken on it
 
 ## Starting Block Code
 
 1. Press **BLOCK CODE**, at the top of the main window's right-hand side,
    just left of **SHUT DOWN**.
+
+    ![The main window, with BLOCK CODE ringed at its top right, beside SHUT DOWN](images/block-code-button.png){ .framed }
+
 2. If the real arm is in use, the station first asks for the PIN to switch
    to the arm on the screen, as **SWITCH TO SIMULATION** does. Then the
    button reads **STARTING BLOCK CODE** for a moment.
 3. The button changes to **STOP BLOCK CODE**, the MISSION LOG says
    **BLOCK CODE ON**, and the cameras window changes to **SIMULATION**.
+
+    ![The main window with block code on: the button reads STOP BLOCK CODE, and the MISSION LOG's newest line is BLOCK CODE ON](images/block-code-on.png){ .framed }
+
 4. TurboWarp opens on a project called **Robot arm**. The arm's blocks are
    at the bottom of the list on the left, in five coloured groups, and the
    picture on the right shows the arm.

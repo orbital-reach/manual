@@ -50,7 +50,7 @@ you like. See [Real Arm and Simulation](real-arm-and-screen-arm.md).
     The arm does not move. The MISSION LOG says **REAL ARM ON**, and the
     cameras window changes from the simulation's views to the real cameras.
 
-!!! photo "Photo needed: SWITCH TO REAL ARM at the top of the ARM VIEW"
+![The top of the ARM VIEW: SWITCH TO REAL ARM, and ARM POSES, for GO HOME later](images/switch-to-real-arm.png){ .framed width="620" }
 
 ## Sending the Arm Home
 

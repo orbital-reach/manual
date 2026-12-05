@@ -33,7 +33,7 @@ computer has no printer, so you carry the tag over on a **USB stick**.
 4. Choose how big the tag prints under **Tag prints at**: 20, 30, 40 or
    60 mm. A 20 mm tag fits on one face of a 30 mm cube.
 
-!!! photo "Photo needed: the Objects and tags window, filled in"
+![The Objects and tags window with a new object filled in, labelled: NEW OBJECT, the Name, What it is and Facts boxes, Tag prints at, The 100 mm bar measured, and SAVE TAG AS...](images/objects-editor.png){ .framed }
 
 ## Saving the Tag
 
