@@ -5,7 +5,7 @@ student pressed them, so they ask for a **PIN** first. Students never need
 it.
 
 !!! danger "Never write the PIN on this website"
-    This manual is public. Keep the PIN with the trailer's paperwork, not
+    This manual is public. Keep the PIN with the exhibit's paperwork, not
     here.
 
 !!! check "To do"

@@ -10,7 +10,7 @@ closes the station. About **3 minutes**. You need the station
           differs
     - [ ] After SHUT DOWN, is the station computer switched off too, or
           left on? Add how.
-    - [ ] Anything else to switch off or lock in the trailer
+    - [ ] Anything else to switch off or lock before leaving
 
 ## Resting the Arm
 

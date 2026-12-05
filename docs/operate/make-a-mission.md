@@ -17,8 +17,8 @@ on a USB stick or already on the station computer.
           and a song, then run it
     - [ ] Change a ready-made mission, and check the change shows when it
           runs
-    - [ ] Room lighting: press **TEST LIGHTS** on the station in the
-          trailer. What shows, and when do the lights go back?
+    - [ ] Room lighting: press **TEST LIGHTS** on the station computer.
+          What shows, and when do the lights go back?
     - [ ] Steps along the path: type a tag's name (`tag_12`) for a mission
           you made, and check assisted mode's PATH offers it
 

@@ -16,7 +16,7 @@ mostly in Python.
 | Computer | Runs |
 |---|---|
 | **Station computer** | The station: its two windows, the 3D ARM VIEW, the software that moves the arm, and the simulation behind the arm on the screen. |
-| **Camera computer** | The cameras: it captures their pictures and sends them to the station computer over the trailer's network. |
+| **Camera computer** | The cameras: it captures their pictures and sends them to the station computer over the exhibit's own network. |
 | **The arm's own computer** | The arm maker's own software, which talks to the motors. Nothing of the project's is installed on it: the station sends it a small relay program each time it connects, and the relay writes no file there. The lidar, and the board for the flashlight, magnet and door switch, are plugged into it. |
 | **Lights board** | A small controller (an ESP32) for the room's LED strips, with its own web page. |
 | **Smart plugs** | Switched by the station computer, over Wi-Fi. |

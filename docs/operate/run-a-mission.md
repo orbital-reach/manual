@@ -7,7 +7,7 @@ can [make your own](#make-change-or-hide-a-mission).
 !!! check "To check"
     - [ ] Run one mission start to finish on the station, and correct
           anything that differs
-    - [ ] Does LISTEN (reading the page aloud) work in the trailer?
+    - [ ] Does LISTEN (reading the page aloud) work on the station computer?
 
 ## Choosing a Mission
 

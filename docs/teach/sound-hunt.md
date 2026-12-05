@@ -32,4 +32,4 @@ Then 5 steps:
 !!! check "To check: draft written by Claude from the station's missions"
     - [ ] Fly it once on the station, start to finish
     - [ ] How long a group usually takes
-    - [ ] That the machines' sounds play in the trailer, faint at first and louder as the arm comes near
+    - [ ] That the machines' sounds play on the station computer's speakers, faint at first and louder as the arm comes near

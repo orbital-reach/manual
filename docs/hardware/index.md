@@ -5,7 +5,7 @@ Everything on this page comes from the project's engineering notes, which
 are dated: where a part is still being built, it says so.
 
 !!! check "To check"
-    - [ ] Where each part is in the trailer, with a photo of each
+    - [ ] Where each part is, with a photo of each
     - [ ] Which wall sockets and power strips feed what, and whether the
           camera hub's power brick is on one of the smart plugs
     - [ ] How many of the six cameras are fitted now
@@ -20,7 +20,7 @@ are dated: where a part is still being built, it says so.
 | **The robot arm** (myCobot 280 JN, by Elephant Robotics) | The arm itself. It has its own small computer inside, which takes about two minutes to start after its power comes on. |
 | **Camera computer** (Raspberry Pi 4B) | Runs the cameras, and sends their pictures to the station computer. |
 | **Cameras** | On a USB hub with its own power brick. The station is set up for six: one on the arm's wrist, one overhead, and one in each of the four corners. |
-| **Router** (TP-Link Archer) | The trailer's own network. The computers are cabled to it, and the smart plugs join its Wi-Fi. It has no internet. |
+| **Router** (TP-Link Archer) | The exhibit's own network. The computers are cabled to it, and the smart plugs join its Wi-Fi. It has no internet. |
 | **Room lights** | LED strips, driven by a small controller board (an ESP32) through a lighting decoder. |
 | **Smart plugs** (three) | Let the station switch the arm, the camera computer and the room lights on and off. |
 | **Game controller** (Logitech F310) | One way for students to control the arm: see [Arm Controls](../operate/control-the-arm.md#the-game-controller). |
@@ -62,7 +62,7 @@ DOOR IS OPEN** or **THE DOOR IS SHUT**.
 
 !!! check "To check"
     - [ ] Photos of the flashlight, the board, and the door switch
-    - [ ] Whether the door's messages appear on the station in the trailer
+    - [ ] Whether the door's messages appear on the station computer
 
 ## Power and Smart Plugs
 
@@ -97,8 +97,8 @@ comes first, because every computer gets its network address from it.
 ## Network
 
 The station computer, the camera computer and the arm are cabled to the
-trailer's own router, and the smart plugs join its Wi-Fi. There is no
-internet in the trailer, and the station does not need any.
+exhibit's own router, and the smart plugs join its Wi-Fi. The router
+has no internet, and the station does not need any.
 
 Addresses, passwords and Wi-Fi names are deliberately **not** on this
 public website. They are in the project's engineering notes.

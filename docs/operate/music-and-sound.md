@@ -6,7 +6,7 @@ pages aloud, and make a sound for tagged objects.
 
 !!! check "To check: draft written by Claude from the station's code"
     The station's sound has been tested silently, but most of it has never
-    been heard in the trailer. Before teachers use this page:
+    been heard on the station computer's speakers. Before teachers use this page:
 
     - [ ] Add a song from a USB stick with **Add a song from a file...**,
           and hear it play

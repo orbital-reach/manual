@@ -158,7 +158,7 @@ they appear on the station's screens. If you are new to the exhibit, read
     ARM POSES, sends it there.
 
 **Router**
-:   The box that makes the trailer's own network, under the enclosure's
+:   The box that makes the exhibit's own network, under the enclosure's
     floor. It has no internet.
 
 **Simulation**
@@ -196,8 +196,8 @@ they appear on the station's screens. If you are new to the exhibit, read
     [Arm Tools](operate/change-the-tool.md).
 
 **Trailer**
-:   Where the exhibit is kept: the enclosure and the students' desk.
-    There is no internet there.
+:   The space-themed trailer at an elementary school that the exhibit
+    is built into, with the enclosure and the students' desk inside it.
 
 **Waypoint**
 :   A point along a mission's path, in Assisted mode.

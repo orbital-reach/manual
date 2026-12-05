@@ -1,14 +1,14 @@
 # Project Background
 
 Read this page first if you have never seen the Orbital Reach robot arm
-exhibit. It describes what is in the trailer, what the students do there,
+exhibit. It describes the exhibit's parts, what the students do with it,
 and the name this manual uses for each part. To look a name up later,
 see [Glossary](glossary.md).
 
 ## Overview
 
-A small **robot arm** works inside a closed box, the **enclosure**, in a
-trailer. Students sit at a desk beside the box and steer the arm with a
+A small **robot arm** works inside a closed box, the **enclosure**.
+Students sit at a desk beside the box and steer the arm with a
 game controller, a control panel, or controls drawn on a computer screen. The
 outside of the box is black, so the students watch the arm through
 cameras inside it, on one of the desk's two monitors.
@@ -19,7 +19,10 @@ on a copy of it drawn on the screen. In one, students
 pick up a rock from a crater on Mars and put it in a sample box. In
 another, they stack the three parts of a moon base.
 
-## Trailer Contents
+The whole exhibit, the enclosure and the students' desk, is built into a
+space-themed **trailer** at an elementary school.
+
+## Exhibit Equipment
 
 ### The Enclosure
 
@@ -32,7 +35,7 @@ levels:
   **payloads**. They hang from a wire rack under the ceiling, sit on the
   floor, or are fixed to the walls.
 - **The lower level**, under the floor, holds the arm's base and the
-  enclosure's electronics: the trailer's network box (the **router**)
+  enclosure's electronics: the exhibit's network box (the **router**)
   and three **smart plugs** that the station computer can switch on and
   off.
 
@@ -57,7 +60,7 @@ everything in the box, the arm included.
 
 !!! check "To check"
     - [ ] Where the emergency stop is, and what it looks like (photo)
-    - [ ] A photo of the whole trailer: the enclosure and the desk
+    - [ ] A photo of the whole exhibit: the enclosure and the desk
 
 ### The Student Desk
 
@@ -76,8 +79,8 @@ All three can move the arm, and they all do the same things.
   that takes the corner cameras' pictures and sends them to the station
   computer. The cameras on the arm's end and overhead plug in at the arm
   instead.
-- **The router** gives the trailer its own network. **There is no
-  internet in the trailer**, and nothing in the exhibit needs it.
+- **The router** gives the exhibit its own network. **That network has
+  no internet**, and nothing in the exhibit needs it.
 - **The smart plugs** let the station computer switch the arm, the camera
   computer and the lights on and off by themselves, so nobody has to
   reach into the box to do it.

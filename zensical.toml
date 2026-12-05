@@ -116,7 +116,7 @@ accent = "light blue"
 toggle.icon = "lucide/sun"
 toggle.name = "Switch to light mode"
 
-# The trailer has no internet: build a copy that opens straight from a
+# The exhibit has no internet: build a copy that opens straight from a
 # folder (offline), with every font and script it needs inside it (privacy
 # downloads them at build time instead of loading them from the web).
 [project.plugins.offline]

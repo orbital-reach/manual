@@ -5,14 +5,14 @@
 </div>
 
 This manual is for the teachers who run the Orbital Reach robot arm
-exhibit: a small robot arm in a closed box, in a trailer, that students
+exhibit: a small robot arm in a closed box that students
 steer from a desk with two monitors and a set of controls. It covers how
 to run it, what to do when something goes wrong, the missions you can
 teach with it, and how to make new parts yourself.
 
 !!! tip "New to the exhibit?"
-    Read [Project Background](start-here.md) first. It describes what is in the
-    trailer, and what this manual calls each part. To look up one word,
+    Read [Project Background](start-here.md) first. It describes the
+    exhibit's parts, and what this manual calls each one. To look up one word,
     see [Glossary](glossary.md).
 
 !!! danger "Safety first"
@@ -81,13 +81,13 @@ teach with it, and how to make new parts yourself.
 
 </div>
 
-!!! tip "No internet in the trailer?"
+!!! tip "No internet at the exhibit?"
     This manual works without it. The station computer has its own copy,
     and you can download one for your own computer:
     [Offline Copy](read-offline.md). The
     [Running the Exhibit](operate/index.md) and [Troubleshooting & Maintenance](fix/index.md)
-    sections are also printed in the binder kept in the trailer.
+    sections are also printed in the binder kept with the exhibit.
 
 !!! check "To do before this page is true"
     - [ ] Put the manual's offline copy on the station computer
-    - [ ] Print the binder and leave it in the trailer
+    - [ ] Print the binder and leave it with the exhibit

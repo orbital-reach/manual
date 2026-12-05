@@ -14,7 +14,7 @@ any browser, on a computer, a tablet or a phone, with nothing to install.
 - If you have never seen the exhibit, start with **Project Background**,
   near the top of the menu.
 
-**In the trailer, which has no internet:** the station computer keeps its
+**At the exhibit, which has no internet:** the station computer keeps its
 own copy. Double-click **Manual** on its desktop. Or choose **Open the
 teachers' manual...** in the station's **Options** menu, at the top right
 of the mission list.
@@ -118,7 +118,7 @@ rebuilds the website: `.github/workflows/docs.yml`.)
 
 ### Put it on the station computer (Ubuntu)
 
-The trailer has no internet, so the station computer keeps its own copy,
+The exhibit has no internet, so the station computer keeps its own copy,
 opened from a **Manual** icon on its desktop. Once, while that computer has
 internet, paste these two, one after the other:
 

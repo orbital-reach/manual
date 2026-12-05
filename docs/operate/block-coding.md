@@ -6,7 +6,7 @@ station computer without the internet. A block program only ever moves
 the **arm on the screen**, never the real arm.
 
 !!! check "To check: draft written by Claude from the station's code"
-    Nobody has yet followed this page on the station in the trailer. Before
+    Nobody has yet followed this page on the station computer. Before
     teachers use it:
 
     - [ ] Check TurboWarp is installed on the station computer (pressing

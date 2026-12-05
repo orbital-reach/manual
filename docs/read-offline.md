@@ -6,7 +6,7 @@ internet, there are two other ways to read it.
 
 ## On the Station Computer
 
-The trailer has no internet, so the station computer keeps its own copy.
+The exhibit has no internet, so the station computer keeps its own copy.
 Double-click **Manual** on its desktop. Or choose **Open the teachers'
 manual...** in the station's **Options** menu, at the top right of the mission
 list.

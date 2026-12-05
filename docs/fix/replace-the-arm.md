@@ -4,7 +4,7 @@ The arm's motors can wear out. When they do, a new arm is bought and swapped
 in, and everything else moves across from the old one: its printed end with
 the camera and the flashlight, the tools, the USB strip and its cameras.
 Then one program on the station computer sets up the new arm's software.
-It needs no internet: it talks to the arm over the trailer's own network.
+It needs no internet: it talks to the arm over the exhibit's own network.
 
 **About two hours.** You need: the new arm, the station [PIN](../operate/the-pin.md),
 the new arm's password (below), a roll of masking tape and a pen, and
@@ -132,7 +132,7 @@ It keeps a record of each run. Its last line says where, in a folder called
 
 Nothing on the arm moves. It:
 
-- finds the new arm on the trailer's network (a new arm takes whatever
+- finds the new arm on the exhibit's network (a new arm takes whatever
   address the router gives it),
 - logs in to it once with its password, and leaves the station computer's
   key there so the station never needs the password,

@@ -35,4 +35,4 @@ Then 6 steps:
 !!! check "To check: draft written by Claude from the station's missions"
     - [ ] Fly it once on the station, start to finish
     - [ ] How long a group usually takes
-    - [ ] Whether the trailer has a red block and a blue cylinder for it
+    - [ ] Whether the exhibit has a red block and a blue cylinder for it
