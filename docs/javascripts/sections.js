@@ -13,7 +13,7 @@
    or moved renumbers the rest. A page turns the numbers off (keeping the
    folds) with a class on its title line:
 
-       # The control panel, part by part { .no-section-numbers }
+       # Control Panel { .no-section-numbers }
 
    Styling is in stylesheets/extra.css, under "Sections that fold". */
 
