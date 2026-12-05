@@ -44,6 +44,7 @@ nav = [
       { "A camera shows no picture" = "fix/no-camera-picture.md" },
       { "Restart the station" = "fix/restart-the-station.md" },
       { "Replace the arm" = "fix/replace-the-arm.md" },
+      { "Type a command in the terminal" = "fix/type-a-command.md" },
   ] },
   { "Teach" = [
       "teach/index.md",
@@ -83,6 +84,9 @@ logo = "assets/logo.png"
 favicon = "assets/logo.png"
 features = [
   "content.action.edit",
+  # A copy button on every grey command box, so a teacher pastes a command
+  # whole instead of typing it (docs/fix/type-a-command.md).
+  "content.code.copy",
   "content.tooltips",
   "navigation.footer",
   "navigation.indexes",

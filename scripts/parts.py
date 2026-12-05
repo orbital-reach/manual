@@ -7,21 +7,27 @@ and how to use it. The website serves the files from there, so a teacher
 downloads them from the part's page, and the station computer's offline
 copy of the manual has them too.
 
-    scripts/parts.py add --name "Moon rock (small)" ~/Downloads/moon-rock/
-    scripts/parts.py sort ~/Downloads/step-and-solidworks/
+    scripts/parts.py add ~/Downloads/new-part/    # asks for the part's name
+    scripts/parts.py add --name "Moon rock (small)" ~/Downloads/new-part/
+    scripts/parts.py sort ~/Downloads/cad-files/
     scripts/parts.py refresh      # rewrite the download tables and the list
     scripts/parts.py publish      # check, commit the parts, and push
 
 add      copies files into the part's folder, making the folder and its page
-         the first time, then runs refresh. Run it again with the same name
-         to add files, or newer versions of the same files. It commits
-         nothing.
+         the first time, then runs refresh. Without --name it asks for the
+         name, so the manual's command can be pasted as it is, unedited.
+         Run it again with the same name to add files, or newer versions of
+         the same files. It commits nothing.
 
 sort     files a whole download among the parts already here: each file goes
          into the part folder holding a file of the same name (its STL, say),
          so "half digger 3.0.SLDPRT" joins "half digger 3.0.STL". It looks
-         in folders inside folders too. Files it cannot place are listed, for
-         `add --name`. Then it runs refresh. It commits nothing.
+         in folders inside folders too. Files it cannot place are listed,
+         each part file with an `add` command to paste. Then it runs
+         refresh. It commits nothing.
+
+Every command this script tells the person to run next is printed whole,
+starting with a `cd` to this folder, so it can be pasted into any terminal.
          --dry-run says where each file would go and copies nothing.
 
 refresh  rewrites, from what is in the folders, each part page's download
@@ -45,6 +51,7 @@ import argparse
 import json
 import os
 import re
+import shlex
 import shutil
 import subprocess
 import sys
@@ -360,9 +367,40 @@ def gather(sources):
     return files, skipped
 
 
+def here(command):
+    """`command` as one line to paste anywhere: it goes to this folder first."""
+    return f'cd {shlex.quote(str(ROOT))} && {command}'
+
+
+def next_steps(page=None):
+    """What to do after add or sort, each command whole, to paste."""
+    steps = []
+    if page is not None:
+        steps.append(f'Fill in {page.relative_to(ROOT)}: what it is, how to '
+                     f'use it, how to print it.')
+    steps.append('Look at it. Paste this and press Enter, then open '
+                 'http://localhost:8000/reproduce/parts/ in a browser\n'
+                 '     (press Ctrl+C in the terminal to stop it):\n'
+                 f'       {here("env -u PYTHONPATH .venv/bin/zensical serve")}')
+    steps.append('Put it on the website. Paste this and press Enter:\n'
+                 f'       {here("scripts/parts.py publish")}')
+    return '\nNext:\n' + '\n'.join(f'  {n}. {s}' for n, s in enumerate(steps, 1))
+
+
+def ask_name():
+    """The part's name, typed by the person, for `add` without --name."""
+    print('What is this part called? Type its name as its page should show '
+          'it,\nfor example   Moon rock (small)   then press Enter.')
+    try:
+        name = input('Part name: ').strip()
+    except EOFError:
+        name = ''
+    if not name:
+        raise Stop('No name was typed, so nothing was added.')
+    return name
+
+
 def cmd_add(args):
-    title = args.name.strip()
-    folder = PARTS / slugify(title)
     files, skipped = gather(args.files)
     problems = []
     for p in files:
@@ -384,6 +422,9 @@ def cmd_add(args):
     if not files:
         raise Stop('No files to add.')
 
+    # Asked only now, once the files are known to be fine.
+    title = (args.name or ask_name()).strip()
+    folder = PARTS / slugify(title)
     page = folder / 'index.md'
     if page.exists():
         old = title_of(folder)
@@ -406,9 +447,7 @@ def cmd_add(args):
     problems = refresh(quiet=True)
     for line in problems:
         print(f'check: {line}')
-    print(f'\nNext: fill in {page.relative_to(ROOT)} (what it is, how to use '
-          f'it, how to print it), look at it with `.venv/bin/zensical serve`, '
-          f'then put it on the website with `scripts/parts.py publish`.')
+    print(next_steps(page))
 
 
 def cmd_sort(args):
@@ -432,11 +471,12 @@ def cmd_sort(args):
     if not files:
         raise Stop('No files to sort.')
     placed, same, unplaced = [], [], []
+    loose = []      # not placed, but `add` would take them
     for p in files:
         folders = homes.get(p.stem.casefold(), set())
         if p.suffix.casefold() in PICTURES:
-            unplaced.append(f'{p}: a picture; add it with `add --name` if a '
-                            f'page should show it')
+            unplaced.append(f'{p}: a picture; add it if a page should show it')
+            loose.append(p)
         elif p.suffix.casefold() not in KINDS:
             unplaced.append(f'{p}: not a part file')
         elif len(folders) != 1:
@@ -444,6 +484,8 @@ def cmd_sort(args):
                    else 'parts ' + ', '.join(sorted(f.name for f in folders))
                    + ' all have a file of that name')
             unplaced.append(f'{p}: {why}')
+            if p.stat().st_size / (1024 * 1024) <= MAX_MB:
+                loose.append(p)
         elif p.stat().st_size / (1024 * 1024) > MAX_MB:
             unplaced.append(f'{p}: over the {MAX_MB} MB limit')
         else:
@@ -463,17 +505,18 @@ def cmd_sort(args):
         print(f'{len(same)} already there, the same')
     for line in unplaced:
         print(f'not placed: {line}')
-    if unplaced:
-        print('\nAdd each one not placed with '
-              '`scripts/parts.py add --name "<its part>" <file>`.')
+    if loose:
+        print('\nTo add one of these to a part, paste its line and press '
+              'Enter. It asks which part:')
+        for p in loose:
+            print(f'  {here("scripts/parts.py add " + shlex.quote(str(p)))}')
     if args.dry_run:
         print('\n--dry-run: nothing was copied.')
         return 0
     for line in refresh(quiet=True):
         print(f'check: {line}')
     if placed:
-        print('\nNext: look at the pages with `.venv/bin/zensical serve`, '
-              'then put them on the website with `scripts/parts.py publish`.')
+        print(next_steps())
     return 0
 
 
@@ -526,9 +569,10 @@ def cmd_publish(args):
 
     zensical = ROOT / '.venv' / 'bin' / 'zensical'
     if not zensical.exists():
-        raise Stop('The build tool is not installed here. Run '
-                   'scripts/install-offline.sh --build once (it needs '
-                   'internet), then this again.')
+        raise Stop('The build tool is not installed here. Paste this and '
+                   'press Enter (it needs internet, once):\n'
+                   f'  {here("scripts/install-offline.sh --build")}\n'
+                   'then run this again.')
     print('building the site, to check it...')
     env = {k: v for k, v in os.environ.items() if k != 'PYTHONPATH'}
     build = subprocess.run([str(zensical), 'build', '--clean', '--strict'],
@@ -576,19 +620,22 @@ def cmd_publish(args):
                    'and git could not put the two together.\n'
                    f'{pull.stderr or pull.stdout}\n'
                    'Your commit is safe. To go back to how things were before '
-                   'the pull, run: git rebase --abort')
+                   'the pull, paste this and press Enter:\n'
+                   f'  {here("git rebase --abort")}')
     push = git('push', 'origin', f'HEAD:{BRANCH}', check=False)
     if push.returncode != 0:
         raise Stop('Not sent: GitHub refused the push.\n'
                    f'{push.stderr or push.stdout}\n'
-                   'Your commit is saved here. Run scripts/parts.py publish '
-                   'again once this computer can push to GitHub.')
+                   'Your commit is saved here. Once this computer can push '
+                   'to GitHub, paste this and press Enter:\n'
+                   f'  {here("scripts/parts.py publish")}')
     site, repo = site_urls()
     print(f'\nSent. The website updates in a minute or two:\n'
           f'  {site}/reproduce/parts/\n'
           f'Its progress: {repo}/actions\n'
           f'The station computer\'s offline copy updates only when someone '
-          f'runs, there: git pull && scripts/install-offline.sh --build')
+          f'pastes this into a terminal there\n(it needs internet):\n'
+          f'  cd ~/arm_manual && git pull && scripts/install-offline.sh --build')
     return 0
 
 
@@ -598,8 +645,9 @@ def main():
         epilog='See docs/reproduce/add-a-part.md.')
     sub = parser.add_subparsers(dest='command', required=True)
     add = sub.add_parser('add', help='copy files into a part\'s folder')
-    add.add_argument('--name', required=True,
-                     help='the part\'s name, e.g. "Moon rock (small)"')
+    add.add_argument('--name',
+                     help='the part\'s name, e.g. "Moon rock (small)"; '
+                          'asked for if left out')
     add.add_argument('--about', help='a sentence saying what it is')
     add.add_argument('files', nargs='+', help='files, or folders of files')
     sort = sub.add_parser('sort', help='file a download among the parts '

@@ -17,6 +17,8 @@ pages aloud, and make a sound for tagged objects.
           reads
     - [ ] Plug headphones into the station computer: the sound moves to
           them, and comes back to the speaker when they are unplugged
+    - [ ] The command under [Where the songs are kept](#where-the-songs-are-kept)
+          opens the music folder in the file manager
 
 ## What plays when
 
@@ -68,9 +70,23 @@ The songs for between missions are in this folder on the station computer:
 ```
 
 The last line of the **Music between missions** menu says the same. You
-can also copy songs into that folder with the file manager. The folder is
-hidden: in the file manager, press **Ctrl+H** to show hidden folders. A
-song copied there shows in the menu the next time you open it, with no
+can also copy songs into that folder with the file manager, and delete
+them from it.
+
+**To open the folder:** press **Ctrl+Alt+T**, paste this with
+**Ctrl+Shift+V**, and press **Enter**
+([Type a command in the terminal](../fix/type-a-command.md)). The folder
+opens in the file manager:
+
+```bash
+mkdir -p ~/.local/share/arm_station/music && xdg-open ~/.local/share/arm_station/music
+```
+
+Or, in the file manager itself: open **Home**, press **Ctrl+H** to show
+hidden folders, then open **.local**, **share**, **arm_station** and
+**music**.
+
+A song copied there shows in the menu the next time you open it, with no
 restart needed. To remove a song, delete it from the folder.
 
 A mission's own songs are kept with the mission, in
