@@ -24,6 +24,7 @@ nav = [
       { "Start the day" = "operate/start-the-day.md" },
       { "The real arm and the arm on the screen" = "operate/real-arm-and-screen-arm.md" },
       { "Control the arm" = "operate/control-the-arm.md" },
+      { "The control panel" = "operate/control-panel.md" },
       { "Run a mission" = "operate/run-a-mission.md" },
       { "Make or change a mission" = "operate/make-a-mission.md" },
       { "Change the tool" = "operate/change-the-tool.md" },

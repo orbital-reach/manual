@@ -134,8 +134,5 @@ down is Forward and back, and D-pad left and right are Previous and Next.
 
 ## The control panel
 
-The physical control panel is still being finished, so its page comes
-later.
-
-!!! check "To check"
-    - [ ] Write this section once the control panel is finished
+Every part of the physical control panel, by its number or letter, and
+what it does in each mode: [The control panel](control-panel.md).
