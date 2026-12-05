@@ -97,7 +97,7 @@ lines come back by themselves once the device answers again.
 | **PROGRAM NOT DRIVING** | TurboWarp was closed, or block code switched off | nothing |
 | **BLOCK CODE DISCONNECTED** | the part that runs block programs stopped | [restart the station](restart-the-station.md) |
 
-## Other
+## Flashlight, door and mission progress
 
 | Message | What it means | What to do |
 |---|---|---|

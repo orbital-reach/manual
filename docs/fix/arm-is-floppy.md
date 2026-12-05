@@ -23,7 +23,7 @@ there stops the whole arm from answering.
     - [ ] Step 6: what should a teacher do if the arm is stiff without the
           gripper? (Can classes go on without it?)
 
-## Steps
+## Check the gripper's cable, step by step
 
 1. **Check that it really is floppy.** Gently try to move the arm's tip
    by hand. If it holds firm, this is not your problem: go back to

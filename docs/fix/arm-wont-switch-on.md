@@ -9,7 +9,7 @@ inside it, which takes about two minutes to start.
     - [ ] What a teacher should do for each message below, beyond calling
           for help
 
-## What the station says
+## Messages, and what to do
 
 These show in the CONTROLS line (open CONTROLS with **▲** to see it), and as
 **ARM POWER DID NOT WORK** in the MISSION LOG.
@@ -27,7 +27,7 @@ These show in the CONTROLS line (open CONTROLS with **▲** to see it), and as
 example *The real arm is switching on. This takes about two minutes.*
 Wait for it.
 
-## Power Switches
+## Power Switches: the plugs, without the station { #power-switches }
 
 **Power Switches** is a second icon on the desktop. It switches the
 station's smart plugs (the arm, the camera computer and the lights) **when

@@ -1,4 +1,4 @@
-# Change the tool
+# Change the tool on the end of the arm
 
 The arm can carry one tool at a time on its end. You fit the tool by hand,
 then tell the station which one it is, with **TOOL** in the ARM VIEW.
@@ -18,7 +18,7 @@ then tell the station which one it is, with **TOOL** in the ARM VIEW.
     - [ ] Set a home and a rest pose for one tool, and check GO HOME and
           GO TO REST POSE go there
 
-## The tools
+## The tools you can fit
 
 | TOOL | What it is | The two buttons under the sticks say |
 |---|---|---|
@@ -28,7 +28,7 @@ then tell the station which one it is, with **TOOL** in the ARM VIEW.
 | **Magnet** | an electromagnet that picks up steel | **Magnet off**, **Magnet on** |
 | **Nothing** | the arm's bare end | **Open**, **Close**, which do nothing |
 
-## Change it, step by step
+## Change the tool, step by step
 
 1. **Put the arm to rest.** Open **ARM POSES** at the top of the ARM VIEW
    and press **GO TO REST POSE**. Wait for the arm to stop.
@@ -78,7 +78,7 @@ If CONTROLS says *Could not start the arm with that tool*, check TOOL
 names the tool that is on the arm, then
 [restart the station](../fix/restart-the-station.md).
 
-### While block code runs
+### The tool during block code
 
 A block program can give the **arm on the screen** a different tool
 (see [Block coding](block-coding.md)). TOOL still shows what is on the
@@ -86,7 +86,7 @@ real arm, and resting the mouse on it says what the screen arm has. The
 screen arm gets the real arm's tool back when **BLOCK CODE** is switched
 off.
 
-## The magnet
+## Using the magnet { #the-magnet }
 
 - **Magnet on** switches it on, and stays lit while it is on.
   **Magnet off** switches it off, and drops what it holds.
@@ -95,7 +95,7 @@ off.
   stays stuck either way: use Magnet off to drop it.
 - The magnet is always off when the station starts.
 
-## Home and rest, for each tool
+## Each tool's home and rest positions { #home-and-rest-for-each-tool }
 
 Each tool has its own **home** (where **GO HOME** and **TURN ARM ON**
 take the arm) and its own **rest pose** (where **GO TO REST POSE** puts it

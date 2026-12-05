@@ -1,4 +1,4 @@
-# The control panel { .no-section-numbers }
+# The control panel, part by part { .no-section-numbers }
 
 Every switch, button, stick, knob, slider, light and display on the
 control panel, and what it does. Find the part's number or letter in the
@@ -38,7 +38,7 @@ Coloured outlines split the panel into five regions:
 | [Arm](#arm) | blue-purple | right | Turn left and Turn right (15, 16) and the Tilt and turn stick (22) |
 | [Flight](#flight) | yellow | bottom | the Rotate knob (19), the Move and Aim sticks (20, 21), Open and Close gripper (7, 8), Forward and Backward (9, 10) |
 
-## Index
+## Find a part by its number or letter { #index }
 
 | | Name | Region |
 |---|---|---|
@@ -88,7 +88,7 @@ Coloured outlines split the panel into five regions:
 - **Most buttons light up while they are held** and doing something. A
   button that stays dark when pressed is not doing anything in that mode.
 
-## Help / Freeze { #help-freeze }
+## Help / Freeze: the big stop button { #help-freeze }
 
 **14, the big round button.** Press it and the arm freezes where it is.
 Press it **again** to let the arm move. It is the same as **STOP** on
@@ -98,7 +98,7 @@ SCREEN MODE included, even when the screen has taken charge of the panel.
 Its light stays on while the arm is frozen by it. Light E (FROZEN) is on
 whenever the arm is frozen, by anything.
 
-## Power
+## Power: switch 1 and the master switch { #power }
 
 **Switch 1, POWER.**
 
@@ -120,7 +120,7 @@ turn the master switch off.
     on, press **Go to rest** (12), wait for the arm to settle, then turn
     the switch off again.
 
-## Status & Mode { #status-mode }
+## Status & Mode: lights and two knobs { #status-mode }
 
 Purple outline, top of the panel.
 
@@ -150,7 +150,7 @@ In **Manual mode**, where the gripper points while it moves:
 |---|---|---|
 | **Single joint mode**: one joint at a time | **Manual mode**: the usual mode | **Assisted mode**: the arm follows a mission's path |
 
-The modes are described in [Control the arm](control-the-arm.md#choose-a-mode).
+The modes are described in [Move the arm](control-the-arm.md#choose-a-mode).
 
 Both knobs light up while the panel is flying the arm (switch 6 on).
 
@@ -160,7 +160,7 @@ Both knobs light up while the panel is flying the arm (switch 6 on).
     follow, and leaving Manual mode sets the head mode back to Free. To
     make the knob count again, turn it away and back.
 
-## Systems
+## Systems: startup switches 2-6 { #systems }
 
 Orange outline, left side of the panel. Each switch has its light beside
 it: F beside 2, G beside 3, H beside 4, I beside 5, J beside 6.
@@ -189,7 +189,7 @@ switches** in the CONTROLS mode list, and they follow the panel's.
     and 2, and Help / Freeze, still work. If the whole panel seems dead,
     check this box first.
 
-## Mission
+## Mission: displays, sliders and buttons 11-13 { #mission }
 
 Light blue outline, centre of the panel.
 
@@ -228,7 +228,7 @@ panel's is moved again. The panel's Arm speed has no **Fastest**.
     After Go home or Go to rest, keep hands clear until the arm stops.
     Help / Freeze (14) stops it.
 
-## Arm
+## Arm: turning and tilting { #arm }
 
 Blue-purple outline, right side of the panel.
 
@@ -238,7 +238,7 @@ Blue-purple outline, right side of the panel.
 | 16 | **Turn right** | swing the wrist right, while held | the next joint | the next waypoint | nothing |
 | 22 | **Tilt and turn** stick | the gripper's aim: tilt it up and down, turn it left and right | up and down move the chosen joint | nothing | jump to the next button that way |
 
-## Flight
+## Flight: the Move and Aim sticks, and the gripper { #flight }
 
 Yellow outline, along the bottom of the panel.
 
@@ -253,9 +253,9 @@ Yellow outline, along the bottom of the panel.
 | 19 | **Rotate knob** | spins the gripper round where it points, a little each click | nothing | nothing | nothing |
 
 The names Local move, Global move, Swing and Spin are the on-screen
-controls' names: see [Control the arm](control-the-arm.md#manual-mode).
+controls' names: see [Move the arm](control-the-arm.md#manual-mode).
 
-## SCREEN MODE
+## SCREEN MODE: the panel works the screens { #screen-mode }
 
 With **switch 6 off**, the panel works the station's screens instead of
 the arm, so students can choose and start missions from the panel. The

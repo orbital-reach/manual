@@ -12,7 +12,7 @@ other.
 > bring it safely home.*
 
 Then four steps, each with its own picture on the screen. The controls are
-Manual mode's: see [Control the arm](../operate/control-the-arm.md).
+Manual mode's: see [Move the arm](../operate/control-the-arm.md).
 
 !!! warning "The steps on the screen name keyboard keys"
     Each step says a key, like "(keyboard: W)". At the station the keyboard

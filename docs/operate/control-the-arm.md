@@ -1,8 +1,16 @@
-# Control the arm
+# Move the arm: the on-screen controls and the game controller
 
-Students control the arm with the on-screen **CONTROLS**, the **game
-controller**, or the **control panel**. All three do the same things, and
-the on-screen controls move along when the other two are used.
+Students move the arm in three ways: with the **CONTROLS**, the sliders,
+sticks and buttons drawn in the main window; with the **game
+controller**; or with the **control panel** on the desk. All three do
+the same things, and the on-screen controls move along when the other
+two are used. This page covers the on-screen controls and the game
+controller; [The control panel](control-panel.md) has a page of its
+own.
+
+Whichever is used, it moves either the real arm or the arm on the
+screen: see [The real arm and the arm on the
+screen](real-arm-and-screen-arm.md).
 
 !!! note "The keyboard does not move the arm"
     At the station, the keyboard does nothing to the arm. Some missions'
@@ -14,7 +22,7 @@ the on-screen controls move along when the other two are used.
           any direction that is described wrongly
     - [ ] A photo of the game controller, with its buttons labelled
 
-## STOP
+## STOP: hold the arm still
 
 **STOP** is the big red button at the top right of CONTROLS. It is in the
 same place in every mode.
@@ -28,7 +36,7 @@ Letting go stops the arm too: every stick, and every slider that moves
 the arm, springs back to the middle when it is let go, and the arm stops
 moving.
 
-## Choose a mode
+## Modes: three ways to move the arm { #choose-a-mode }
 
 The mode list is at the right end of the CONTROLS title row.
 
@@ -45,7 +53,7 @@ The last item, **Startup switches**, is not a mode: it shows the control
 panel's startup switches and lights on the screen. Pick a mode to get the
 controls back.
 
-## Manual mode
+## Manual mode: move the gripper anywhere { #manual-mode }
 
 ![The CONTROLS in Manual mode, numbered](images/controls-manual.png){ .framed }
 
@@ -82,7 +90,7 @@ controls back.
 | **Tilt and turn** (stick) | the gripper's aim: tilt up and down, turn left and right |
 | **Spin** (slider) | the gripper, spinning round where it points |
 
-## Assisted mode
+## Assisted mode: follow a mission's path { #assisted-mode }
 
 ![The CONTROLS in Assisted mode](images/controls-assisted.png){ .framed }
 
@@ -97,13 +105,13 @@ choose the waypoint, and **Going to** shows which one is next.
     - [ ] Fly one mission with a path in Assisted mode, and add what a
           teacher needs to know
 
-## Single joint mode
+## Single joint mode: one joint at a time
 
 For untangling the arm, one joint at a time. Press a joint's coloured
 button under **Pick a joint** (the colours match the arm in the ARM VIEW),
 then use **Move this joint**. To leave, pick another mode in the list.
 
-## The game controller
+## The game controller's buttons { #the-game-controller }
 
 The game controller starts **switched off**. Press the **Logitech button**
 in its middle to switch it on or off. The MISSION LOG says **GAME

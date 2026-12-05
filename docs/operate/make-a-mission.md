@@ -59,7 +59,7 @@ Students see one step at a time, with **NEXT** and **BACK**. Keep each step
 short: one action, in words a seven-year-old can read. LISTEN can read it
 aloud to them.
 
-## The finished page
+## The page shown at the end
 
 | On the form | What it does |
 |---|---|
@@ -112,7 +112,7 @@ every problem at once. Fix them all and press **SAVE** again.
 **CANCEL** goes back to the list and throws away the changes. Nothing you
 chose is kept until you press **SAVE**.
 
-## Pictures and songs
+## Which pictures and songs work
 
 - **Pictures** can be PNG, JPG, GIF or BMP. Big photos are made smaller by
   themselves, and photos taken sideways on a phone are turned upright.

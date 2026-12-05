@@ -1,4 +1,4 @@
-# The arm's printed end
+# The arm's end plate: camera, flashlight and tools
 
 The camera, the flashlight and every tool hang on a 3D printed **camera
 plate** that sits on the arm's end. When the arm is replaced, the plate
@@ -29,7 +29,7 @@ onto them; the lidar and the magnet each sit on a small stack that does
 
 !!! photo "Photos needed: the plate on the arm, from above and from each side"
 
-## Take it off
+## Take the plate off { #take-it-off }
 
 1. Switch the arm off: **TURN ARM OFF** in the station, or **Power
    Switches** (its **REAL ARM** plug OFF).
@@ -42,7 +42,7 @@ onto them; the lidar and the magnet each sit on a small stack that does
 5. Pull the plate straight off the arm's end, with the cable guard and
    everything on them. Keep it in one piece.
 
-## Put it on
+## Put the plate on { #put-it-on }
 
 !!! warning "The same way round as before"
     The station's 3D picture of the arm, and the aim of the camera, assume
@@ -74,7 +74,7 @@ Then put the motion sensor back behind the camera, where it was, plug the
 cables in ([The arm's cords](arm-cords.md)), and fit the tool
 ([Change the tool](../operate/change-the-tool.md)).
 
-## The lidar and the magnet
+## Fitting the lidar or the magnet
 
 These two each sit on a stack that fits onto the LEGO pins' tops: the
 **tool adapter**, four **standoffs**, and the tool's own plate. Either

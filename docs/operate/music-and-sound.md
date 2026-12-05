@@ -108,17 +108,17 @@ Every song goes quiet: between missions, in missions, and on finished
 pages. LISTEN and the objects' sounds still play. Untick it to bring the
 music back. The station remembers it, even after a restart.
 
-## How loud
+## Turn the sound up or down { #how-loud }
 
 - **Volume**, the sky-blue slider in CONTROLS (see
-  [Control the arm](control-the-arm.md)), turns all of the station's sound
+  [Move the arm](control-the-arm.md)), turns all of the station's sound
   down together, and nothing else on the computer. All the way left is
   **OFF**. The station remembers where you left it.
 - If the station is too quiet with **Volume** at the top, turn the
   computer's own volume up: put **Volume** at the top, play a song, and
   set the computer's volume with that.
 
-## An object's sound
+## Sounds for tagged objects { #an-objects-sound }
 
 A tagged object (see [Print a tag for a new object](../reproduce/print-a-tag.md))
 can have a sound of its own, from the same kinds of file as the songs.

@@ -194,7 +194,7 @@ section starts open, and printing a page prints all of it.
   end of the title line. Its sections still fold.
 
   ```markdown
-  # The control panel { .no-section-numbers }
+  # The control panel, part by part { .no-section-numbers }
   ```
 
 ---

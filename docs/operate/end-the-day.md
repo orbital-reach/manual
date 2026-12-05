@@ -1,6 +1,9 @@
 # End the day
 
-About **3 minutes**. You need the station [PIN](the-pin.md).
+After the last group: lower the arm, then press **SHUT DOWN**, which
+switches the arm, the camera computer and the room lights off and
+closes the station. About **3 minutes**. You need the station
+[PIN](the-pin.md).
 
 !!! check "To check: draft written by Claude from the station's code"
     - [ ] Watch SHUT DOWN once on the station, and correct anything that
@@ -9,7 +12,7 @@ About **3 minutes**. You need the station [PIN](the-pin.md).
           left on? Add how.
     - [ ] Anything else to switch off or lock in the trailer
 
-## Rest the arm
+## Lower the arm to its rest pose
 
 If the real arm is being controlled, open **ARM POSES** at the top of the
 ARM VIEW and press **GO TO REST POSE**. The arm goes home, then down into

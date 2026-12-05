@@ -75,7 +75,7 @@ notes (`docs/flashlight.md`, sections 2, 10 and 12, and
 `docs/electromagnet.md` section 10). The door switch is wired to the same
 board, from the enclosure's door.
 
-## Check it
+## Check that each device is found
 
 With the station closed, the set-up program's check says whether each
 camera, the flashlight's board and the lidar are found, and where a camera

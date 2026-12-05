@@ -1,0 +1,203 @@
+# Words used in this manual
+
+Every name this manual uses for a part of the exhibit, a button, or a
+window, in alphabetical order. Names in CAPITALS are written exactly as
+they appear on the station's screens. If you are new to the exhibit, read
+[Start here](start-here.md) first: it shows how the parts fit together.
+
+**ARM POSES**
+:   A menu at the top of the ARM VIEW, with **GO HOME** and **GO TO REST
+    POSE**. Its **SET** items, for teachers, change where home and rest
+    are. See [Change the tool](operate/change-the-tool.md#home-and-rest-for-each-tool).
+
+**Arm on the screen** (also *the simulation*)
+:   A copy of the real arm, drawn by the computer, that moves like the
+    real one but exists only on the screen. Students can practise on it
+    without moving the real arm. See [The real arm and the arm on the
+    screen](operate/real-arm-and-screen-arm.md).
+
+**Arm Station**
+:   The icon on the station computer's desktop that opens the station.
+
+**ARM VIEW**
+:   The 3D drawing of the arm at the left of the main window. It moves as
+    the arm moves. Its top row holds the **TOOL**, **ARM POSES** and
+    **SWITCH TO REAL ARM** buttons.
+
+**Assisted mode**
+:   A way of moving the arm for missions that come with a path: the arm
+    follows the path, and the student pushes it along or back. See [Move
+    the arm](operate/control-the-arm.md#assisted-mode).
+
+**Block coding**
+:   Students moving the arm on the screen with a program made of blocks,
+    as in Scratch. See [Block coding](operate/block-coding.md).
+
+**Briefing**
+:   The first page of a mission: what the mission is about.
+
+**Camera computer**
+:   A small computer (a Raspberry Pi) that takes the cameras' pictures and
+    sends them to the station computer. **RESTART CAMERAS** switches it
+    off and on.
+
+**Cameras window**
+:   The window, on one of the two monitors, that shows the camera
+    pictures. See [What's on the two monitors](operate/the-screens.md#the-cameras-window).
+
+**CONTROLS**
+:   The sliders, sticks and buttons in the main window that move the arm.
+    When the station opens they are folded to one line: press **▲** at
+    its right end to open them.
+
+**Control panel**
+:   A board of sticks, buttons, switches, lights and number displays on
+    the students' desk, made for the exhibit. It does what the on-screen
+    controls do. See [The control panel](operate/control-panel.md).
+
+**Door**
+:   The wall of the enclosure that swings open. A switch on it tells the
+    station whether it is shut.
+
+**Emergency stop**
+:   A stop for the whole enclosure, which cuts the power to everything in
+    the box, the arm included. Not the same as **STOP**.
+
+**Enclosure**
+:   The closed box the arm works in.
+
+**Exploration Descent**
+:   A landing game a mission can offer on its last page, for a group
+    that has finished and is waiting for you. It does not move the arm. See [Exploration
+    Descent](operate/exploration-descent.md).
+
+**Flashlight**
+:   The small light on the end of the arm, beside its camera. The
+    **Flashlight** slider in CONTROLS dims it.
+
+**Game controller**
+:   A Logitech controller, like a games console's, plugged into the
+    station computer. It starts switched off: press the **Logitech**
+    button in its middle. See [Move the arm](operate/control-the-arm.md#the-game-controller).
+
+**Gripper**
+:   The tool most often on the end of the arm: a pair of jaws that open
+    and close to pick things up. There are two kinds, the **flexible
+    gripper** and the **adaptive gripper**.
+
+**Head mode**
+:   A choice in CONTROLS that keeps the gripper level (**Horizontal**),
+    pointing at the floor (**Downward**), or lets it point anywhere
+    (**Free**).
+
+**Home** (**GO HOME**)
+:   The arm's starting position. **GO HOME**, in ARM POSES, sends the arm
+    there, and it moves by itself to get there.
+
+**Invisible walls**
+:   A box, set in the station's software, that the arm cannot leave, so
+    that it cannot hit the enclosure's walls, floor or ceiling. It is on
+    when the station opens. Leave it on.
+
+**Joint**
+:   A place where the arm bends or turns, each with its own motor. The arm
+    has six.
+
+**Lidar**
+:   A small spinning laser scanner that can go on the end of the arm
+    instead of the gripper. As the arm moves it around, the station
+    builds a 3D picture of the enclosure. See [Scan the room with the
+    lidar](operate/scan-with-the-lidar.md).
+
+**Magnet**
+:   An electromagnet that can go on the end of the arm instead of the
+    gripper, to pick up things made of steel. See [Change the
+    tool](operate/change-the-tool.md#the-magnet).
+
+**Main window**
+:   The window, on one of the two monitors, with the missions, the ARM
+    VIEW, the CONTROLS and the MISSION LOG. See [What's on the two
+    monitors](operate/the-screens.md#the-main-window).
+
+**Manual mode**
+:   The usual way of moving the arm: the student moves the gripper
+    anywhere, with sticks and sliders.
+
+**Mission**
+:   A short task for students, done in steps on the main window, each step
+    with a picture and a few lines to read. See [Run a
+    mission](operate/run-a-mission.md), and [Teach](teach/index.md) for
+    the missions that come with the station.
+
+**MISSION LOG**
+:   The strip of messages along the bottom of the main window. Its big
+    line is green when all is well, yellow for something to watch, and red
+    when something is wrong. Click a message to see what it means. See
+    [What the MISSION LOG says](fix/messages.md).
+
+**Mode**
+:   How the controls move the arm: **Manual mode**, **Assisted mode** or
+    **Single joint mode**, chosen from a list in CONTROLS.
+
+**Payload**
+:   A 3D printed object the arm picks up in a mission: a moon rock, a
+    satellite, a piece of cargo. See [Parts](reproduce/parts/index.md).
+
+**PIN** (the station PIN)
+:   A number code that teachers type before the buttons students should
+    not press, such as **SHUT DOWN**. See [The station
+    PIN](operate/the-pin.md).
+
+**Real arm**
+:   The robot arm in the enclosure (a myCobot 280, made by Elephant
+    Robotics). Compare **arm on the screen**.
+
+**Rest pose** (**GO TO REST POSE**)
+:   A low position the arm is lowered into before its power goes
+    off, so that it cannot fall when it goes limp. **GO TO REST POSE**, in
+    ARM POSES, sends it there.
+
+**Router**
+:   The box that makes the trailer's own network, under the enclosure's
+    floor. It has no internet.
+
+**Simulation**
+:   See **arm on the screen**. **SIMULATION** in the cameras window shows
+    the views from cameras inside the simulation.
+
+**Single joint mode**
+:   Moving the arm one joint at a time, to untangle it.
+
+**Smart plug**
+:   A power socket the station switches on and off over the network.
+    There are three, for the arm, the camera computer and the lights.
+
+**Station**
+:   The program that runs the exhibit, on the station computer, opened
+    with the **Arm Station** icon. "The station says..." means a message
+    in one of its windows.
+
+**Station computer**
+:   The desktop computer on the students' desk, with two monitors. It runs
+    the station.
+
+**STOP**
+:   The big red button in CONTROLS. It holds the arm still until it is
+    pressed again. **B** on the game controller does the same.
+
+**Tag**
+:   A small black-and-white square stuck on an object, so that the
+    cameras can tell which object it is. See [Print a tag for a new
+    object](reproduce/print-a-tag.md).
+
+**Tool**
+:   What is on the end of the arm: a gripper, the magnet, the lidar, or
+    nothing. **TOOL**, in the ARM VIEW, tells the station which. See
+    [Change the tool](operate/change-the-tool.md).
+
+**Trailer**
+:   Where the exhibit is kept: the enclosure and the students' desk.
+    There is no internet there.
+
+**Waypoint**
+:   A point along a mission's path, in Assisted mode.

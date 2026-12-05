@@ -1,15 +1,22 @@
-# Find your way around the screens
+# What's on the two monitors
 
-The station has two windows: the **main window**, where students choose
-missions and control the arm, and the **cameras window**, which shows the
-arm from its cameras.
+The station computer, on the students' desk, has two monitors. While the
+station program is open, each monitor shows one of its two windows:
+
+- the **main window**, where students choose missions and move the arm;
+- the **cameras window**, with the pictures from the cameras in the
+  enclosure, or from inside the simulation.
+
+This page names every part of both windows, so that when another page
+says, for example, "open ARM POSES and press GO HOME", you know where
+to look. To open the station, see [Start the day](start-the-day.md).
 
 !!! check "To check"
     - [ ] Which monitor shows which window in the trailer
     - [ ] Replace the drawings below with photos of the real screens, with
           the arm and the camera pictures showing
 
-## The main window
+## The main window: missions, arm and controls { #the-main-window }
 
 ![The main window, with its five parts numbered](images/ops-window.png){ .framed }
 
@@ -20,7 +27,7 @@ arm from its cameras.
 3. **SHUT DOWN** ends the day. It asks for the [PIN](the-pin.md). See
    [End the day](end-the-day.md).
 4. **CONTROLS**: the on-screen controls that move the arm. See
-   [Control the arm](control-the-arm.md).
+   [Move the arm](control-the-arm.md).
 5. **MISSION LOG**: what the station is doing, and anything that is wrong.
    Click any message to see what it means. See
    [What the MISSION LOG says](../fix/messages.md).
@@ -59,7 +66,7 @@ When the station opens, only the mission area is out:
     simulation on the screen. See
     [The real arm and the arm on the screen](real-arm-and-screen-arm.md).
 
-## The cameras window
+## The cameras window: the camera pictures { #the-cameras-window }
 
 ![The cameras window, with its parts numbered](images/cameras-window.png){ .framed }
 
