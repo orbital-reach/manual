@@ -15,7 +15,7 @@ first.
     - [ ] Photos: the game controller and the control panel, with their
           parts labelled
 
-## Pilot rules
+## Pilot Rules
 
 1. **Hands outside the arm's box.** Never reach in while the arm can move.
 2. **Something wrong? Press STOP.** The arm freezes. On the game
@@ -28,9 +28,9 @@ first.
    steps out loud, and watch the cameras.
 6. **A button that asks for a PIN is for grown-ups.**
 
-## Your two screens
+## Your Two Screens
 
-### The main window
+### The Main Window
 
 ![The main window](../operate/images/ops-window.png){ .framed }
 
@@ -50,7 +50,7 @@ The **MISSION LOG**'s big line is:
 
 Click (or tap) any message to find out what it means.
 
-### The cameras window
+### The Cameras Window
 
 The other screen shows pictures from the cameras. **CAMERAS** shows the
 real arm, and **SIMULATION** shows the arm on the screen, in its own
@@ -59,7 +59,7 @@ world.
 When a camera sees an object with a tag on it, the picture says **TAP TO
 SCAN**. Tap the object to open its card and find out what it is.
 
-## Fly a mission
+## Flying a Mission
 
 1. Press **CHOOSE A MISSION**.
 2. Tap a mission. The stars show how hard it is: one star is the easiest.
@@ -73,7 +73,7 @@ SCAN**. Tap the object to open its card and find out what it is.
     Some steps say a letter, like "(W)". The keyboard does not move the
     arm. Use the controls below instead.
 
-## The controls on the screen
+## On-Screen Controls
 
 ![The controls](../operate/images/controls-manual.png){ .framed }
 
@@ -101,7 +101,7 @@ unless your teacher says.
 Leave **Invisible walls** (**6**) lit. It keeps the arm from bumping
 into its box.
 
-## The game controller
+## The Game Controller
 
 First press the **Logitech button** in its middle, to switch it on. The
 MISSION LOG says **GAME CONTROLLER ON**.
@@ -122,7 +122,7 @@ MISSION LOG says **GAME CONTROLLER ON**.
 | freeze the arm | **B** |
 | send the arm home | **BACK** |
 
-## The control panel
+## The Control Panel
 
 !!! photo "Photo needed: the control panel, with each part labelled"
 
@@ -183,7 +183,7 @@ you are on.
 | **Close gripper** | goes back, or closes a box |
 | the big round button | freezes the arm, as always |
 
-## If something goes wrong
+## Problems and Fixes
 
 | What happens | What to do |
 |---|---|

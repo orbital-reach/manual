@@ -4,7 +4,7 @@
 
 ![Astronaut Rescue's briefing picture](images/astronaut-rescue/briefing.png){ .framed }
 
-## What the students see
+## Student Instructions
 
 > *Help! An astronaut on a space walk has drifted away from the ship. The robot arm is on the outside of the spaceship. Hold the astronaut gently and bring them back to the airlock hatch. This mission happens in the simulation, so watch the SIMULATION views while you work.*
 
@@ -18,12 +18,12 @@ Then 5 steps:
 
 ![The scene, as step 1 shows it](images/astronaut-rescue/scene.png){ .framed }
 
-## What it teaches
+## Learning Goals
 
 - An airlock is a door between a spaceship and space.
 - Holding something gently, and setting it down where it belongs.
 
-## Tips
+## Teaching Tips
 
 - Ask why astronauts on a space walk are tied to the ship.
 

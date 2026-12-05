@@ -4,7 +4,7 @@
 
 ![Comet Catcher's briefing picture](images/comet-catcher/briefing.png){ .framed }
 
-## What the students see
+## Student Instructions
 
 > *Our space probe is flying right beside a comet! Two chunks of glowing comet ice are floating next to the probe. Catch them both and put them in the probe's freezer, so scientists can find out what comets are made of. This mission happens in the simulation, so watch the SIMULATION views while you work.*
 
@@ -19,12 +19,12 @@ Then 6 steps:
 
 ![The scene, as step 1 shows it](images/comet-catcher/scene.png){ .framed }
 
-## What it teaches
+## Learning Goals
 
 - Comets are made of ice and dust, and probes bring back samples of them.
 - Putting a second thing on top of the first, in a small space.
 
-## Tips
+## Teaching Tips
 
 - Ask why the ice goes into a freezer.
 

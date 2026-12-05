@@ -1,4 +1,4 @@
-# Add a part's files
+# Adding Part Files
 
 Every part has a folder in this manual, in `docs/reproduce/parts/`, that
 holds its files and a page about it. The website serves the files from
@@ -8,14 +8,14 @@ them too.
 
 There are three ways to add a part, depending on who you are.
 
-## From the team's computer
+## From the Team's Computer
 
 **You need:** a computer running Ubuntu, with the manual's folder,
 `~/arm_manual`, that can send changes to GitHub: the manual's
 [README](https://github.com/orbital-reach/manual#set-it-up-on-your-computer-once-ubuntu)
 says how to set one up. Each command below is pasted into a terminal
 (**Ctrl+Alt+T**) with **Ctrl+Shift+V**, then **Enter**:
-[Type a command in the terminal](../fix/type-a-command.md).
+[Terminal Commands](../fix/type-a-command.md).
 
 1. From SolidWorks, export the part as **STL** (for printing) and **STEP**
    (for other CAD programs), and save its drawing as a **PDF**.
@@ -76,7 +76,7 @@ step 3, ready to paste.
     The script keeps each file's name as it is, because a SolidWorks
     assembly finds its parts by their file names.
 
-## STEP and SolidWorks files for parts already here
+## STEP and SolidWorks Files
 
 !!! check "Still to come"
     - [ ] The STEP and SolidWorks files of the parts here. The team's
@@ -113,7 +113,7 @@ computer:
 5. Look at the pages and publish them, with the commands it prints last
    (the same as steps 5 and 6 above).
 
-## From a web browser, with a GitHub account
+## From a Web Browser
 
 Anyone with a free GitHub account can offer a part. GitHub turns it into a
 request, and someone on the team checks it before it goes on the website.
@@ -143,7 +143,7 @@ cd ~/arm_manual && git pull && scripts/parts.py publish
 
 Fill in its page, and publish again with the same command.
 
-## Without a GitHub account
+## Without a GitHub Account
 
 Send the files to the team, and say what the part is and how you use it.
 We will add it.

@@ -143,7 +143,7 @@ A blank line starts a new paragraph.
 2. Press **GO HOME**.
 3. Start the first mission.
 
-Stuck? See [Restart the station](../fix/restart-the-station.md).
+Stuck? See [Station Restart](../fix/restart-the-station.md).
 ```
 
 **You get:**
@@ -163,9 +163,9 @@ single Enter does *not* start a new line on the website.
 | a smaller heading under it | `### Smaller heading` |
 | a bullet point | `- item` |
 | a numbered step | `1. step` (the numbers count themselves) |
-| a link to another page | `[Start the day](start-the-day.md)` |
-| a link to a page in another section | `[Restart the station](../fix/restart-the-station.md)` |
-| a link to one heading on a page | `[step 3](start-the-day.md#connect-the-real-arm)` |
+| a link to another page | `[Daily Startup](start-the-day.md)` |
+| a link to a page in another section | `[Station Restart](../fix/restart-the-station.md)` |
+| a link to one heading on a page | `[step 3](start-the-day.md#connecting-the-real-arm)` |
 | a link to a website | `[GitHub](https://github.com)` |
 
 **Links** point at the `.md` file, starting from the folder of the page
@@ -362,7 +362,7 @@ cd ~/arm_manual
       have the program ask for it, or use a fixed folder name the page
       tells them to make (`~/Downloads/new-part`).
     - Before it, say to paste it into a terminal and press **Enter**, and
-      link to [Type a command in the terminal](docs/fix/type-a-command.md)
+      link to [Terminal Commands](docs/fix/type-a-command.md)
       (from a page in `docs/`, the link is relative, as in
       `../fix/type-a-command.md`). After it, say what it prints when it
       worked, and how long it takes.
@@ -488,25 +488,29 @@ Replace the box with the picture once you have it.
 
 ## 10. Add a new page
 
-Say the new page is "The arm is noisy", in the **Fix & maintain**
-section.
+Say the new page is "Noisy Arm", in the **Troubleshooting &
+Maintenance** section.
 
 1. **Make the file.** In VS Code's Explorer, right-click `docs/fix/` →
    **New File** → `arm-is-noisy.md`. Small letters and dashes, no spaces.
-2. **Give it a title** on its first line, then write the page:
+2. **Give it a title** on its first line, then write the page. A title is
+   a short name with each main word capitalised, like **Noisy Arm** or
+   **Daily Startup**: not a sentence (*The arm is noisy*), and not a word
+   that says nothing on its own (*Problems*). Headings inside the page
+   follow the same rule.
 
    ```markdown
-   # The arm is noisy
+   # Noisy Arm
 
    What to do when the arm hums, clicks or grinds.
    ```
 
 3. **Add it to the menu.** Open `zensical.toml` and find `nav`. Under
-   `"Fix & maintain"`, add a line where the page should appear (the menu
+   `"Troubleshooting & Maintenance"`, add a line where the page should appear (the menu
    keeps this order):
 
    ```toml
-       { "The arm is noisy" = "fix/arm-is-noisy.md" },
+       { "Noisy Arm" = "fix/arm-is-noisy.md" },
    ```
 
    The words in the first quotes are what the menu shows. The second is the
@@ -523,8 +527,8 @@ So click your new entry once in the browser.
 
 ## 11. Add a new section to the menu
 
-The names with an arrow in the left menu (**Operate**, **Fix &
-maintain**, **Teach**…) are sections. Each is a folder in `docs/`. The
+The names with an arrow in the left menu (**Running the Exhibit**,
+**Troubleshooting & Maintenance**, **Mission Guides**…) are sections. Each is a folder in `docs/`. The
 arrow opens and closes the list of the section's pages; the section
 holding the page you are reading opens by itself.
 

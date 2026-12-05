@@ -1,4 +1,4 @@
-# Music and sound
+# Music and Sound
 
 The station can play a song while no mission is open, a song for each
 mission, and a song for a mission's finished page. It can also read mission
@@ -17,15 +17,15 @@ pages aloud, and make a sound for tagged objects.
           reads
     - [ ] Plug headphones into the station computer: the sound moves to
           them, and comes back to the speaker when they are unplugged
-    - [ ] The command under [Where the songs are kept](#where-the-songs-are-kept)
+    - [ ] The command under [Song Folder](#where-the-songs-are-kept)
           opens the music folder in the file manager
 
-## What plays when
+## Song Schedule
 
 | Sound | When it plays | Where you set it |
 |---|---|---|
 | **The song between missions** | while no mission is open, over and over | Options, **Music between missions** |
-| **A mission's song** | from the moment its mission opens until it closes, over and over | the mission's own page: [Make or change a mission](make-a-mission.md) |
+| **A mission's song** | from the moment its mission opens until it closes, over and over | the mission's own page: [Mission Editing](make-a-mission.md) |
 | **A finished-page song** | from **MISSION ACCOMPLISHED** until the students choose another mission | the same page |
 | **LISTEN** | when someone presses **LISTEN** on a mission page | nothing to set |
 | **An object's sound** | when its tag is scanned, and quietly before | **Objects and tags...**: [below](#an-objects-sound) |
@@ -36,7 +36,7 @@ with no finished-page song keeps its own song playing to the end.
 The music plays at half its recorded loudness, so that the LISTEN voice is
 louder than it, and drops lower still while the voice reads.
 
-## Add a song for between missions
+## Adding Songs
 
 **You need:** the song as a file (MP3 is the usual kind), on a USB stick or
 already on the station computer, and the station PIN.
@@ -55,13 +55,13 @@ already on the station computer, and the station PIN.
 The song shows in the menu by its file name. A file called
 `space_walk.mp3` shows as **Space Walk**.
 
-## Choose which song plays, or none
+## Choosing the Song
 
 Press **Options**, point at **Music between missions**, and choose a song.
 The one playing has a tick beside it. **No music** plays nothing between
 missions. Either asks for the PIN.
 
-## Where the songs are kept
+## Song Folder { #where-the-songs-are-kept }
 
 The songs for between missions are in this folder on the station computer:
 
@@ -75,7 +75,7 @@ them from it.
 
 **To open the folder:** press **Ctrl+Alt+T**, paste this with
 **Ctrl+Shift+V**, and press **Enter**
-([Type a command in the terminal](../fix/type-a-command.md)). The folder
+([Terminal Commands](../fix/type-a-command.md)). The folder
 opens in the file manager:
 
 ```bash
@@ -93,7 +93,7 @@ A mission's own songs are kept with the mission, in
 `~/.local/share/arm_station/missions/<the mission's name>/music`. Change
 those from the mission's page, not from the folder.
 
-## Which song files work
+## Song File Types
 
 - **Kinds:** MP3, M4A, OGG, Opus, FLAC or WAV.
 - **Size:** up to 50 MB. An MP3 of a song is usually 3 to 10 MB.
@@ -101,26 +101,26 @@ those from the mission's page, not from the folder.
 A file that is not one of these, is too big, or is not really music inside
 is refused, and the message strip under the mission list says why.
 
-## Turn the music off for a while
+## Muting the Music { #turn-the-music-off-for-a-while }
 
 In **Options**, tick **Mute the background music** (it asks for the PIN).
 Every song goes quiet: between missions, in missions, and on finished
 pages. LISTEN and the objects' sounds still play. Untick it to bring the
 music back. The station remembers it, even after a restart.
 
-## Turn the sound up or down { #how-loud }
+## Volume { #how-loud }
 
 - **Volume**, the sky-blue slider in CONTROLS (see
-  [Move the arm](control-the-arm.md)), turns all of the station's sound
+  [Arm Controls](control-the-arm.md)), turns all of the station's sound
   down together, and nothing else on the computer. All the way left is
   **OFF**. The station remembers where you left it.
 - If the station is too quiet with **Volume** at the top, turn the
   computer's own volume up: put **Volume** at the top, play a song, and
   set the computer's volume with that.
 
-## Sounds for tagged objects { #an-objects-sound }
+## Object Sounds { #an-objects-sound }
 
-A tagged object (see [Print a tag for a new object](../reproduce/print-a-tag.md))
+A tagged object (see [Object Tags](../reproduce/print-a-tag.md))
 can have a sound of its own, from the same kinds of file as the songs.
 
 1. **Options**, then **Objects and tags...**, and choose the object.

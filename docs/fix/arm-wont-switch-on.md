@@ -1,4 +1,4 @@
-# The arm will not switch on
+# Arm Power Problems
 
 The arm's power cord is plugged into a **smart plug**: a plug the station
 switches on and off over the network. The arm has its own small computer
@@ -9,7 +9,7 @@ inside it, which takes about two minutes to start.
     - [ ] What a teacher should do for each message below, beyond calling
           for help
 
-## Messages, and what to do
+## Power Messages
 
 These show in the CONTROLS line (open CONTROLS with **▲** to see it), and as
 **ARM POWER DID NOT WORK** in the MISSION LOG.
@@ -17,8 +17,8 @@ These show in the CONTROLS line (open CONTROLS with **▲** to see it), and as
 | It says | What to do |
 |---|---|
 | *Could not switch the arm: its power switch is not answering.* | The smart plug did not answer. Check it is plugged in at the wall, then try again. |
-| *The arm did not start up. Ask a grown-up.* | First check whether the arm is floppy: see [The arm is floppy](arm-is-floppy.md). Otherwise [restart the station](restart-the-station.md). |
-| *The arm is on, but the station could not connect to it. Ask a grown-up.* | [Restart the station](restart-the-station.md). |
+| *The arm did not start up. Ask a grown-up.* | First check whether the arm is floppy: see [Floppy Arm](arm-is-floppy.md). Otherwise [restart the station](restart-the-station.md). |
+| *The arm is on, but the station could not connect to it. Ask a grown-up.* | [Station Restart](restart-the-station.md). |
 | *Could not switch the arm off: its computer is not answering. It may still be starting.* | Wait two minutes, then try again. Nothing was switched off. |
 | *Could not switch the arm off: its computer would not shut down.* | Nothing was switched off. Call for help. |
 | *Could not start the arm with that tool.* | Check the **TOOL** chosen matches what is on the arm, then [restart the station](restart-the-station.md). |
@@ -27,7 +27,7 @@ These show in the CONTROLS line (open CONTROLS with **▲** to see it), and as
 example *The real arm is switching on. This takes about two minutes.*
 Wait for it.
 
-## Power Switches: the plugs, without the station { #power-switches }
+## Power Switches Icon { #power-switches }
 
 **Power Switches** is a second icon on the desktop. It switches the
 station's smart plugs (the arm, the camera computer and the lights) **when
@@ -40,7 +40,7 @@ use its own buttons instead: Power Switches says so.
     whether it has finished or not, which can damage its memory card. Use
     it only when told to by whoever looks after the station.
 
-### Use it, step by step
+### Using Power Switches
 
 1. Close the station first if you can, with **SHUT DOWN**. If the station
    is still open, Power Switches says so: switching still works, but the

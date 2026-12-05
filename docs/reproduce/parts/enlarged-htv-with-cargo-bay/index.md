@@ -22,14 +22,14 @@ A large copy of JAXA's HTV cargo ship with an enlarged cargo bay. It hangs on th
 | [`HTV with larger hole 4.stl`](HTV%20with%20larger%20hole%204.stl) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 811 KB |
 <!-- /parts:files -->
 
-## How to use it
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
     - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
     - [ ] Which missions use it
 
-## How to make it
+## Printing
 
 | | |
 |---|---|
@@ -49,10 +49,10 @@ Parts 2 and 3 carry the female wall mounts that hang it on the [double wall pegs
 !!! check "To check"
     - [ ] The catalog names parts 2 and 3 `HTV_part2_with_wall_mount.stl` and `HTV_part3_with_wall_mount.stl`; the files here are `HTV with larger hole 2.stl` and `3`. Check that these have the wall mounts
 
-## Its tag on the station
+## Station Tag
 
 The station knows this part as **tag 482**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.
 
-## Where it comes from
+## Model Source
 
 Enlarged from the Canadian Space Agency's HTV model (<https://www.asc-csa.gc.ca/eng/multimedia/search/image/10189>), split into 4 parts with wall mounts added by the Orbital Reach team.

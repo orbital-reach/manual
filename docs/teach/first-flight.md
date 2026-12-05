@@ -5,14 +5,14 @@ other.
 
 ![First Flight's briefing picture](images/first-flight/briefing.png){ .framed }
 
-## What the students see
+## Student Instructions
 
 > *Welcome, pilot! Before any real mission you need to learn how to control
 > the arm. You will move it forward, side to side and up and down, then
 > bring it safely home.*
 
 Then four steps, each with its own picture on the screen. The controls are
-Manual mode's: see [Move the arm](../operate/control-the-arm.md).
+Manual mode's: see [Arm Controls](../operate/control-the-arm.md).
 
 !!! warning "The steps on the screen name keyboard keys"
     Each step says a key, like "(keyboard: W)". At the station the keyboard
@@ -42,13 +42,13 @@ Manual mode's: see [Move the arm](../operate/control-the-arm.md).
 
 </div>
 
-## What it teaches
+## Learning Goals
 
 - The three directions an arm can move in: forward and back, left and
   right, up and down.
 - That the arm has a **home**, a safe place it can always go back to.
 
-## Tips
+## Teaching Tips
 
 - In step 3, have students go slowly near the floor of the enclosure.
 - Before step 4, ask them to guess the path the arm will take home.

@@ -1,4 +1,4 @@
-# Make or change a mission
+# Mission Editing
 
 You can write your own missions on the station, or change the ones it came
 with. A mission is a name, a short briefing, and one or more steps, each
@@ -22,7 +22,7 @@ on a USB stick or already on the station computer.
     - [ ] Steps along the path: type a tag's name (`tag_12`) for a mission
           you made, and check assisted mode's PATH offers it
 
-## Open the mission page
+## Opening the Mission Page
 
 - **To make a new mission:** in the mission list, press **Options**, then
   **Make a new mission...**
@@ -35,7 +35,7 @@ rest of it.
 
 ![The top of the mission form](images/editor-top.png){ .framed width="560" }
 
-## Name it, and say what it is about
+## Name and Briefing
 
 | On the form | What to put |
 |---|---|
@@ -44,7 +44,7 @@ rest of it.
 | **What is this mission about?** | The briefing: a few lines the students read before they start. |
 | **Picture shown with the briefing** | Optional. Press **Choose a picture**. |
 
-## Write the steps
+## Writing the Steps
 
 Each step is one thing for the students to do.
 
@@ -59,14 +59,14 @@ Students see one step at a time, with **NEXT** and **BACK**. Keep each step
 short: one action, in words a seven-year-old can read. LISTEN can read it
 aloud to them.
 
-## The page shown at the end
+## Finish Page
 
 | On the form | What it does |
 |---|---|
 | **Picture shown when the mission is finished** | Optional. Shown under MISSION ACCOMPLISHED. |
 | **Offer Exploration Descent on the finished page, for students waiting for the teacher** | Tick it to offer the landing game while the group waits for you. Off for a new mission. |
 
-## Music, lighting, and the path
+## Music, Lighting and Path
 
 ![The bottom of the mission form](images/editor-bottom.png){ .framed width="560" }
 
@@ -78,9 +78,9 @@ aloud to them.
 | **Room lighting** | Optional. Tick **Give this mission its own lighting** to choose how the room's LED strips look during this mission. Left off, the room stays the station's usual dim white. |
 
 Songs can be MP3, M4A, OGG, Opus, FLAC or WAV, up to 50 MB. More on sound:
-[Music and sound](music-and-sound.md).
+[Music and Sound](music-and-sound.md).
 
-### Room lighting
+### Room Lighting
 
 Once **Give this mission its own lighting** is ticked:
 
@@ -98,7 +98,7 @@ Once **Give this mission its own lighting** is ticked:
 If the form says **This station has no LED strips set up**, the lighting is
 still saved with the mission and shows on a station that has them.
 
-## Save it
+## Saving the Mission
 
 Press **SAVE**. The station goes back to the mission list with your mission
 picked out. Missions you made are listed under **All missions** and
@@ -112,7 +112,7 @@ every problem at once. Fix them all and press **SAVE** again.
 **CANCEL** goes back to the list and throws away the changes. Nothing you
 chose is kept until you press **SAVE**.
 
-## Which pictures and songs work
+## Picture and Song Files
 
 - **Pictures** can be PNG, JPG, GIF or BMP. Big photos are made smaller by
   themselves, and photos taken sideways on a phone are turned upright.
@@ -122,7 +122,7 @@ chose is kept until you press **SAVE**.
 - The station copies each picture and song into the mission, so you can
   take the USB stick out once you have saved.
 
-## Hide or delete a mission
+## Hiding and Deleting Missions
 
-See [Run a mission](run-a-mission.md#make-change-or-hide-a-mission). A
+See [Running Missions](run-a-mission.md#make-change-or-hide-a-mission). A
 deleted mission can be brought back with **UNDO**, straight after.

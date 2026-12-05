@@ -11,8 +11,8 @@ any browser, on a computer, a tablet or a phone, with nothing to install.
 - The menu on the left lists every page. On a phone, the **☰** button at
   the top left opens it.
 - **Search**, at the top, finds a word on any page.
-- If you have never seen the exhibit, start with **Start here: what the
-  exhibit is**, near the top of the menu.
+- If you have never seen the exhibit, start with **Project Background**,
+  near the top of the menu.
 
 **In the trailer, which has no internet:** the station computer keeps its
 own copy. Double-click **Manual** on its desktop. Or choose **Open the
@@ -33,7 +33,7 @@ once, and read it from a folder after that.
 
 It does not update itself: for the newest copy, delete the folder and
 download it again. The manual's page
-[Read the manual without internet](https://orbital-reach.github.io/manual/read-offline.html)
+[Offline Copy](https://orbital-reach.github.io/manual/read-offline.html)
 says the same.
 
 **To suggest a change:** press the **pencil** button at the top right of

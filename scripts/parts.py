@@ -121,7 +121,7 @@ description: {description}
 {files_start}
 {files_end}
 
-## How to use it
+## Placement and Use
 
 !!! check "To fill in"
     - [ ] Where it goes in the enclosure: on the floor, hanging from the
@@ -130,7 +130,7 @@ description: {description}
           magnet
     - [ ] Which missions use it
 
-## How to make it
+## Printing
 
 !!! check "To fill in"
     - [ ] Material and colour

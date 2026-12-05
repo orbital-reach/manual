@@ -11,41 +11,41 @@ to run it, what to do when something goes wrong, the missions you can
 teach with it, and how to make new parts yourself.
 
 !!! tip "New to the exhibit?"
-    Read [Start here](start-here.md) first. It describes what is in the
+    Read [Project Background](start-here.md) first. It describes what is in the
     trailer, and what this manual calls each part. To look up one word,
-    see [Words used in this manual](glossary.md).
+    see [Glossary](glossary.md).
 
 !!! danger "Safety first"
     The arm moves by itself when it goes home, and it can pinch. Keep hands
     clear of it while it is switched on, and never reach into the enclosure
     while it is moving.
 
-## Find what you need
+## Manual Sections
 
 <div class="grid cards" markdown>
 
--   :material-map-marker: **[Start here](start-here.md)**
+-   :material-map-marker: **[Project Background](start-here.md)**
 
     ---
 
     What the exhibit is: the arm in its box, the desk and its two
     monitors, and the name this manual uses for each part.
 
--   :material-play-circle: **[Operate](operate/index.md)**
+-   :material-play-circle: **[Running the Exhibit](operate/index.md)**
 
     ---
 
     Switching the exhibit on and off, moving the arm, and running
     missions with a class.
 
--   :material-wrench: **[Fix & maintain](fix/index.md)**
+-   :material-wrench: **[Troubleshooting & Maintenance](fix/index.md)**
 
     ---
 
     Something looks wrong? Find what you see on the screen or on the
     arm, and follow the steps.
 
--   :material-school: **[Teach](teach/index.md)**
+-   :material-school: **[Mission Guides](teach/index.md)**
 
     ---
 
@@ -58,7 +58,7 @@ teach with it, and how to make new parts yourself.
 
     For students: the screens and the controls, in their words. Print it for each station.
 
--   :material-printer-3d: **[Reproduce](reproduce/index.md)**
+-   :material-printer-3d: **[Printing Parts & Tags](reproduce/index.md)**
 
     ---
 
@@ -84,8 +84,8 @@ teach with it, and how to make new parts yourself.
 !!! tip "No internet in the trailer?"
     This manual works without it. The station computer has its own copy,
     and you can download one for your own computer:
-    [Read the manual without internet](read-offline.md). The
-    [Operate](operate/index.md) and [Fix & maintain](fix/index.md)
+    [Offline Copy](read-offline.md). The
+    [Running the Exhibit](operate/index.md) and [Troubleshooting & Maintenance](fix/index.md)
     sections are also printed in the binder kept in the trailer.
 
 !!! check "To do before this page is true"

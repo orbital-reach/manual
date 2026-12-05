@@ -4,7 +4,7 @@
 
 ![Satellite Panel Pickup's briefing picture](images/satellite-panel/briefing.png){ .framed }
 
-## What the students see
+## Student Instructions
 
 > *A spare panel for the satellite is floating in the workshop: the RED block. Grab it with the gripper and carry it over to the BLUE cylinder, where the engineers are waiting.*
 
@@ -23,11 +23,11 @@ Then 6 steps:
     Some steps say a key, like "(E)". At the station the keyboard does not
     move the arm: tell students to use the controls instead.
 
-## What it teaches
+## Learning Goals
 
 - The whole pick-up cycle: open, move above, lower, close, lift, carry, let go.
 
-## Tips
+## Teaching Tips
 
 - This mission has no scene in the simulation, so on the arm on the screen there is no red block to pick up. Fly it on the real arm, with the gripper on, and a red block and a blue cylinder in the enclosure.
 - In step 3, have students lower slowly and stop as soon as the block is between the fingers.

@@ -1,19 +1,19 @@
-# Reproduce
+# Printing Parts & Tags
 
 Everything here can be made again by a teacher: printed, 3D printed or cut.
 Each page gives the files to download and how to make it.
 
-The 3D printed parts are on the [3D printed parts](parts/index.md) page, each with
-its files to download. To add one, see [Add a part's files](add-a-part.md).
+The 3D printed parts are on the [3D Printed Parts](parts/index.md) page, each with
+its files to download. To add one, see [Adding Part Files](add-a-part.md).
 
 | What you can make | File types | Page |
 |---|---|---|
-| Tags: printed black-and-white squares that let the cameras recognise an object | made by the station | [Print a tag for a new object](print-a-tag.md) |
-| Payloads (the things the arm picks up: moon rocks, satellites) and floor tiles | STL; STEP and SolidWorks to come | [3D printed parts](parts/index.md) |
+| Tags: printed black-and-white squares that let the cameras recognise an object | made by the station | [Object Tags](print-a-tag.md) |
+| Payloads (the things the arm picks up: moon rocks, satellites) and floor tiles | STL; STEP and SolidWorks to come | [3D Printed Parts](parts/index.md) |
 | *Posters* | *print-ready PDF* | *coming* |
 | *Enclosure decorations* | | *coming* |
 
-## Which file do I want?
+## File Types { #which-file-do-i-want }
 
 A 3D part can come in four forms. Most teachers only need the first.
 

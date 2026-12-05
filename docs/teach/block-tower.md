@@ -4,7 +4,7 @@
 
 ![Block Tower Training's briefing picture](images/block-tower/briefing.png){ .framed }
 
-## What the students see
+## Student Instructions
 
 > *Training mission! This one happens in the simulation. Three blocks are waiting on grey stands: red, green and blue. Pick each one up with the gripper and build a tower of all three on the gold pad. The blocks are only in the simulation, so watch the SIMULATION views while you work.*
 
@@ -25,14 +25,14 @@ Then 8 steps:
     Some steps say a key, like "(E)". At the station the keyboard does not
     move the arm: tell students to use the controls instead.
 
-## What it teaches
+## Learning Goals
 
 - The pick-up cycle: open, move above, lower, close, lift, move, let go.
 - Building in order: each block goes on the one before it, so each has to be placed carefully.
 
-## Tips
+## Teaching Tips
 
-- It comes with a path for **Assisted mode**: the arm goes from block to block, and to where each one goes, with the student pushing it along. Good for younger students, or a first try: see [Move the arm](../operate/control-the-arm.md#assisted-mode).
+- It comes with a path for **Assisted mode**: the arm goes from block to block, and to where each one goes, with the student pushing it along. Good for younger students, or a first try: see [Arm Controls](../operate/control-the-arm.md#assisted-mode).
 - Picking up the same way three times is the point: let the students take turns, one block each.
 
 !!! check "To check: draft written by Claude from the station's missions"

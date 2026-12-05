@@ -1,4 +1,4 @@
-# What the MISSION LOG says
+# MISSION LOG Messages
 
 The **MISSION LOG** is the strip along the bottom of the main window. Its
 big line says what matters most right now: **green** when all is well,
@@ -8,7 +8,7 @@ the history of what has happened, each line with its time.
 
 **Click any message** to see what it means, in words for the students.
 The explanation ends with the page of this manual that covers it, for
-example *(Manual: Restart the station)*: find that title in the menu on
+example *(Manual: Station Restart)*: find that title in the menu on
 the left, or in the binder.
 
 ![A red message in the MISSION LOG, clicked to show what it means](images/log-problem.png){ .framed }
@@ -23,7 +23,7 @@ do.
     - [ ] Whether **CONTROLS UNPLUGGED** can happen at the station, and what
           fixes it
 
-## The arm
+## Arm
 
 | Message | What it means | What to do |
 |---|---|---|
@@ -36,12 +36,12 @@ do.
 | **EMERGENCY STOP IS ON** | someone pressed STOP | press **STOP** again to let the arm move |
 | **THE ARM IS PUSHING ON SOMETHING** | the arm feels something in its way | fine while picking something up; otherwise steer it back the way it came |
 | **ARM IS PUSHING HARD ON SOMETHING** | it pushed hard | let go of the controls, then steer it gently back |
-| **ARM HIT SOMETHING AND STOPPED** | it pushed hard and stopped itself | see [The arm stopped](arm-stopped.md) |
+| **ARM HIT SOMETHING AND STOPPED** | it pushed hard and stopped itself | see [Arm Stopped](arm-stopped.md) |
 | **ARM AT THE INVISIBLE WALL** | it is as far as it may go that way | steer it back the other way |
 | **CONTROLS CONNECTED** | the controls reach the arm | nothing |
 | **CONTROLS UNPLUGGED** | the station cannot hear the controls | [restart the station](restart-the-station.md) |
 
-## The real arm's power
+## Real Arm Power
 
 | Message | What it means | What to do |
 |---|---|---|
@@ -50,7 +50,7 @@ do.
 | **CONTROLLING THE ARM ON SCREEN** | the real arm is on, left where it was; the controls move the arm on the screen | to use the real arm, **SWITCH TO REAL ARM** ([how](../operate/real-arm-and-screen-arm.md)) |
 | **REAL ARM SWITCHING OFF** | the arm is switching off where it is | hands clear |
 | **REAL ARM OFF** | the real arm is off; the controls move the arm on the screen | **TURN ARM ON** if you need it |
-| **ARM POWER DID NOT WORK** | the arm could not be switched on or off | see [The arm will not switch on](arm-wont-switch-on.md) |
+| **ARM POWER DID NOT WORK** | the arm could not be switched on or off | see [Arm Power Problems](arm-wont-switch-on.md) |
 | **COULD NOT SWITCH TO THE SCREEN** | the controls still move the real arm | try again; if it fails, [restart the station](restart-the-station.md) |
 
 ## Network
@@ -63,7 +63,7 @@ lines come back by themselves once the device answers again.
 | **ARM CONNECTED** | the station can reach the arm | nothing |
 | **NO CONTACT WITH THE ARM** | the arm is off, unplugged, or cut off from the network | check the arm's power and cable |
 | **CAMERA COMPUTER CONNECTED** | the station can reach the camera computer | nothing |
-| **NO CONTACT: CAMERA COMPUTER** | the camera computer is off, unplugged, or cut off | press **RESTART CAMERAS** (or **TURN CAMERAS ON**); see [A camera shows no picture](no-camera-picture.md) |
+| **NO CONTACT: CAMERA COMPUTER** | the camera computer is off, unplugged, or cut off | press **RESTART CAMERAS** (or **TURN CAMERAS ON**); see [No Camera Picture](no-camera-picture.md) |
 | **LIGHTS CONNECTED** | the station can reach the room lights | nothing |
 | **NO CONTACT WITH THE LIGHTS** | the lights' power or network cable may be out | check them; they come back by themselves |
 
@@ -72,14 +72,14 @@ lines come back by themselves once the device answers again.
 | Message | What it means | What to do |
 |---|---|---|
 | **(name) CAMERA ON** | that camera is sending pictures | nothing |
-| **(name) CAMERA OFF** | that camera stopped | it often comes back by itself; if not, see [A camera shows no picture](no-camera-picture.md) |
+| **(name) CAMERA OFF** | that camera stopped | it often comes back by itself; if not, see [No Camera Picture](no-camera-picture.md) |
 | **CAMERA COMPUTER ON** | the camera computer is awake | pictures appear in a moment |
 | **CAMERAS STARTING UP** | it is waking up | wait about a minute |
 | **RESTARTING THE CAMERAS** | someone pressed RESTART CAMERAS | wait about two minutes |
 | **CAMERA COMPUTER OFF** | no pictures | press **TURN CAMERAS ON** |
-| **CAMERA POWER DID NOT WORK** | it could not be switched | see [A camera shows no picture](no-camera-picture.md) |
+| **CAMERA POWER DID NOT WORK** | it could not be switched | see [No Camera Picture](no-camera-picture.md) |
 
-## Game controller and control panel
+## Game Controller and Control Panel
 
 | Message | What it means | What to do |
 |---|---|---|
@@ -88,7 +88,7 @@ lines come back by themselves once the device answers again.
 | **CONTROL PANEL ON** / **OFF** | its switch was moved | move it back to switch |
 | **CONTROL PANEL DISCONNECTED** | the station stopped hearing it | check the panel is switched on and its cable is in |
 
-## Block code
+## Block Code
 
 | Message | What it means | What to do |
 |---|---|---|
@@ -97,7 +97,7 @@ lines come back by themselves once the device answers again.
 | **PROGRAM NOT DRIVING** | TurboWarp was closed, or block code switched off | nothing |
 | **BLOCK CODE DISCONNECTED** | the part that runs block programs stopped | [restart the station](restart-the-station.md) |
 
-## Flashlight, door and mission progress
+## Flashlight, Door and Mission Progress
 
 | Message | What it means | What to do |
 |---|---|---|

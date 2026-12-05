@@ -4,7 +4,7 @@
 
 ![Moon Base Builder's briefing picture](images/moon-base/briefing.png){ .framed }
 
-## What the students see
+## Student Instructions
 
 > *Astronauts are coming to live on the Moon, and they need a home! Three parts of a moon base have landed on cargo pallets: the BOTTOM ROOM, the MIDDLE ROOM and the GLASS DOME. Stack them on the building site, bottom room first, to build the base. This mission happens in the simulation, so watch the SIMULATION views while you work.*
 
@@ -20,12 +20,12 @@ Then 7 steps:
 
 ![The scene, as step 1 shows it](images/moon-base/scene.png){ .framed }
 
-## What it teaches
+## Learning Goals
 
 - Building from the bottom up: the bottom room first, the dome last.
 - People who live on the Moon will need a shelter of their own.
 
-## Tips
+## Teaching Tips
 
 - Before they start, ask the students which part has to go first, and why.
 

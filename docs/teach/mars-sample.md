@@ -4,7 +4,7 @@
 
 ![Mars Sample Return's briefing picture](images/mars-sample/briefing.png){ .framed }
 
-## What the students see
+## Student Instructions
 
 > *Our rover has found a special rock on Mars, with blue crystals inside! The robot arm on the rover must pick it up from the crater and put it in the sample box on the rover's deck, so scientists can study it. This mission happens in the simulation, so watch the SIMULATION views while you work.*
 
@@ -18,12 +18,12 @@ Then 5 steps:
 
 ![The scene, as step 1 shows it](images/mars-sample/scene.png){ .framed }
 
-## What it teaches
+## Learning Goals
 
 - Rovers on Mars pick up rocks for scientists to study.
 - The pick-up cycle, once: a good first simulation mission.
 
-## Tips
+## Teaching Tips
 
 - Ask what scientists might learn from a rock with crystals inside.
 

@@ -1,4 +1,4 @@
-# The real arm and the arm on the screen
+# Real Arm and Simulation
 
 The station can control two arms: the **real arm** in the enclosure, and a
 copy of it **on the screen**, in a simulation. The controls move one of
@@ -14,13 +14,13 @@ them at a time.
 The arm on the screen is a safe place to practise: nothing done to it
 reaches the real arm, and switching to the real arm does not repeat it.
 
-## Switch to the real arm
+## Switching to the Real Arm
 
 Press **SWITCH TO REAL ARM** at the top of the ARM VIEW, then **Yes**. No
 PIN is needed. The station connects to the real arm where it is, and the
 arm does not move by itself.
 
-## Switch back to the arm on the screen
+## Switching to the Simulation
 
 **SWITCH TO SIMULATION** asks for the [PIN](the-pin.md), then shows a
 warning: the real arm **stays switched on, where it is**. It does not go
@@ -33,7 +33,7 @@ to its resting position first.
     off, open **ARM POSES** and press **GO TO REST POSE**, and wait for it
     to stop.
 
-## Switch the real arm on and off
+## Real Arm Power
 
 **TURN ARM ON** and **TURN ARM OFF** are at the right end of the CONTROLS
 title row.

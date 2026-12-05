@@ -1,4 +1,4 @@
-# A camera shows no picture
+# No Camera Picture
 
 The cameras are run by a small **camera computer**, separate from the
 station computer. The station switches it on when it opens.
@@ -7,7 +7,7 @@ station computer. The station switches it on when it opens.
     - [ ] Where the camera computer and the cameras' cables are (photos)
     - [ ] What to do when one camera stays STANDBY while the others work
 
-## What the picture says
+## Picture Labels
 
 | It says | Meaning | What to do |
 |---|---|---|
@@ -20,7 +20,7 @@ Also check the switch at the top of the cameras window: **SIMULATION**
 shows views inside the simulation, not the real cameras. While the
 controls move the arm on the screen, the window shows SIMULATION.
 
-## Every camera says STANDBY
+## All Cameras on STANDBY
 
 1. Look at the MISSION LOG. **CAMERAS STARTING UP** means the camera
    computer is still waking up: wait about a minute.
@@ -31,7 +31,7 @@ controls move the arm on the screen, the window shows SIMULATION.
 3. If the line under the button says *The camera computer did not come
    back on* or *their power switch is not answering*, call for help.
 
-## One camera says STANDBY
+## One Camera on STANDBY
 
 It may come back by itself (the MISSION LOG then says **(name) CAMERA
 ON**). If it does not, try **RESTART CAMERAS** once.

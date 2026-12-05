@@ -2,7 +2,7 @@
 
 **Level 1** · flown in the simulation, on the arm on the screen. See [Simulation missions](index.md#simulation-missions) before you start.
 
-## What the students see
+## Student Instructions
 
 > *Three lost space machines are sending out signals: a satellite, a pulsar probe and a moon rover. This mission happens in the simulation. Listen! Once a camera spots a machine, you hear its sound, faint and crackly. Move the arm close to a machine and its sound gets louder and clearer. Scan each one to find out what it is.*
 
@@ -18,15 +18,15 @@ Then 5 steps:
     Some steps say a key, like "(E)". At the station the keyboard does not
     move the arm: tell students to use the controls instead.
 
-## What it teaches
+## Learning Goals
 
 - A sound gets louder and clearer the closer you get to where it comes from.
 - Scanning a thing to find out what it is.
 
-## Tips
+## Teaching Tips
 
-- It needs sound: check the **Volume** slider is up, and that **Mute the objects' sounds** in Options is unticked. See [Music and sound](../operate/music-and-sound.md).
-- It comes with a path for **Assisted mode**, from machine to machine: see [Move the arm](../operate/control-the-arm.md#assisted-mode).
+- It needs sound: check the **Volume** slider is up, and that **Mute the objects' sounds** in Options is unticked. See [Music and Sound](../operate/music-and-sound.md).
+- It comes with a path for **Assisted mode**, from machine to machine: see [Arm Controls](../operate/control-the-arm.md#assisted-mode).
 - Have the group listen quietly before step 2.
 
 !!! check "To check: draft written by Claude from the station's missions"

@@ -1,4 +1,4 @@
-# 3D printed parts
+# 3D Printed Parts
 
 The 3D printed things the arm picks up, and the scenery around them: moon
 rocks, satellites, floor tiles and the rest. Each part has its own page,
@@ -6,7 +6,7 @@ with its files to download and how to use it.
 
 Most teachers only need the **STL** file, to 3D print the part. To choose
 between the others, see
-[Which file do I want?](../index.md#which-file-do-i-want)
+[File Types](../index.md#which-file-do-i-want)
 
 So far every part has only its STL. The STEP and SolidWorks files are
 still to come.
@@ -39,4 +39,4 @@ still to come.
 <!-- /parts:list -->
 
 To add a part, or a newer version of one, see
-[Add a part's files](../add-a-part.md).
+[Adding Part Files](../add-a-part.md).

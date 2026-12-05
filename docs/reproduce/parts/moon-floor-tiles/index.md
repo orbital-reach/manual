@@ -37,7 +37,7 @@ appears once per half.
 | [`R8_moon_near_side.stl`](R8_moon_near_side.stl) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 6.6 MB |
 <!-- /parts:files -->
 
-## The sites
+## Moon Landing Sites
 
 | Site | Tiles | NASA's map, and on the tile | | Source |
 |---|---|---|---|---|
@@ -51,7 +51,7 @@ appears once per half.
 | Moon far side | L7 | a 78 mm square; relief at true proportion (about 4.5 mm) | The side that always faces away from Earth, crowded with craters. | NASA 3D Resources |
 | Moon near side | R8 | a 78 mm square, 1.75 mm of relief, stretched to 4.5 mm to match | The side that always faces Earth. | NASA 3D Resources |
 
-## How to make it
+## Printing
 
 | | |
 |---|---|
@@ -67,7 +67,7 @@ slicer's time).
 !!! check "To check"
     - [ ] These tiles came from a folder named `moon_tiles_before_deep_crater`. Check that they are the version the enclosure uses
 
-## How to lay the floor
+## Floor Layout
 
 The 4 x 4 grid is 29.5 in square, which leaves 0.25 in at each wall of the
 30 x 30 in floor. L1 to L8 go on the left half, R1 to R8 on the right.
@@ -90,14 +90,14 @@ The 4 x 4 grid is 29.5 in square, which leaves 0.25 in at each wall of the
    tile in the wrong spot, or turned.
 7. Even out the gap, about 0.25 in between the tiles and each wall.
 
-## Its tag on the station
+## Station Tag
 
 The station knows the floor as **tag 480**: scanned on a camera tile, it
 opens a card about the Moon. To print the tag, or change its card:
 **Options**, then **Objects and tags...** (needs the PIN), then
 **SAVE TAG AS...**.
 
-## Where it comes from
+## Model Source
 
 Height maps from NASA Science, 3D Resources (the table above), made into
 tiles by the Orbital Reach team. Their scripts (`sample.py`,
