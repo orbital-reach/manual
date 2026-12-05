@@ -52,6 +52,7 @@ nav = [
   ] },
   { "Troubleshooting & Maintenance" = [
       "fix/index.md",
+      { "Station Computer and Screens" = "fix/computer-and-screens.md" },
       { "MISSION LOG Messages" = "fix/messages.md" },
       { "Arm Stopped" = "fix/arm-stopped.md" },
       { "Arm Power Problems" = "fix/arm-wont-switch-on.md" },

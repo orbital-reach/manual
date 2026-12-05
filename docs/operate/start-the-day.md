@@ -63,10 +63,13 @@ and press **GO HOME**.
 
 The station is now ready for a mission. :material-check-circle:{ style="color: #2e7d32" }
 
-## Unexpected Messages
+## Startup Problems { #unexpected-messages }
 
 | You see | Go to |
 |---|---|
+| The station computer stays off, or its screens stay dark | [Station Computer and Screens](../fix/computer-and-screens.md) |
+| The screens stay on **STANDBY**, and the station does not open | [Station Not Opening](../fix/computer-and-screens.md#station-not-opening) |
+| Some cameras come on later than others | [Cameras After Startup](../fix/no-camera-picture.md#cameras-after-startup): normal |
 | **ARM POWER DID NOT WORK** in the MISSION LOG | [Arm Power Problems](../fix/arm-wont-switch-on.md) |
 | SWITCH TO REAL ARM stays grey | [Arm Power Problems](../fix/arm-wont-switch-on.md) |
 | The arm is floppy | [Floppy Arm](../fix/arm-is-floppy.md) |

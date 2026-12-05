@@ -26,6 +26,9 @@ pages aloud, and make a sound for tagged objects.
   [Arm Controls](control-the-arm.md)), turns all of the station's sound
   down together, and nothing else on the computer. All the way left is
   **OFF**. The station remembers where you left it.
+- The sound changes **a moment after** the slider moves, from the screen
+  or the control panel. That is normal: give it a moment before moving it
+  further.
 - If the station is too quiet with **Volume** at the top, turn the
   computer's own volume up: put **Volume** at the top, play a song, and
   set the computer's volume with that.

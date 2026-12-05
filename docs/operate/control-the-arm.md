@@ -100,6 +100,11 @@ gripper straight forward and back, to reach round what it is picking up.
 **Local move** works as in Manual mode. **◀ Previous** and **Next ▶**
 choose the waypoint, and **Going to** shows which one is next.
 
+**The arm needs a step to go to.** Until it has one, **Going to** says
+**No steps yet**, and the arm has nothing to move to. To give it one,
+right-click the thing in a camera view and choose **Go to**, or pick it in
+the list at the bottom of **PATH** and press **ADD**.
+
 !!! check "To check"
     - [ ] Fly one mission with a path in Assisted mode, and add what a
           teacher needs to know

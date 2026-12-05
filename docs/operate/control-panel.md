@@ -180,7 +180,7 @@ the names in brackets.
 | A | **COMPUTER** (STATION COMPUTER) | off | starting up, or shutting down after switch 1 goes off | up and running |
 | B | **CAMERA** (CAMERA COMPUTER) | off | slowly: starting up or shutting down | up |
 | C | **ARM** | the arm's computer is off | slowly: switching on and connecting. **Fast: the real arm is pushing against something** | ready to fly |
-| D | **ENCLOSURE** (DOOR) | the door is shut | slowly: open, with the arm off. **Fast: open, with the arm on** | |
+| D | **ENCLOSURE** (DOOR) | the door is shut | slowly: open, with the arm off. **Fast: open, with the arm on**, which stays still until the door is shut | |
 | E | **HELP** (FROZEN) | the arm can move | | the arm is frozen: by HELP, by STOP on the screen, or by SCREEN MODE |
 
 No light on the panel flashes three times a second or faster.
@@ -326,3 +326,20 @@ panel to the game: the sticks steer, and OPEN GRIPPER fires.
 Turn INPUT back **on** to fly the arm again. Hold no stick while turning
 it: a stick already held does nothing until it is let go. If HELP (14)
 is still lit, the arm stays frozen: press it to let the arm move.
+
+## Unresponsive Parts { #unresponsive-parts }
+
+When one switch, button, stick or slider on the panel does nothing:
+
+1. **Check the mode.** A button that stays dark when pressed does nothing
+   in that mode (see [Panel Basics](#panel-basics)). With switch 6, INPUT,
+   off, the panel works the screen, not the arm.
+2. **Check that THE SCREEN IS IN CHARGE is not ticked**: see
+   [SYSTEMS](#systems).
+3. **Try the same thing on the screen**, or on the game controller. This
+   page gives the screen's name for each part, in brackets.
+
+If it works on the screen but not from the panel, the panel's part or its
+wiring may be faulty. Carry on with the screen or the game controller, and
+tell whoever looks after the station which part it is, by its number on
+this page.

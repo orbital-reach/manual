@@ -3,23 +3,64 @@
 Find what you see in the list, and follow its page. Each page starts with
 the quickest, safest thing to try. Most problems show first as a message
 in the **MISSION LOG**, the strip of messages along the bottom of the
-main window: see [Screen Layout](../operate/the-screens.md).
+main window (see [Screen Layout](../operate/the-screens.md)), and
+[MISSION LOG Messages](messages.md) says what to do about each one.
 
 ## Symptoms
 
+### Station Computer and Power
+
 | What you see | Page |
 |---|---|
-| A message in the MISSION LOG you do not understand | [MISSION LOG Messages](messages.md) |
+| The station computer does not come on | [Station Computer and Screens](computer-and-screens.md#computer-stays-off) |
+| A monitor stays dark | [Dark Screens](computer-and-screens.md#dark-screens) |
+| The screens stay on **STANDBY**, and the station does not open | [Station Not Opening](computer-and-screens.md#station-not-opening) |
+| The students are told to "restart the station", or several things stop working at once | [Station Restart](restart-the-station.md) |
+| The station does not respond, and SHUT DOWN does nothing | [Frozen Station](restart-the-station.md#station-frozen) |
+| **THE POWER WAS CUT** across the top of the screens | [Emergency Stop](restart-the-station.md#emergency-stop) |
+
+### Arm
+
+| What you see | Page |
+|---|---|
 | The arm stopped, or will not move | [Arm Stopped or Not Moving](arm-stopped.md) |
-| The game controller does nothing | [Game Controller](../operate/control-the-arm.md#the-game-controller): press its Logitech button |
+| **THE ARM WAITS FOR THE DOOR** | [Arm Stopped](arm-stopped.md#the-arm-waits-for-the-door): shut the door fully |
+| The arm stopped by itself, with nothing in its way | [Arm Stopped](arm-stopped.md#arm-hit-something-and-stopped): it happens now and then, and is normal |
+| In Assisted mode, the arm does not move | [Arm Stopped](arm-stopped.md#no-message-no-movement): give it a step to go to first |
 | The arm will not switch on, or **ARM POWER DID NOT WORK** | [Arm Power Problems](arm-wont-switch-on.md) |
 | The arm is floppy even though it is switched on | [Floppy Arm](arm-is-floppy.md) |
+| A part on the arm's end stops working: the wrist camera, lidar, magnet, flashlight or motion sensor | [Cord Slack](../hardware/arm-cords.md#cord-slack): its cord may have pulled out |
+
+### Cameras
+
+| What you see | Page |
+|---|---|
+| After startup, some cameras come on later than others | [Cameras After Startup](no-camera-picture.md#cameras-after-startup): normal |
 | A camera says STANDBY, or shows nothing | [No Camera Picture](no-camera-picture.md) |
-| A simulation mission shows nothing to pick up | [Simulation Missions](../teach/index.md#simulation-missions): press **SWITCH TO SIMULATION** first |
+| A camera's colours look a little off | [Colour Tint](no-camera-picture.md#colour-tint): normal |
+
+### Controls
+
+| What you see | Page |
+|---|---|
+| The game controller does nothing | [Game Controller](../operate/control-the-arm.md#the-game-controller): press the Logitech button in its middle |
+| One switch, button, stick or slider on the control panel does nothing | [Unresponsive Panel Parts](../operate/control-panel.md#unresponsive-parts) |
 | **BLOCK CODE** opens nothing | [Block Coding](../operate/block-coding.md#messages) |
+
+### Sound, Lights, Lidar and Simulation
+
+| What you see | Page |
+|---|---|
 | No music, or no sound at all | [Music and Sound](../operate/music-and-sound.md#how-loud) |
+| The sound changes a moment after **Volume** moves | [Volume](../operate/music-and-sound.md#how-loud): normal |
 | The room lights do not come on, or do not change | [Room Lighting](../operate/room-lighting.md#lights-not-changing) |
-| The students are told to "restart the station" | [Station Restart](restart-the-station.md) |
+| The lidar's dots do not stay | [Lidar Scanning](../operate/scan-with-the-lidar.md#starting-and-pausing): press **Record scan** |
+| A simulation mission shows nothing to pick up | [Simulation Missions](../teach/index.md#simulation-missions): press **SWITCH TO SIMULATION** first |
+
+### Arm Replacement and Commands
+
+| What you see | Page |
+|---|---|
 | The arm has worn out, and a new one has come | [Arm Replacement](replace-the-arm.md) |
 | A page asks you to paste a command into the terminal | [Terminal Commands](type-a-command.md) |
 

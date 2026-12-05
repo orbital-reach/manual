@@ -16,6 +16,7 @@ What plugs into the arm, and where. Use it when the arm is replaced
           whether each camera is in its own socket
     - [ ] Where the flashlight's board is fixed, and where the vibration
           sensor is
+    - [ ] A photo of the cable organiser, with the slack each cord needs
 
 !!! danger "Only with the arm's plug OFF"
     Plug and unplug the arm's cords only when **Power Switches** shows the
@@ -74,6 +75,23 @@ The pins each wire goes to on the flashlight board are in the engineering
 notes (`docs/flashlight.md`, sections 2, 10 and 12, and
 `docs/electromagnet.md` section 10). The door switch is wired to the same
 board, from the enclosure's door.
+
+## Cord Slack { #cord-slack }
+
+The cords of the parts on the arm's end (the wrist camera, the lidar, the
+magnet, the motion sensor and the flashlight) run down the arm together,
+in the cable organiser, from its end to its base. Each needs enough slack
+for the arm to move through its whole reach. **A cord pulled tight as the
+arm moves can pull out of its socket**, and the part it serves stops
+working. This has happened to the lidar.
+
+- **When a part on the arm's end stops working,** look at its cord first,
+  at both ends, with the arm's plug off (above). The wrist camera's
+  picture says **STANDBY**; the MISSION LOG says **NO CONTACT WITH THE
+  LIDAR** or **NO CONTACT WITH THE FLASHLIGHT**.
+- **After changing a tool or re-running a cord,** move the arm slowly
+  through its reach in **Single joint mode**, one joint at a time, and
+  watch that no cord pulls tight.
 
 ## Device Check
 

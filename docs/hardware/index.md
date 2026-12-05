@@ -55,10 +55,13 @@ The **door switch** is a magnetic switch on the enclosure's door, wired to
 the same board. When the door opens or shuts, the MISSION LOG says **THE
 DOOR IS OPEN** or **THE DOOR IS SHUT**.
 
-!!! warning "The door switch does not stop the arm"
-    It only reports the door. The arm keeps moving with the door open, so
-    keep hands out of the enclosure while it can move, and press **STOP**
-    first if someone has to reach in.
+!!! warning "An open door holds the real arm"
+    While the door is open, or the station cannot tell that it is shut,
+    the real arm stays still: see
+    [Arm Stopped](../fix/arm-stopped.md#the-arm-waits-for-the-door). Still
+    press **STOP** first if someone has to reach in. If the switch breaks,
+    **Don't stop the arm when the door is open**, in Options, lets the arm
+    move with the door open.
 
 !!! check "To check"
     - [ ] Photos of the flashlight, the board, and the door switch
@@ -77,7 +80,9 @@ them from the **Power Switches** icon while the station is closed (see
 | Plug 3 | the room lights (the lighting decoder and its controller board) | stays **off** |
 
 After a power cut, opening the station switches the arm back on, as at the
-start of every day.
+start of every day. So does **RESTART EVERYTHING**, when the station shows
+**THE POWER WAS CUT**: see
+[Station Restart](../fix/restart-the-station.md#emergency-stop).
 
 !!! danger "Never pull the camera computer's power while it is running"
     Use **RESTART CAMERAS**, or SHUT DOWN, which switch it off safely

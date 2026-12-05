@@ -41,6 +41,11 @@ kept.
 - **Pause scan** (the Open button) stops keeping them. The dots already
   kept stay.
 
+**Dots not staying?** Check that **Record scan** is lit: a paused scan
+shows the slice and the beams, and keeps nothing. If the dots stay for a
+while and then disappear, **SCAN OPTIONS** is set to remember only the last
+sweeps: see [Scan Memory](#scan-memory).
+
 ## Scan Modes
 
 The lidar measures well only while it is still, so the station keeps a

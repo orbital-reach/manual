@@ -66,6 +66,8 @@ lines come back by themselves once the device answers again.
 | **NO CONTACT: CAMERA COMPUTER** | the camera computer is off, unplugged, or cut off | press **RESTART CAMERAS** (or **TURN CAMERAS ON**); see [No Camera Picture](no-camera-picture.md) |
 | **LIGHTS CONNECTED** | the station can reach the room lights | nothing |
 | **NO CONTACT WITH THE LIGHTS** | the lights' power or network cable may be out | check them; they come back by themselves |
+| **THE POWER WAS CUT** | the arm, the cameras and the lights stopped answering at once: the emergency stop was pressed, or the enclosure lost its power | when it is safe, release the emergency stop, then press **RESTART EVERYTHING**: see [Station Restart](restart-the-station.md#emergency-stop) |
+| **THE POWER IS BACK** | everything that lost its power answers again | nothing |
 
 ## Cameras
 
@@ -94,8 +96,10 @@ lines come back by themselves once the device answers again.
 |---|---|---|
 | **FLASHLIGHT CONNECTED** | the light on the arm answers | nothing |
 | **NO CONTACT WITH THE FLASHLIGHT** | the station cannot reach it | check its cable; if it is plugged into the arm, the arm has to be on |
-| **THE DOOR IS OPEN** | the enclosure door is open. **The arm does not stop by itself**: this is only a message | close it; keep hands clear of the arm |
+| **THE DOOR IS OPEN** | the enclosure door is open. The real arm stays still until it is shut | shut it fully |
 | **THE DOOR IS SHUT** | | nothing |
+| **THE ARM WAITS FOR THE DOOR** | the real arm stays still: the door is open, or the station cannot tell that it is shut | see [Arm Stopped](arm-stopped.md#the-arm-waits-for-the-door) |
+| **THE ARM CAN MOVE AGAIN** | the door is shut; the arm waits to be steered | steer it, or press GO HOME again if it was going home |
 | **MISSION: (name)** | a mission started | |
 | **STEP 2 OF 4** | the step the class is on | |
 | **MISSION ACCOMPLISHED** | every step done | |

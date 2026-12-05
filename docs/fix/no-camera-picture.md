@@ -6,6 +6,15 @@ station computer. The station switches it on when it opens.
 !!! check "To check"
     - [ ] Where the camera computer and the cameras' cables are (photos)
     - [ ] What to do when one camera stays STANDBY while the others work
+    - [ ] How long the slowest camera can take after startup
+
+## Cameras After Startup { #cameras-after-startup }
+
+When the station opens, the cameras do not all come on at once, and some
+take longer than others. A camera on **STANDBY** in the first few minutes
+is normal. The MISSION LOG says **(name) CAMERA ON** as each one comes.
+Only if one stays on STANDBY well after the others have come on, go on to
+[One Camera on STANDBY](#one-camera-on-standby).
 
 ## Picture Labels
 
@@ -35,3 +44,9 @@ controls move the arm on the screen, the window shows SIMULATION.
 
 It may come back by itself (the MISSION LOG then says **(name) CAMERA
 ON**). If it does not, try **RESTART CAMERAS** once.
+
+## Colour Tint { #colour-tint }
+
+A camera's picture is sometimes a little off in colour. The cameras
+adjust their colours by themselves as the light changes, and a slight
+tint is part of that. Nothing needs fixing.
