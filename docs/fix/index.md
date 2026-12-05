@@ -1,9 +1,11 @@
 # Fix & maintain
 
 Find what you see in the list, and follow its page. Each page starts with
-the quickest, safest thing to try.
+the quickest, safest thing to try. Most problems show first as a message
+in the **MISSION LOG**, the strip of messages along the bottom of the
+main window: see [What's on the two monitors](../operate/the-screens.md).
 
-## Something is wrong
+## Find what you see
 
 | What you see | Page |
 |---|---|

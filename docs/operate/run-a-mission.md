@@ -44,7 +44,7 @@ class is on (**STEP 1 OF 4**).
 
 Where a page has a **LISTEN** button, it reads the page aloud.
 
-## 4. Finish
+## 4. Finish the mission
 
 ![The finish page](images/mission-complete.png){ .framed width="480" }
 
@@ -52,9 +52,9 @@ After the last step, the station says **MISSION ACCOMPLISHED**. Press
 **CHOOSE ANOTHER MISSION** for the next group.
 
 A mission can also offer **PLAY EXPLORATION DESCENT** here, a game for
-students waiting for you: see [The landing game](exploration-descent.md).
+students waiting for you: see [Exploration Descent](exploration-descent.md).
 
-## Options
+## Options: the teachers' settings { #options }
 
 **Options**, at the top right of the mission list, is for grown-ups. Most
 of its items ask for the [PIN](the-pin.md).

@@ -1,4 +1,4 @@
-# The landing game: Exploration Descent
+# Exploration Descent: a landing game for waiting students
 
 **Exploration Descent** is a short game for a group that has finished a
 mission and is waiting for you. Students land a spacecraft gently on a
@@ -12,7 +12,7 @@ glowing pad. It does not move the arm.
           screen
     - [ ] Replace the "Photo needed" box with a picture
 
-## Offer it on a mission
+## Offer the game at a mission's end
 
 The game is offered only on missions you choose. Each mission starts with
 it off.
@@ -27,7 +27,7 @@ The mission's finished page then shows **PLAY EXPLORATION DESCENT**,
 beside **CHOOSE ANOTHER MISSION**. More on the mission form:
 [Make or change a mission](make-a-mission.md).
 
-## Playing
+## How to play
 
 **PLAY EXPLORATION DESCENT** opens the game in a window of its own. Its
 start page shows the ten best scores, a box for a name, and **START**. A
@@ -48,7 +48,7 @@ then round again, harder.
 A score is saved when the game ends, or when the window is closed with
 points on it.
 
-## Closing it
+## Close the game
 
 - **CLOSE GAME** on the start page, or the window's own close button.
 - **CHOOSE ANOTHER MISSION** closes it too, saving a game in progress, so

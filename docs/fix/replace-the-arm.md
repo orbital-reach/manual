@@ -57,8 +57,8 @@ has been taken off. The arm's base and its cords are underneath.
         real ones are.
 
 4. Unplug the arm's cords.
-5. **Take the printed end off whole**, with the tool on it: see
-   [The arm's printed end](../hardware/arm-end.md#take-it-off). Put it
+5. **Take the end plate off whole**, with the tool on it: see
+   [The arm's end plate](../hardware/arm-end.md#take-it-off). Put it
    somewhere safe with its screws.
 6. Undo the base and lift the old arm out.
 
@@ -68,7 +68,7 @@ has been taken off. The arm's base and its cords are underneath.
    old one was.
 2. **Push the arm's own power button in and leave it in.** The smart plug
    switches the arm on and off; the button never does.
-3. Put the printed end on: [The arm's printed end](../hardware/arm-end.md#put-it-on).
+3. Put the end plate on: [The arm's end plate](../hardware/arm-end.md#put-it-on).
 4. Plug the cords back in by their labels: [The arm's cords](../hardware/arm-cords.md).
 5. Leave the floor off until step 5 says everything is found, in case a
    cord needs moving.

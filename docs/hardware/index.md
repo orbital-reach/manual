@@ -12,7 +12,7 @@ are dated: where a part is still being built, it says so.
     - [ ] After a power cut, whether opening the station switches the
           lights' plug back on, or it has to be switched on by hand
 
-## The parts
+## The parts, and what each does
 
 | Part | What it does |
 |---|---|
@@ -23,13 +23,13 @@ are dated: where a part is still being built, it says so.
 | **Router** (TP-Link Archer) | The trailer's own network. The computers are cabled to it, and the smart plugs join its Wi-Fi. It has no internet. |
 | **Room lights** | LED strips, driven by a small controller board (an ESP32) through a lighting decoder. |
 | **Smart plugs** (three) | Let the station switch the arm, the camera computer and the room lights on and off. |
-| **Game controller** (Logitech F310) | One way for students to control the arm: see [Control the arm](../operate/control-the-arm.md#the-game-controller). |
+| **Game controller** (Logitech F310) | One way for students to control the arm: see [Move the arm](../operate/control-the-arm.md#the-game-controller). |
 | **Control panel** | A panel of sticks, buttons and switches, with its own small computer. **Still being built.** |
 
-### The arm's cords, and its printed end
+### The arm's cords and end plate
 
 - [The arm's cords](arm-cords.md): what plugs into the arm, and where.
-- [The arm's printed end](arm-end.md): the plate that carries the camera,
+- [The arm's end plate](arm-end.md): the plate that carries the camera,
   the flashlight and the tools, how it goes together, and its parts to
   print.
 - [Replace the arm](../fix/replace-the-arm.md): when the arm wears out.
@@ -46,7 +46,7 @@ that tool; see [Change the tool](../operate/change-the-tool.md).
 
 The **flashlight** is a small light on the arm, beside its camera. The
 **Flashlight** slider in CONTROLS dims it (see
-[Control the arm](../operate/control-the-arm.md#manual-mode)). It is
+[Move the arm](../operate/control-the-arm.md#manual-mode)). It is
 wired to a small controller board (an ESP32), which is plugged into the
 arm's own computer, so the station can reach it only while the arm is on.
 The magnet is switched by the same board.
@@ -64,7 +64,7 @@ DOOR IS OPEN** or **THE DOOR IS SHUT**.
     - [ ] Photos of the flashlight, the board, and the door switch
     - [ ] Whether the door's messages appear on the station in the trailer
 
-## Power
+## Power: the three smart plugs
 
 The station switches three smart plugs by itself. You can also switch
 them from the **Power Switches** icon while the station is closed (see
@@ -94,7 +94,7 @@ comes first, because every computer gets its network address from it.
    computer on through their plugs when it opens, and the camera hub may
    be switched on before or after the camera computer.
 
-## Network
+## Network: the trailer's router
 
 The station computer, the camera computer and the arm are cabled to the
 trailer's own router, and the smart plugs join its Wi-Fi. There is no
@@ -107,7 +107,7 @@ public website. They are in the project's engineering notes.
     - [ ] Decide where teachers can find the network details if they need
           them (not on this website)
 
-## Coming
+## Pages still to come
 
 - **Mechanical:** assembly instructions, the parts list (BOM) with
   suppliers, and the enclosure

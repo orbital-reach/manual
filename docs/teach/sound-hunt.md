@@ -26,7 +26,7 @@ Then 5 steps:
 ## Tips
 
 - It needs sound: check the **Volume** slider is up, and that **Mute the objects' sounds** in Options is unticked. See [Music and sound](../operate/music-and-sound.md).
-- It comes with a path for **Assisted mode**, from machine to machine: see [Control the arm](../operate/control-the-arm.md#assisted-mode).
+- It comes with a path for **Assisted mode**, from machine to machine: see [Move the arm](../operate/control-the-arm.md#assisted-mode).
 - Have the group listen quietly before step 2.
 
 !!! check "To check: draft written by Claude from the station's missions"

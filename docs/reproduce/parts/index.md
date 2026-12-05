@@ -1,4 +1,4 @@
-# Parts
+# 3D printed parts
 
 The 3D printed things the arm picks up, and the scenery around them: moon
 rocks, satellites, floor tiles and the rest. Each part has its own page,

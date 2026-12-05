@@ -24,7 +24,7 @@ Double-click **Arm Station** on the desktop.
     Take a screenshot of the station computer's desktop, and circle the icon.
 
 Two windows open: the **main window** with the missions and controls, and
-the **cameras window**. [Find your way around the screens](the-screens.md)
+the **cameras window**. [What's on the two monitors](the-screens.md)
 shows what is in each.
 
 ## 2. Wait for the arm to switch on

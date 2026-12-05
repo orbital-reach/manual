@@ -3,13 +3,13 @@
 Everything here can be made again by a teacher: printed, 3D printed or cut.
 Each page gives the files to download and how to make it.
 
-The 3D printed parts are on the [Parts](parts/index.md) page, each with
+The 3D printed parts are on the [3D printed parts](parts/index.md) page, each with
 its files to download. To add one, see [Add a part's files](add-a-part.md).
 
-| What | Files | Page |
+| What you can make | File types | Page |
 |---|---|---|
-| Tags for new objects | made by the station | [Print a tag for a new object](print-a-tag.md) |
-| Payloads: moon rocks, satellites, floor tiles | STL; STEP and SolidWorks to come | [Parts](parts/index.md) |
+| Tags: printed black-and-white squares that let the cameras recognise an object | made by the station | [Print a tag for a new object](print-a-tag.md) |
+| Payloads (the things the arm picks up: moon rocks, satellites) and floor tiles | STL; STEP and SolidWorks to come | [3D printed parts](parts/index.md) |
 | *Posters* | *print-ready PDF* | *coming* |
 | *Enclosure decorations* | | *coming* |
 

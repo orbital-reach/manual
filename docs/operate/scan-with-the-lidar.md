@@ -1,4 +1,4 @@
-# Scan the room with the lidar
+# Scan the room with the lidar (a laser scanner)
 
 The **lidar** is a small spinning laser that fits on the end of the arm in
 place of the gripper. It measures how far away things are, all the way
@@ -20,7 +20,7 @@ one. Nothing else needs setting.
           on the real arm
     - [ ] Replace the "Photo needed" box with a picture
 
-## What you see
+## What the scan looks like on screen
 
 - **In the ARM VIEW:** the dots the lidar has kept, in rainbow colours by
   how high they are; its newest slice, in green; and its laser beams, as
@@ -31,7 +31,7 @@ one. Nothing else needs setting.
 
 !!! photo "Photo needed: the ARM VIEW with a scan of the enclosure in it"
 
-## Start and pause
+## Start and pause a scan
 
 A scan starts **paused**: the slice and the beams show, but no dots are
 kept.
@@ -53,7 +53,7 @@ stops in **SCAN OPTIONS**, beside TOOL:
 | **Semi-auto scan** | The station. Hold a control and the arm moves in short steps, stopping by itself to scan between them. Chosen until another is. |
 | **Automatic scan** | The arm, by itself: press **SCAN THE ROOM**. |
 
-### SCAN THE ROOM
+### SCAN THE ROOM: the arm scans by itself
 
 With **Automatic scan** chosen, **SCAN THE ROOM** shows beside SCAN
 OPTIONS. Press it, and the arm stands up and turns its wrist round,
@@ -68,7 +68,7 @@ was paused. Keep hands clear.
   any of them would meet the invisible walls, the scan does not start,
   rather than stopping halfway.
 
-## How much it remembers
+## How long the dots are kept
 
 Also in **SCAN OPTIONS**:
 
