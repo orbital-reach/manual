@@ -77,7 +77,7 @@ The code is one ROS 2 workspace, `~/arm_ws`, in ten packages:
 
 Copy both when you back the station up, or move it to a new computer.
 Neither is in the code repository. Both are hidden folders (their names
-start with a dot), so the commands below are the easy way.
+start with a dot).
 
 **Make a backup.** With the station closed, paste this into a terminal
 (**Ctrl+Alt+T**, then **Ctrl+Shift+V**, then **Enter**:

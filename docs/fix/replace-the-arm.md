@@ -92,7 +92,7 @@ The station must be **closed** (it is, after SHUT DOWN).
 1. On the station computer, press **Ctrl+Alt+T**. A terminal window opens.
 2. Copy this command with the copy button at the top right of the box,
    paste it into the terminal with **Ctrl+Shift+V**, and press **Enter**.
-   (New to the terminal? [Type a command in the terminal](type-a-command.md).)
+   More: [Type a command in the terminal](type-a-command.md).
 
     ```bash
     ~/arm_ws/scripts/new_arm_setup.py
