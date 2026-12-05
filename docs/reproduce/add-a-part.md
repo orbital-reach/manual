@@ -6,9 +6,9 @@ there, so teachers download them straight from the part's page on the
 [3D Printed Parts](parts/index.md) list. The offline copy on the station computer has
 them too.
 
-There are three ways to add a part, depending on who you are.
+There are three ways to add a part, depending on what you have.
 
-## From the Team's Computer
+## Using the Terminal
 
 **You need:** a computer running Ubuntu, with the manual's folder,
 `~/arm_manual`, that can send changes to GitHub: the manual's
@@ -113,7 +113,7 @@ computer:
 5. Look at the pages and publish them, with the commands it prints last
    (the same as steps 5 and 6 above).
 
-## From a Web Browser
+## Using a Web Browser
 
 Anyone with a free GitHub account can offer a part. GitHub turns it into a
 request, and someone on the team checks it before it goes on the website.

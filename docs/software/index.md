@@ -100,7 +100,7 @@ this computer's own.
 The camera computer has its own steps, in the engineering notes'
 camera runbook.
 
-## Command Path
+## From Controls to Arm
 
 ```text
 on-screen controls ─┐

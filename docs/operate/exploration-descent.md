@@ -13,7 +13,7 @@ glowing pad. It does not move the arm.
     - [ ] Check the pictures match the station's screen: they were made
           from the station's own code, not taken on it
 
-## Offering the Game
+## Turning On the Game
 
 The game is offered only on missions you choose. Each mission starts with
 it off.
@@ -62,7 +62,7 @@ points on it.
 - **CHOOSE ANOTHER MISSION** closes it too, saving a game in progress, so
   it never covers the next group's mission.
 
-## High Scores
+## Clearing the High Scores
 
 If the board fills with silly names: in the mission list, **Options**,
 then **Clear the Exploration Descent high scores** (it asks for the PIN).

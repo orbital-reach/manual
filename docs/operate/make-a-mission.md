@@ -20,7 +20,7 @@ on a USB stick or already on the station computer.
     - [ ] Steps along the path: type a tag's name (`tag_12`) for a mission
           you made, and check assisted mode's PATH offers it
 
-## Opening the Mission Page
+## Opening the Mission Form
 
 - **To make a new mission:** in the mission list, press **Options**, then
   **Make a new mission...**
@@ -57,7 +57,7 @@ Students see one step at a time, with **NEXT** and **BACK**. Keep each step
 short: one action, in words a seven-year-old can read. LISTEN can read it
 aloud to them.
 
-## Finish Page
+## Finished Page
 
 | On the form | What it does |
 |---|---|
