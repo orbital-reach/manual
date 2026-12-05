@@ -61,7 +61,11 @@
     button.className = 'fold-toggle';
     button.setAttribute('aria-controls', body.id);
     button.setAttribute('aria-label', words);
-    if (number) heading.insertBefore(numberSpan(number), heading.firstChild);
+    if (number) {
+      // a real space, so a copied heading (and a screen reader) has it too
+      heading.insertBefore(document.createTextNode(' '), heading.firstChild);
+      heading.insertBefore(numberSpan(number), heading.firstChild);
+    }
     heading.insertBefore(button, heading.firstChild);
     heading.classList.add('fold-heading');
     heading.parentNode.insertBefore(body, heading.nextSibling);

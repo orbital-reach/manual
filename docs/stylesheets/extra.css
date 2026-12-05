@@ -110,9 +110,14 @@
 
 .md-typeset .fold-num,
 .md-nav--secondary .fold-num {
-  margin-right: 0.45em;
   color: var(--md-default-fg-color--light);
   font-variant-numeric: tabular-nums;
+}
+.md-typeset .fold-num {
+  margin-right: 0.2em;        /* and a space after it, from the script */
+}
+.md-nav--secondary .fold-num {
+  margin-right: 0.45em;
 }
 /* In the "On this page" list, a long entry wraps under its words. */
 .md-nav--secondary .fold-numbered {
