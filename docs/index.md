@@ -83,7 +83,9 @@ teach with it, and how to make new parts yourself.
 
 !!! tip "No internet in the trailer?"
     This manual works without it. The station computer has its own copy,
-    and the [Operate](operate/index.md) and [Fix & maintain](fix/index.md)
+    and you can download one for your own computer:
+    [Read the manual without internet](read-offline.md). The
+    [Operate](operate/index.md) and [Fix & maintain](fix/index.md)
     sections are also printed in the binder kept in the trailer.
 
 !!! check "To do before this page is true"

@@ -1,13 +1,59 @@
 # Orbital Reach Robot Arm: manual
 
-The teachers' manual, as a website. Pages are Markdown files in `docs/`;
-`zensical.toml` puts them together.
+The teachers' manual for the Orbital Reach robot arm exhibit. This page
+says how to read it and, for the team, how to change it.
 
-**To edit it:** [HOW-TO-EDIT.md](HOW-TO-EDIT.md) shows what to type for
+## Read the manual
+
+**On the website: <https://orbital-reach.github.io/manual/>.** It opens in
+any browser, on a computer, a tablet or a phone, with nothing to install.
+
+- The menu on the left lists every page. On a phone, the **☰** button at
+  the top left opens it.
+- **Search**, at the top, finds a word on any page.
+- If you have never seen the exhibit, start with **Start here: what the
+  exhibit is**, near the top of the menu.
+
+**In the trailer, which has no internet:** the station computer keeps its
+own copy. Double-click **Manual** on its desktop. Or choose **Open the
+teachers' manual...** in the station's **Options** menu, at the top right
+of the mission list.
+
+**On your own computer, without internet:** download the whole manual
+once, and read it from a folder after that.
+
+1. Download
+   [orbital-reach-manual.zip](https://orbital-reach.github.io/manual/orbital-reach-manual.zip)
+   (about 75 MB in December 2026).
+2. Unzip it, in your **Downloads** folder. **Windows:** right-click it,
+   **Extract All...**, then **Extract**. **Mac:** double-click it.
+   **Ubuntu:** right-click it, **Extract**.
+3. Open the **orbital-reach-manual** folder that unzipping made, and
+   double-click **index.html** in it (Windows may show it as **index**).
+
+It does not update itself: for the newest copy, delete the folder and
+download it again. The manual's page
+[Read the manual without internet](https://orbital-reach.github.io/manual/read-offline.html)
+says the same.
+
+**To suggest a change:** press the **pencil** button at the top right of
+any page on the website. It opens the page in GitHub's editor, and needs a
+free GitHub account. [HOW-TO-EDIT.md](HOW-TO-EDIT.md) shows what to type.
+
+## For the team: change the manual on your own computer
+
+Pages are Markdown files in `docs/`; `zensical.toml` puts them together.
+**To edit them:** [HOW-TO-EDIT.md](HOW-TO-EDIT.md) shows what to type for
 text, pictures, boxes, tabs, new pages and new sections, with a picture of
 each result.
 
-## How to use the commands on this page
+**The sections marked (Ubuntu) are for Ubuntu only**, which the station
+computer runs. On Windows, their commands work inside WSL's Ubuntu (open
+**Ubuntu** from the Start menu, in place of Ctrl+Alt+T), not in Windows
+itself. On a Mac they have not been tried. The pencil button needs none of
+them.
+
+### How to use the commands below (Ubuntu)
 
 1. Open a terminal: press **Ctrl+Alt+T**.
 2. Copy the command (the copy button at the top right of the box).
@@ -20,11 +66,7 @@ If it asks for a password, type this computer's own password and press
 Enter. Nothing shows while you type it; that is normal. **Ctrl+C** in the
 terminal stops whatever is running.
 
-These steps are for Ubuntu, which the station computer runs. On any other
-computer, the easiest way to change a page is the **pencil** button at the
-top right of that page on the website, which opens it in GitHub's editor.
-
-## Set it up on your computer (once)
+### Set it up on your computer, once (Ubuntu)
 
 Needs internet. First, the two programs it needs:
 
@@ -40,10 +82,10 @@ once. It ends with a line starting `built`:
 git clone https://github.com/orbital-reach/manual.git ~/arm_manual && ~/arm_manual/scripts/install-offline.sh --build
 ```
 
-On the station computer, use [Put it on the station computer](#put-it-on-the-station-computer)
+On the station computer, use [Put it on the station computer](#put-it-on-the-station-computer-ubuntu)
 instead: it adds the desktop icon too.
 
-## See it while you write
+### See it while you write (Ubuntu)
 
 ```bash
 cd ~/arm_manual && env -u PYTHONPATH .venv/bin/zensical serve
@@ -61,9 +103,9 @@ cd ~/arm_manual && env -u PYTHONPATH .venv/bin/zensical serve -a localhost:8001
 ```
 
 If it says `No such file or directory`, the manual is not set up on this
-computer yet: see [Set it up on your computer](#set-it-up-on-your-computer-once).
+computer yet: see [Set it up on your computer](#set-it-up-on-your-computer-once-ubuntu).
 
-## Make the offline copy
+### Build the offline copy (Ubuntu)
 
 ```bash
 cd ~/arm_manual && scripts/install-offline.sh --build
@@ -71,9 +113,10 @@ cd ~/arm_manual && scripts/install-offline.sh --build
 
 That writes `site/`, a folder that opens with no internet: double-click
 `site/index.html` in the `arm_manual` folder. This is the copy for the
-station computer.
+station computer. (The zip to download is made by GitHub, each time it
+rebuilds the website: `.github/workflows/docs.yml`.)
 
-## Put it on the station computer
+### Put it on the station computer (Ubuntu)
 
 The trailer has no internet, so the station computer keeps its own copy,
 opened from a **Manual** icon on its desktop. Once, while that computer has
@@ -101,14 +144,14 @@ Keep the folder where these commands put it. In a hidden folder (a name
 starting with a dot) Firefox cannot open its pages, and the script
 refuses.
 
-## Publish it
+### Publish it
 
 The website is <https://orbital-reach.github.io/manual/>. Push to `main`
 and GitHub rebuilds it by itself (`.github/workflows/docs.yml`); the repo's
 Actions tab shows each build. [HOW-TO-EDIT.md](HOW-TO-EDIT.md), section 12,
 shows how, step by step.
 
-## Add a page
+### Add a page
 
 1. Make a `.md` file in the right section folder, e.g. `docs/fix/no-camera.md`.
 2. Add it to `nav` in `zensical.toml`, under its section.
@@ -117,7 +160,7 @@ shows how, step by step.
    and writes the link. This needs the `arm_manual` folder itself open in
    VS Code, for `.vscode/settings.json`.
 
-## Boxes you can use
+### Boxes you can use
 
 ```markdown
 !!! warning "Title"        yellow: be careful

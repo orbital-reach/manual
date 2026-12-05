@@ -31,6 +31,16 @@ jobs:
           python-version: 3.x
       - run: pip install zensical==0.1.2
       - run: zensical build --clean
+      # The copy to download and read without internet
+      # (docs/read-offline.md), served beside the site as
+      # orbital-reach-manual.zip. The site is already built to open from a
+      # folder (the offline plugin in zensical.toml). Its files go at the
+      # zip's top, not in a folder of their own: Windows' Extract All makes
+      # a folder named after the zip, and a folder inside would make two.
+      - run: |
+          cd site
+          python -m zipfile -c ../orbital-reach-manual.zip .
+          mv ../orbital-reach-manual.zip .
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site

@@ -30,10 +30,14 @@ from the exact text shown above each one.
 
 ## 1. Open it and watch your changes live
 
+**Ubuntu only:** this section's steps are for Ubuntu, which the station
+computer runs (on Windows, they work inside WSL's Ubuntu). On any other
+computer, change a page with the pencil button instead: section 12.
+
 **The first time on a computer**, set the manual up as the
-[README](README.md#set-it-up-on-your-computer-once) says (two commands to
-paste), and install VS Code from <https://code.visualstudio.com>. Then,
-each time:
+[README](README.md#set-it-up-on-your-computer-once-ubuntu) says (two
+commands to paste), and install VS Code from
+<https://code.visualstudio.com>. Then, each time:
 
 1. In VS Code: **File → Open Folder…**, open **Home**, and choose the
    `arm_manual` folder. Open that folder itself, not a folder around it:
@@ -603,8 +607,8 @@ on the station computer.
    organization.
 
    **The first time on a computer**, git needs a name and email to put on
-   your changes, and refuses to commit without them. Paste this, but
-   before pressing **Enter**, change `Your Name` and `you@example.com` to
+   your changes, and refuses to commit without them. On Ubuntu, paste
+   this into a terminal, but before pressing **Enter**, change `Your Name` and `you@example.com` to
    your own (use the arrow keys to move back along the line), keeping the
    quote marks:
 
@@ -612,8 +616,8 @@ on the station computer.
    git config --global user.name "Your Name" && git config --global user.email "you@example.com"
    ```
 
-   Or, instead of VS Code's buttons, in the terminal (change the message
-   between the quote marks to say what you changed):
+   Or, instead of VS Code's buttons, in a terminal on Ubuntu (change the
+   message between the quote marks to say what you changed):
 
    ```bash
    cd ~/arm_manual && git add docs zensical.toml && git commit -m "Fix: a page for when the arm is noisy" && git push
@@ -622,7 +626,8 @@ on the station computer.
 3. GitHub rebuilds the website by itself. The repo's **Actions** tab shows
    the build. When it turns green, the change is on
    <https://orbital-reach.github.io/manual/>. If it turns red, click it to
-   read why.
+   read why. The same build remakes the zip that teachers download to read
+   without internet (`docs/read-offline.md`).
 
 **The station computer's copy** (it needs internet for the `git pull`):
 

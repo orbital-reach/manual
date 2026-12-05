@@ -2,7 +2,8 @@
 
 A few jobs in this manual are done with a command in a window called the
 **terminal**: checking the arm's cords, for example. Copy the command from
-the manual and paste it in.
+the manual and paste it in. These steps are for the station computer, and
+any other computer running Ubuntu.
 
 !!! check "To check: drafted by Claude"
     - [ ] On the station computer, open the Manual icon and check that a

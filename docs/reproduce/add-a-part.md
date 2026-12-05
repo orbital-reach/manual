@@ -10,9 +10,9 @@ There are three ways to add a part, depending on who you are.
 
 ## From the team's computer
 
-**You need:** the manual's folder, `~/arm_manual`, on a computer that can
-send changes to GitHub: the manual's
-[README](https://github.com/orbital-reach/manual#set-it-up-on-your-computer-once)
+**You need:** a computer running Ubuntu, with the manual's folder,
+`~/arm_manual`, that can send changes to GitHub: the manual's
+[README](https://github.com/orbital-reach/manual#set-it-up-on-your-computer-once-ubuntu)
 says how to set one up. Each command below is pasted into a terminal
 (**Ctrl+Alt+T**) with **Ctrl+Shift+V**, then **Enter**:
 [Type a command in the terminal](../fix/type-a-command.md).
@@ -31,7 +31,7 @@ says how to set one up. Each command below is pasted into a terminal
     cd ~/arm_manual && scripts/parts.py add ~/Downloads/new-part/
     ```
 
-    It asks **Part name:**. Type the part's name as its page should show
+    It asks for the **Part name**. Type the part's name as its page should show
     it, for example `Moon rock (small)`, and press **Enter**.
 
     This makes the part's folder and its page, copies the files in, and
