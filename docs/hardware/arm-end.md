@@ -1,4 +1,4 @@
-# The arm's end plate: camera, flashlight and tools
+# Arm End Plate
 
 The camera, the flashlight and every tool hang on a 3D printed **camera
 plate** that sits on the arm's end. When the arm is replaced, the plate
@@ -29,7 +29,7 @@ onto them; the lidar and the magnet each sit on a small stack that does
 
 !!! photo "Photos needed: the plate on the arm, from above and from each side"
 
-## Take the plate off { #take-it-off }
+## Removing the Plate { #take-it-off }
 
 1. Switch the arm off: **TURN ARM OFF** in the station, or **Power
    Switches** (its **REAL ARM** plug OFF).
@@ -38,11 +38,11 @@ onto them; the lidar and the magnet each sit on a small stack that does
 3. Take the tool off the pins, and unplug its cable if it has one.
 4. Unplug the camera's USB cable from the USB strip, and the flashlight's
    and motion sensor's wires from the flashlight board (label them first:
-   see [The arm's cords](arm-cords.md)). Leave the cables on the plate.
+   see [Arm Cords](arm-cords.md)). Leave the cables on the plate.
 5. Pull the plate straight off the arm's end, with the cable guard and
    everything on them. Keep it in one piece.
 
-## Put the plate on { #put-it-on }
+## Fitting the Plate { #put-it-on }
 
 !!! warning "The same way round as before"
     The station's 3D picture of the arm, and the aim of the camera, assume
@@ -71,10 +71,10 @@ the pins home. If it was taken apart:
 8. **Flashlight strap.** Round the flashlight, holding it in its ring.
 
 Then put the motion sensor back behind the camera, where it was, plug the
-cables in ([The arm's cords](arm-cords.md)), and fit the tool
-([Change the tool](../operate/change-the-tool.md)).
+cables in ([Arm Cords](arm-cords.md)), and fit the tool
+([Arm Tools](../operate/change-the-tool.md)).
 
-## Fitting the lidar or the magnet
+## Lidar and Magnet Mounts
 
 These two each sit on a stack that fits onto the LEGO pins' tops: the
 **tool adapter**, four **standoffs**, and the tool's own plate. Either
@@ -89,7 +89,7 @@ plate.
 
     ![The magnet's stack, taken apart above the camera plate: the tool adapter, four standoffs, the magnet plate and the magnet post, with the magnet at its tip](images/arm-end/arm-end-magnet.png)
 
-## Print a new part
+## Replacement Parts
 
 Every printed part is below. The others are bought.
 
@@ -111,7 +111,7 @@ camera and four for each tool stack; the screws; the camera; the flashlight
 !!! check "To do: the files to print from"
     - [ ] Export each printed part from SolidWorks as **STL** and **STEP**,
           with a **PDF** drawing, and add each one with
-          [Add a part's files](../reproduce/add-a-part.md), so it appears
+          [Adding Part Files](../reproduce/add-a-part.md), so it appears
           on the [Parts](../reproduce/parts/index.md) page
     - [ ] How to print them: material, and anything that needs supports
 

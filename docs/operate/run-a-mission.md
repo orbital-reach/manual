@@ -1,4 +1,4 @@
-# Run a mission
+# Running Missions
 
 A **mission** is a short task for students, in steps, each with a picture
 and a few lines to read. The station comes with a set of missions, and you
@@ -9,7 +9,7 @@ can [make your own](#make-change-or-hide-a-mission).
           anything that differs
     - [ ] Does LISTEN (reading the page aloud) work in the trailer?
 
-## Choose a mission
+## Choosing a Mission
 
 On the WELCOME page, press **CHOOSE A MISSION**.
 
@@ -28,13 +28,13 @@ A **simulation mission** is flown on the arm on the screen: if the real
 arm is in use, press **SWITCH TO SIMULATION** first. See
 [Simulation missions](../teach/index.md#simulation-missions).
 
-## Read the briefing
+## The Briefing
 
 ![A mission's briefing](images/mission-briefing.png){ .framed width="480" }
 
 The briefing says what the mission is about. Press **START MISSION**.
 
-## Do the steps
+## The Steps
 
 ![A mission step](images/mission-step1.png){ .framed width="480" }
 
@@ -44,7 +44,7 @@ class is on (**STEP 1 OF 4**).
 
 Where a page has a **LISTEN** button, it reads the page aloud.
 
-## Finish the mission
+## Finishing
 
 ![The finish page](images/mission-complete.png){ .framed width="480" }
 
@@ -54,7 +54,7 @@ After the last step, the station says **MISSION ACCOMPLISHED**. Press
 A mission can also offer **PLAY EXPLORATION DESCENT** here, a game for
 students waiting for you: see [Exploration Descent](exploration-descent.md).
 
-## Options: the teachers' settings { #options }
+## Options Menu { #options }
 
 **Options**, at the top right of the mission list, is for grown-ups. Most
 of its items ask for the [PIN](the-pin.md).
@@ -63,17 +63,17 @@ of its items ask for the [PIN](the-pin.md).
 
 | Item | Does |
 |---|---|
-| Make a new mission... | make your own mission: see [Make or change a mission](make-a-mission.md) |
+| Make a new mission... | make your own mission: see [Mission Editing](make-a-mission.md) |
 | Change this mission... | change the mission picked in the list: the same page |
 | Delete this mission | delete it (**UNDO** brings it back straight after) |
-| Music between missions | the song that plays while no mission is open, and adding songs: see [Music and sound](music-and-sound.md) |
+| Music between missions | the song that plays while no mission is open, and adding songs: see [Music and Sound](music-and-sound.md) |
 | Lighting between missions... | the room lights while no mission is open |
 | Clear the Exploration Descent high scores | for the Exploration Descent game |
 | Objects and tags... | the tagged objects the cameras recognise: see [Print a tag](../reproduce/print-a-tag.md) |
 | Open the teachers' manual... | this manual, in its own window: the copy on the station computer, or the website if that copy has not been built (which needs internet) |
 | Mute the background music | silence every song, until it is unticked: see [Music and sound](music-and-sound.md#turn-the-music-off-for-a-while) |
 | Mute the objects' sounds | silence the sounds tagged objects make |
-| Don't stop the arm when it hits hard | **leave this off**: see [The arm stopped](../fix/arm-stopped.md) |
+| Don't stop the arm when it hits hard | **leave this off**: see [Arm Stopped](../fix/arm-stopped.md) |
 | Let block code say typed words | until the station closes |
 | Change the station PIN... | |
 
@@ -85,7 +85,7 @@ something on or off; one ending in **...** opens a window.
     - [ ] Open Options on the station and check this list against it
     - [ ] Retake the picture: it does not show **Open the teachers' manual...**, added 2026-12-01
 
-## Make, change or hide a mission
+## Making, Changing and Hiding Missions { #make-change-or-hide-a-mission }
 
 **To hide a mission** from the list, untick the box at the start of its
 row. To see hidden missions again, tick **Hidden** beside Options: they
@@ -93,4 +93,4 @@ show with **(hidden)** after their name, and ticking a mission's own box
 brings it back. Hiding deletes nothing.
 
 **To make a mission, or change one**, see
-[Make or change a mission](make-a-mission.md).
+[Mission Editing](make-a-mission.md).

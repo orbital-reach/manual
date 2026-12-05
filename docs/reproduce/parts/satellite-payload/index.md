@@ -21,7 +21,7 @@ A simplified satellite made as a payload for the arm: a box-shaped body (the "bu
 | [`satellite_solar_wing_print2.stl`](satellite_solar_wing_print2.stl) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 8 KB |
 <!-- /parts:files -->
 
-## How to use it
+## Usage
 
 The top of the bus has a built-in steel-washer target, so the electromagnet end effector can pick it up, and the gripper can grab the top of the bus between the wings.
 
@@ -30,7 +30,7 @@ The top of the bus has a built-in steel-washer target, so the electromagnet end 
     - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
     - [ ] Which missions use it
 
-## How to make it
+## Printing
 
 | | |
 |---|---|
@@ -45,10 +45,10 @@ Print the solar wing twice, one for each socket.
     - [ ] Its weight, measured on a printed one
     - [ ] Anything added after printing: a magnet, a steel washer, a tag
 
-## Its tag on the station
+## Station Tag
 
 The station knows this part as **tag 486**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.
 
-## Where it comes from
+## Source
 
 The Orbital Reach team. Made by `payloads/make_payloads.py`, not a download.

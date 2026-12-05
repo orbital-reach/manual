@@ -1,11 +1,11 @@
-# Start here: what the exhibit is
+# Project Background
 
 Read this page first if you have never seen the Orbital Reach robot arm
 exhibit. It describes what is in the trailer, what the students do there,
 and the name this manual uses for each part. To look a name up later,
-see [Words used in this manual](glossary.md).
+see [Glossary](glossary.md).
 
-## The exhibit in brief
+## Overview
 
 A small **robot arm** works inside a closed box, the **enclosure**, in a
 trailer. Students sit at a desk beside the box and steer the arm with a
@@ -19,9 +19,9 @@ on a copy of it drawn on the screen. In one, students
 pick up a rock from a crater on Mars and put it in a sample box. In
 another, they stack the three parts of a moon base.
 
-## What is in the trailer
+## Trailer Contents
 
-### The enclosure, where the arm works
+### The Enclosure
 
 The enclosure is a box about 2½ feet (75 cm) across inside, with two
 levels:
@@ -46,7 +46,7 @@ six **joints**: places where it bends or turns, each with its own motor.
 On its end are a small camera, a small light (the **flashlight**) and a
 **tool**: usually a **gripper**, a pair of jaws that open and close to
 pick things up. A magnet or a laser scanner (the **lidar**) can go on
-instead. See [Change the tool](operate/change-the-tool.md).
+instead. See [Arm Tools](operate/change-the-tool.md).
 
 **The cameras:** the system is set up for six. One is on the arm's end,
 one looks down from above, and one is in each of the four corners of the
@@ -59,7 +59,7 @@ everything in the box, the arm included.
     - [ ] Where the emergency stop is, and what it looks like (photo)
     - [ ] A photo of the whole trailer: the enclosure and the desk
 
-### The desk, where the students sit
+### The Student Desk
 
 - **The station computer**: a desktop computer with **two monitors**, a
   keyboard, a mouse and speakers. It runs the whole exhibit.
@@ -70,7 +70,7 @@ everything in the box, the arm included.
 
 All three can move the arm, and they all do the same things.
 
-### Out of sight
+### Behind the Scenes
 
 - **The camera computer**: a second, smaller computer (a Raspberry Pi)
   that takes the corner cameras' pictures and sends them to the station
@@ -82,7 +82,7 @@ All three can move the arm, and they all do the same things.
   computer and the lights on and off by themselves, so nobody has to
   reach into the box to do it.
 
-## The station: the program that runs it all
+## The Station Program
 
 In this manual, **the station** means the program on the station
 computer. You open it by double-clicking the **Arm Station** icon on its
@@ -100,7 +100,7 @@ When a page here says "the station says...", it means a message in one of
 these windows, usually in the MISSION LOG. [What's on the two
 monitors](operate/the-screens.md) names every part of both windows.
 
-## Two arms: the real one, and one on the screen
+## Real Arm and Simulation
 
 The station can move two arms: the **real arm** in the enclosure, and a
 copy of it drawn on the screen. The copy is a **simulation**: a computer
@@ -113,21 +113,21 @@ missions that come with the station are done on the copy only: their
 rocks and moon base parts exist only in the simulation. See [The real arm
 and the arm on the screen](operate/real-arm-and-screen-arm.md).
 
-## A day with the exhibit
+## A Typical Day
 
 1. **Before the students arrive** (about 5 minutes): open the station,
    and wait about two minutes while it switches the arm on. See [Start
    the day](operate/start-the-day.md).
 2. **For each group of students**: choose a mission and go through its
-   steps with them. See [Run a mission](operate/run-a-mission.md).
+   steps with them. See [Running Missions](operate/run-a-mission.md).
 3. **After the last group** (about 3 minutes): lower the arm into its
    resting position, then press **SHUT DOWN**, which switches the arm, the
-   cameras and the lights off. See [End the day](operate/end-the-day.md).
+   cameras and the lights off. See [Daily Shutdown](operate/end-the-day.md).
 
 Some buttons are for teachers only, and ask for a number code first, the
-**station PIN**. See [The station PIN](operate/the-pin.md).
+**station PIN**. See [Station PIN](operate/the-pin.md).
 
-## Stay safe
+## Safety
 
 !!! danger "Keep hands out of the enclosure while the arm is switched on"
     The arm moves by itself at times, for example when it is sent to its
@@ -138,15 +138,15 @@ Some buttons are for teachers only, and ask for a number code first, the
   **B**.
 - **Lower the arm before its power goes off.** Without power the arm goes
   limp, and if it is standing up it may fall and damage itself. **GO TO
-  REST POSE** lowers it: see [End the day](operate/end-the-day.md).
+  REST POSE** lowers it: see [Daily Shutdown](operate/end-the-day.md).
 
-## Where to go next
+## Further Reading
 
 | If you want to... | Read |
 |---|---|
-| learn the buttons on the two monitors | [What's on the two monitors](operate/the-screens.md) |
-| learn how the controls move the arm | [Move the arm](operate/control-the-arm.md) |
-| get the exhibit ready for a class | [Start the day](operate/start-the-day.md) |
+| learn the buttons on the two monitors | [Screen Layout](operate/the-screens.md) |
+| learn how the controls move the arm | [Arm Controls](operate/control-the-arm.md) |
+| get the exhibit ready for a class | [Daily Startup](operate/start-the-day.md) |
 | choose missions for a class, and know what each teaches | [Teach](teach/index.md) |
-| fix something that has gone wrong | [Fix & maintain](fix/index.md) |
-| look up a word | [Words used in this manual](glossary.md) |
+| fix something that has gone wrong | [Fix & Maintain](fix/index.md) |
+| look up a word | [Glossary](glossary.md) |

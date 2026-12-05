@@ -1,7 +1,7 @@
-# The arm's cords
+# Arm Cords
 
 What plugs into the arm, and where. Use it when the arm is replaced
-([Replace the arm](../fix/replace-the-arm.md)), or when a cord has come out.
+([Arm Replacement](../fix/replace-the-arm.md)), or when a cord has come out.
 
 !!! check "To check: drafted by Claude from the project's notes"
     The notes say what connects to what, but not where each socket is on
@@ -26,7 +26,7 @@ What plugs into the arm, and where. Use it when the arm is replaced
     Photograph it, and put a numbered piece of tape on each cord with the
     same number beside its socket. Then it goes back the way it was.
 
-## At the arm's base
+## Base Connections
 
 All of this is in the lower chamber, under the floor.
 
@@ -53,14 +53,14 @@ it is plugged into: several of the project's cameras report the same serial
 number, so their names cannot tell them apart. The flashlight's board and the lidar
 each have a name of their own, so they are found in any socket.
 
-## Up the arm, to its end
+## Cords Along the Arm
 
 | Cord | From | To | |
 |---|---|---|---|
 | wrist camera's USB cable | the camera, on the arm's end | the strip's port 2 | Runs down the arm's side inside the printed cable guard. |
 | the flashlight's two wires | the flashlight, on the arm's end | the flashlight board | |
 | motion sensor's four wires | the sensor, on the arm's end behind the camera | the flashlight board | |
-| gripper's cable | the gripper | the socket on top of the arm | **Grippers only.** Never with the arm on: see [Change the tool](../operate/change-the-tool.md). |
+| gripper's cable | the gripper | the socket on top of the arm | **Grippers only.** Never with the arm on: see [Arm Tools](../operate/change-the-tool.md). |
 | lidar's USB cable | the lidar | the strip, any socket | **Lidar only.** |
 | magnet's wires | the magnet | its driver board, wired to the flashlight board | **Magnet only.** |
 
@@ -75,13 +75,13 @@ notes (`docs/flashlight.md`, sections 2, 10 and 12, and
 `docs/electromagnet.md` section 10). The door switch is wired to the same
 board, from the enclosure's door.
 
-## Check that each device is found
+## Device Check
 
 With the station closed, the set-up program's check says whether each
 camera, the flashlight's board and the lidar are found, and where a camera
 is if it is in the wrong socket. It changes nothing. Press **Ctrl+Alt+T**,
 paste this with **Ctrl+Shift+V**, and press **Enter**
-([Type a command in the terminal](../fix/type-a-command.md)):
+([Terminal Commands](../fix/type-a-command.md)):
 
 ```bash
 ~/arm_ws/scripts/new_arm_setup.py --check

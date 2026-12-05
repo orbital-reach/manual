@@ -1,4 +1,4 @@
-# The arm stopped, or will not move
+# Arm Stopped or Not Moving
 
 First look at the **MISSION LOG** at the bottom of the main window: it
 usually says why.
@@ -36,15 +36,15 @@ Check that **Invisible walls** in CONTROLS is lit. It should always be on.
 If the arm is picking something up, carry on gently. If not, let go of the
 controls and steer it back the way it came.
 
-## Nothing in the MISSION LOG, and the arm does not move
+## No Message, No Movement
 
 | Check | Fix |
 |---|---|
-| Does the MISSION LOG say **CONTROLLING THE ARM ON SCREEN**? | The controls are moving the arm on the screen: see [The real arm and the arm on the screen](../operate/real-arm-and-screen-arm.md) |
+| Does the MISSION LOG say **CONTROLLING THE ARM ON SCREEN**? | The controls are moving the arm on the screen: see [Real Arm and Simulation](../operate/real-arm-and-screen-arm.md) |
 | Is the game controller switched on? | Press its **Logitech button**: the log says **GAME CONTROLLER ON** |
 | Is the mode list showing **Going home** or **Parking**? | The arm is moving by itself: wait for it to finish |
-| Is the arm floppy? | See [The arm is floppy](arm-is-floppy.md) |
-| Still nothing | [Restart the station](restart-the-station.md) |
+| Is the arm floppy? | See [Floppy Arm](arm-is-floppy.md) |
+| Still nothing | [Station Restart](restart-the-station.md) |
 
 !!! check "To check"
     - [ ] Whether pressing STOP during GO HOME stops the arm there, and how

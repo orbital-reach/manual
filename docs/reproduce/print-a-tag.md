@@ -1,4 +1,4 @@
-# Print a tag for a new object
+# Object Tags
 
 A **tag** is a small black-and-white square stuck on an object. When a
 camera sees it, the station knows which object it is, and a student can tap
@@ -23,7 +23,7 @@ computer has no printer, so you carry the tag over on a **USB stick**.
     - [ ] Follow it once, start to finish, and fix anything that differs
     - [ ] Replace each "Photo needed" box with a picture
 
-## Make the object
+## Making the Object
 
 1. In the mission list, press **Options**, then **Objects and tags...**
    It asks for the station PIN.
@@ -35,13 +35,13 @@ computer has no printer, so you carry the tag over on a **USB stick**.
 
 !!! photo "Photo needed: the Objects and tags window, filled in"
 
-## Save the tag to a USB stick
+## Saving the Tag
 
 1. Plug a USB stick into the station computer.
 2. Press **SAVE TAG AS...** and choose the USB stick. This saves the object
    and its tag, as a PDF you can print.
 
-## Print it, and measure it
+## Printing and Measuring
 
 1. On any computer with a printer, print the PDF at **100%**. Turn off
    "fit to page" or "shrink to fit".
@@ -51,7 +51,7 @@ computer has no printer, so you carry the tag over on a **USB stick**.
 
     !!! photo "Photo needed: a ruler laid along the 100 mm bar"
 
-## Tell the station what you measured
+## Entering the Size
 
 1. Back at the station, open **Objects and tags...** again and choose your
    object.
@@ -59,7 +59,7 @@ computer has no printer, so you carry the tag over on a **USB stick**.
    `98.5`.
 3. Press **SAVE**.
 
-## Stick it on
+## Attaching the Tag
 
 Cut out the tag and stick it flat on the object. The station notices a new
 object by itself, within about ten seconds; you do not need to restart it.

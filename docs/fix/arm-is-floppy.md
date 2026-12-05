@@ -1,4 +1,4 @@
-# The arm is floppy
+# Floppy Arm
 
 **What you see:** the arm is switched on, but it is floppy: its joints move
 easily by hand. Switched on, it is normally **stiff**. The screen may also
@@ -23,11 +23,11 @@ there stops the whole arm from answering.
     - [ ] Step 6: what should a teacher do if the arm is stiff without the
           gripper? (Can classes go on without it?)
 
-## Check the gripper's cable, step by step
+## Gripper Cable Check
 
 1. **Check that it really is floppy.** Gently try to move the arm's tip
    by hand. If it holds firm, this is not your problem: go back to
-   [Fix & maintain](index.md).
+   [Fix & Maintain](index.md).
 
 2. **Switch the arm off.** Press **TURN ARM OFF** on the station. It asks
    for the station PIN, then asks you to confirm.

@@ -4,7 +4,7 @@
 
 ![Space Telescope's briefing picture](images/space-telescope/briefing.png){ .framed }
 
-## What the students see
+## Student Instructions
 
 > *A new satellite is ready to look at faraway galaxies, but its TELESCOPE is still in our spaceship's cargo cradle. Lift the telescope out and fit it into the ring on top of the gold satellite. This mission happens in the simulation, so watch the SIMULATION views while you work.*
 
@@ -18,12 +18,12 @@ Then 5 steps:
 
 ![The scene, as step 1 shows it](images/space-telescope/scene.png){ .framed }
 
-## What it teaches
+## Learning Goals
 
 - Telescopes on satellites see faraway galaxies more clearly than from the ground.
 - A tall thing has to be lifted high before it can be carried over something else.
 
-## Tips
+## Teaching Tips
 
 - The telescope is tall: in step 4, if it knocks the satellite, it was not lifted high enough.
 

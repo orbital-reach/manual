@@ -1,4 +1,4 @@
-# Scan the room with the lidar (a laser scanner)
+# Lidar Scanning
 
 The **lidar** is a small spinning laser that fits on the end of the arm in
 place of the gripper. It measures how far away things are, all the way
@@ -6,7 +6,7 @@ round, in one flat slice, ten times a second. As the arm moves it about,
 the station builds a 3D picture of the room out of dots, in the ARM VIEW.
 
 **You need:** the lidar on the arm, and **Lidar** chosen in **TOOL**: see
-[Change the tool](change-the-tool.md). On the arm on the screen, the
+[Arm Tools](change-the-tool.md). On the arm on the screen, the
 scans come from a lidar in the simulation; on the real arm, from the real
 one. Nothing else needs setting.
 
@@ -20,7 +20,7 @@ one. Nothing else needs setting.
           on the real arm
     - [ ] Replace the "Photo needed" box with a picture
 
-## What the scan looks like on screen
+## Scan Display
 
 - **In the ARM VIEW:** the dots the lidar has kept, in rainbow colours by
   how high they are; its newest slice, in green; and its laser beams, as
@@ -31,7 +31,7 @@ one. Nothing else needs setting.
 
 !!! photo "Photo needed: the ARM VIEW with a scan of the enclosure in it"
 
-## Start and pause a scan
+## Starting and Pausing
 
 A scan starts **paused**: the slice and the beams show, but no dots are
 kept.
@@ -41,7 +41,7 @@ kept.
 - **Pause scan** (the Open button) stops keeping them. The dots already
   kept stay.
 
-## Three ways to scan
+## Scan Modes
 
 The lidar measures well only while it is still, so the station keeps a
 scan only once the arm has stopped for half a second. Choose how the arm
@@ -53,7 +53,7 @@ stops in **SCAN OPTIONS**, beside TOOL:
 | **Semi-auto scan** | The station. Hold a control and the arm moves in short steps, stopping by itself to scan between them. Chosen until another is. |
 | **Automatic scan** | The arm, by itself: press **SCAN THE ROOM**. |
 
-### SCAN THE ROOM: the arm scans by itself
+### SCAN THE ROOM
 
 With **Automatic scan** chosen, **SCAN THE ROOM** shows beside SCAN
 OPTIONS. Press it, and the arm stands up and turns its wrist round,
@@ -68,7 +68,7 @@ was paused. Keep hands clear.
   any of them would meet the invisible walls, the scan does not start,
   rather than stopping halfway.
 
-## How long the dots are kept
+## Scan Memory
 
 Also in **SCAN OPTIONS**:
 

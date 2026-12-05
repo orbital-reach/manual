@@ -1,14 +1,14 @@
-# Words used in this manual
+# Glossary
 
 Every name this manual uses for a part of the exhibit, a button, or a
 window, in alphabetical order. Names in CAPITALS are written exactly as
 they appear on the station's screens. If you are new to the exhibit, read
-[Start here](start-here.md) first: it shows how the parts fit together.
+[Project Background](start-here.md) first: it shows how the parts fit together.
 
 **ARM POSES**
 :   A menu at the top of the ARM VIEW, with **GO HOME** and **GO TO REST
     POSE**. Its **SET** items, for teachers, change where home and rest
-    are. See [Change the tool](operate/change-the-tool.md#home-and-rest-for-each-tool).
+    are. See [Arm Tools](operate/change-the-tool.md#home-and-rest-for-each-tool).
 
 **Arm on the screen** (also *the simulation*)
 :   A copy of the real arm, drawn by the computer, that moves like the
@@ -31,7 +31,7 @@ they appear on the station's screens. If you are new to the exhibit, read
 
 **Block coding**
 :   Students moving the arm on the screen with a program made of blocks,
-    as in Scratch. See [Block coding](operate/block-coding.md).
+    as in Scratch. See [Block Coding](operate/block-coding.md).
 
 **Briefing**
 :   The first page of a mission: what the mission is about.
@@ -43,7 +43,7 @@ they appear on the station's screens. If you are new to the exhibit, read
 
 **Cameras window**
 :   The window, on one of the two monitors, that shows the camera
-    pictures. See [What's on the two monitors](operate/the-screens.md#the-cameras-window).
+    pictures. See [Screen Layout](operate/the-screens.md#the-cameras-window).
 
 **CONTROLS**
 :   The sliders, sticks and buttons in the main window that move the arm.
@@ -78,7 +78,7 @@ they appear on the station's screens. If you are new to the exhibit, read
 **Game controller**
 :   A Logitech controller, like a games console's, plugged into the
     station computer. It starts switched off: press the **Logitech**
-    button in its middle. See [Move the arm](operate/control-the-arm.md#the-game-controller).
+    button in its middle. See [Arm Controls](operate/control-the-arm.md#the-game-controller).
 
 **Gripper**
 :   The tool most often on the end of the arm: a pair of jaws that open
@@ -133,7 +133,7 @@ they appear on the station's screens. If you are new to the exhibit, read
 :   The strip of messages along the bottom of the main window. Its big
     line is green when all is well, yellow for something to watch, and red
     when something is wrong. Click a message to see what it means. See
-    [What the MISSION LOG says](fix/messages.md).
+    [MISSION LOG Messages](fix/messages.md).
 
 **Mode**
 :   How the controls move the arm: **Manual mode**, **Assisted mode** or
@@ -193,7 +193,7 @@ they appear on the station's screens. If you are new to the exhibit, read
 **Tool**
 :   What is on the end of the arm: a gripper, the magnet, the lidar, or
     nothing. **TOOL**, in the ARM VIEW, tells the station which. See
-    [Change the tool](operate/change-the-tool.md).
+    [Arm Tools](operate/change-the-tool.md).
 
 **Trailer**
 :   Where the exhibit is kept: the enclosure and the students' desk.

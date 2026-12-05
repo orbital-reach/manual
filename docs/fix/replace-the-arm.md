@@ -1,4 +1,4 @@
-# Replace the arm
+# Arm Replacement
 
 The arm's motors can wear out. When they do, a new arm is bought and swapped
 in, and everything else moves across from the old one: its printed end with
@@ -27,16 +27,16 @@ whatever opens the arm's base bolts and the plate's screws.
     280s (M5, Pi, and the rest) look the same but have a different computer,
     and the station cannot use them.
 
-## Rest the arm and switch everything off
+## Resting and Powering Down
 
 1. Open **ARM POSES** in the ARM VIEW and press **GO TO REST POSE**. Wait
    for the arm to stop. (A worn-out arm may not get there: then skip this.)
-2. Press **SHUT DOWN** and follow [End the day](../operate/end-the-day.md).
+2. Press **SHUT DOWN** and follow [Daily Shutdown](../operate/end-the-day.md).
 3. Double-click **Power Switches** on the desktop and check the **REAL
    ARM** row says **PLUG OFF**
    ([Power Switches](arm-wont-switch-on.md#power-switches)).
 
-## Mark everything, then take the old arm out
+## Removing the Old Arm
 
 The floor of the enclosure lifts off in two halves, once everything on it
 has been taken off. The arm's base and its cords are underneath.
@@ -47,7 +47,7 @@ has been taken off. The arm's base and its cords are underneath.
 2. **Label every cord with tape**, with a number, and write the same number
    beside the socket it came out of. The two cameras matter most: each
    must go back in its own socket on the USB strip, and the strip in its
-   own socket on the arm. See [The arm's cords](../hardware/arm-cords.md).
+   own socket on the arm. See [Arm Cords](../hardware/arm-cords.md).
 3. **Mark where the arm stands.** Put tape on the floor along two sides of
    the arm's base, and an arrow showing which way it faces.
 
@@ -58,25 +58,25 @@ has been taken off. The arm's base and its cords are underneath.
 
 4. Unplug the arm's cords.
 5. **Take the end plate off whole**, with the tool on it: see
-   [The arm's end plate](../hardware/arm-end.md#take-it-off). Put it
+   [Arm End Plate](../hardware/arm-end.md#take-it-off). Put it
    somewhere safe with its screws.
 6. Undo the base and lift the old arm out.
 
-## Put the new arm in
+## Installing the New Arm
 
 1. Stand it on the marks, facing the arrow, and fix the base down as the
    old one was.
 2. **Push the arm's own power button in and leave it in.** The smart plug
    switches the arm on and off; the button never does.
-3. Put the end plate on: [The arm's end plate](../hardware/arm-end.md#put-it-on).
-4. Plug the cords back in by their labels: [The arm's cords](../hardware/arm-cords.md).
+3. Put the end plate on: [Arm End Plate](../hardware/arm-end.md#put-it-on).
+4. Plug the cords back in by their labels: [Arm Cords](../hardware/arm-cords.md).
 5. Leave the floor off until step 5 says everything is found, in case a
    cord needs moving.
 
 !!! danger "Cords only with the power off"
     Plug and unplug the arm's cords only while its plug is OFF.
 
-## Switch the new arm on
+## Powering On the New Arm
 
 1. Check the **router** is on: the arm and the station computer talk
    through it.
@@ -85,14 +85,14 @@ has been taken off. The arm's base and its cords are underneath.
 3. **Wait two minutes** for the arm's computer to start. Its own screen,
    if one is plugged in, shows a desktop when it is ready.
 
-## Run the set-up program
+## Set-Up Program { #run-the-set-up-program }
 
 The station must be **closed** (it is, after SHUT DOWN).
 
 1. On the station computer, press **Ctrl+Alt+T**. A terminal window opens.
 2. Copy this command with the copy button at the top right of the box,
    paste it into the terminal with **Ctrl+Shift+V**, and press **Enter**.
-   More: [Type a command in the terminal](type-a-command.md).
+   More: [Terminal Commands](type-a-command.md).
 
     ```bash
     ~/arm_ws/scripts/new_arm_setup.py
@@ -128,7 +128,7 @@ Every line it prints starts with a mark:
 It keeps a record of each run. Its last line says where, in a folder called
 `new_arm_setup`. If you ask for help, send that file.
 
-### What it does
+### What the Program Does
 
 Nothing on the arm moves. It:
 
@@ -145,7 +145,7 @@ Nothing on the arm moves. It:
   expects, and the cameras, the flashlight's board and the lidar are found
   on the USB strip.
 
-### If it says FAIL
+### FAIL Results
 
 | It says | Do this |
 |---|---|
@@ -157,10 +157,10 @@ Nothing on the arm moves. It:
 | *The arm did not come back at 192.168.50.2* | In Power Switches, TURN OFF the REAL ARM, wait 10 seconds, TURN ON, wait two minutes, and run the program again. |
 | *Wrist camera: NOT FOUND in its socket* (or *Overhead camera*) | That camera's cord is not in its own socket on the USB strip. The line says where cameras were found instead. Switch the arm off, swap the cords, switch on, and check again (below). |
 | *Flashlight and door board: NOT FOUND* | Its USB cord is not in the strip, or not pushed fully in. |
-| *The motors did not answer* | See whether the arm is stiff or floppy: [The arm is floppy](arm-is-floppy.md). |
+| *The motors did not answer* | See whether the arm is stiff or floppy: [Floppy Arm](arm-is-floppy.md). |
 | *Elephant's relay program ... is not on this arm* | The new arm's software is not the version the station knows. Call for help, and send the record file. |
 
-### Check again, without changing anything
+### Re-Checking
 
 This only looks. Use it after moving a cord, or any day the arm seems
 wrong. The station must be closed. Press **Ctrl+Alt+T**, paste this with
@@ -170,7 +170,7 @@ wrong. The station must be closed. Press **Ctrl+Alt+T**, paste this with
 ~/arm_ws/scripts/new_arm_setup.py --check
 ```
 
-## The first flight
+## First Flight Test
 
 1. Put the floor back.
 2. Open the station. Check **TOOL** names the tool on the arm.
@@ -187,12 +187,12 @@ wrong. The station must be closed. Press **Ctrl+Alt+T**, paste this with
         nearly the same places as the old one did, but nobody has measured
         how nearly. If the plate comes close to the arm or the floor, press
         **STOP**, move the arm somewhere safe, and set home and rest again
-        ([Set a new home or rest pose](../operate/change-the-tool.md#set-a-new-home-or-rest-pose)).
+        ([Setting Home and Rest Poses](../operate/change-the-tool.md#set-a-new-home-or-rest-pose)).
 
 6. Try **Open** and **Close** for a gripper, the flashlight slider, and a
    short drive.
 
-## For the engineers
+## Engineering Notes
 
 The program is `scripts/new_arm_setup.py` in the code. What it changes on
 the arm, how to undo each change, and what it cannot carry across (the old

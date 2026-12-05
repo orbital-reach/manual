@@ -1,4 +1,4 @@
-# Type a command in the terminal
+# Terminal Commands
 
 A few jobs in this manual are done with a command in a window called the
 **terminal**: checking the arm's cords, for example. Copy the command from
@@ -10,7 +10,7 @@ any other computer running Ubuntu.
           copy button shows at the top right of a grey command box, and
           that what it copies pastes into the terminal whole
 
-## Run a command
+## Running a Command
 
 1. **Open a terminal:** press **Ctrl+Alt+T**. A window opens, with a line
    that ends in **$**. Commands go after the **$**.
@@ -32,7 +32,7 @@ letter counts.
     Closing the window stops a command that is still running. Wait for the
     new line ending in **$**, then close it.
 
-## Keys in the terminal
+## Terminal Keys
 
 | Key | Does |
 |---|---|
@@ -41,13 +41,13 @@ letter counts.
 | **Ctrl+C** | **stops** the command that is running. In the terminal it does not copy |
 | **↑** (up arrow) | brings back the last command, to run it again |
 
-## If it asks for a password
+## Password Prompts
 
 A line like **[sudo] password for ...:** asks for this computer's own
 password, the one you log in with. Type it and press **Enter**. **Nothing
 shows while you type it**, not even dots: that is normal.
 
-## If it says something went wrong
+## Error Messages
 
 | It says | What happened | Do this |
 |---|---|---|

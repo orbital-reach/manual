@@ -11,7 +11,7 @@ mostly in Python.
     - [ ] Decide where someone new finds the code and the engineering
           notes, and who gives them access
 
-## What runs where
+## Computers and Their Roles
 
 | Computer | Runs |
 |---|---|
@@ -22,7 +22,7 @@ mostly in Python.
 | **Smart plugs** | Switched by the station computer, over Wi-Fi. |
 | **Control panel** | A small computer of its own, which reads the panel's sticks and switches. Still being built. |
 
-## How a command reaches the arm
+## Command Path
 
 ```text
 on-screen controls ─┐
@@ -42,7 +42,7 @@ a different last step. On the screen, a simulation (Gazebo) follows the
 arm and draws the cameras window's SIMULATION views, with each mission's
 scene.
 
-## The packages
+## Packages
 
 The code is one ROS 2 workspace, `~/arm_ws`, in ten packages:
 
@@ -59,7 +59,7 @@ The code is one ROS 2 workspace, `~/arm_ws`, in ten packages:
 | `arm_interfaces` | the project's own ROS message types |
 | `arm_moveit_config` | MoveIt's set-up for the arm |
 
-### Rules the code keeps
+### Code Rules
 
 - `/joy` is the only way anything drives the arm.
 - The station's windows never touch hardware. They ask, and a separate
@@ -68,7 +68,7 @@ The code is one ROS 2 workspace, `~/arm_ws`, in ten packages:
 - The windows can run with no screen at all, so nearly everything can be
   tested on its own.
 
-## Where the station keeps its things
+## Station Data Folders
 
 | Folder on the station computer | Holds |
 |---|---|
@@ -81,7 +81,7 @@ start with a dot).
 
 **Make a backup.** With the station closed, paste this into a terminal
 (**Ctrl+Alt+T**, then **Ctrl+Shift+V**, then **Enter**:
-[Type a command in the terminal](../fix/type-a-command.md)). It puts both
+[Terminal Commands](../fix/type-a-command.md)). It puts both
 folders into one file, `station-backup.tar.gz`, in the Home folder, and
 its last line shows the file. Copy that file to a USB stick.
 
@@ -100,11 +100,11 @@ cd ~ && tar xzf ~/station-backup.tar.gz
 On a new computer, check `~/.config/arm_station/ros.env` afterwards (step
 5 below): it holds the old computer's network set-up.
 
-## Set up a computer from scratch
+## Fresh Computer Setup { #set-up-a-computer-from-scratch }
 
 Paste each command into a terminal (**Ctrl+Alt+T**, then
 **Ctrl+Shift+V**, then **Enter**:
-[Type a command in the terminal](../fix/type-a-command.md)), and wait for
+[Terminal Commands](../fix/type-a-command.md)), and wait for
 it to finish before the next. A command that asks for a password wants
 this computer's own.
 
@@ -146,7 +146,7 @@ this computer's own.
 The camera computer has its own steps, in the engineering notes'
 camera runbook.
 
-## The engineering notes
+## Engineering Notes
 
 The project's own notes are kept with the code, in its `docs/` folder.
 They are written for whoever works on the code, and they record what was
@@ -163,7 +163,7 @@ measured, what was decided, and what went wrong. Start with:
 Most of the files there start with a **STATUS** line, saying whether what
 they say was measured or is still only planned.
 
-## This manual
+## Manual Repository
 
 This manual is its own small repository, in Markdown:
 <https://github.com/orbital-reach/manual>. Its

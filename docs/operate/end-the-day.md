@@ -1,4 +1,4 @@
-# End the day
+# Daily Shutdown
 
 After the last group: lower the arm, then press **SHUT DOWN**, which
 switches the arm, the camera computer and the room lights off and
@@ -12,7 +12,7 @@ closes the station. About **3 minutes**. You need the station
           left on? Add how.
     - [ ] Anything else to switch off or lock in the trailer
 
-## Lower the arm to its rest pose
+## Resting the Arm
 
 If the real arm is being controlled, open **ARM POSES** at the top of the
 ARM VIEW and press **GO TO REST POSE**. The arm goes home, then down into
@@ -24,9 +24,9 @@ its resting position. Wait for it to stop.
 
 If the controls are moving the arm on the screen, press **SWITCH TO REAL
 ARM** first, then GO TO REST POSE. See
-[The real arm and the arm on the screen](real-arm-and-screen-arm.md).
+[Real Arm and Simulation](real-arm-and-screen-arm.md).
 
-## Press SHUT DOWN
+## SHUT DOWN
 
 **SHUT DOWN** is at the top right of the main window.
 
@@ -41,7 +41,7 @@ then **GOODBYE**, and the station closes. It takes a minute or two.
 Next time, opening the station switches the arm and the cameras back on by
 itself.
 
-## If something is still busy
+## Still-Busy Warning
 
 If the arm or the cameras are in the middle of something, the station says
 **Something is still busy** and lists what. You can choose:
@@ -58,10 +58,10 @@ If the arm or the cameras are in the middle of something, the station says
 **Cancel**
 :   Goes back to the station.
 
-## If it says COULD NOT SHUT DOWN
+## COULD NOT SHUT DOWN
 
 The station stays open, and offers **BACK TO THE STATION**, **FORCE SHUT
 DOWN** or **CLOSE ANYWAY** (close it, and leave the rest as it is).
 Press **BACK TO THE STATION** and try SHUT DOWN again. If it still fails,
-see [The arm will not switch on](../fix/arm-wont-switch-on.md#power-switches),
+see [Arm Power Problems](../fix/arm-wont-switch-on.md#power-switches),
 which explains the Power Switches icon.

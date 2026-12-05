@@ -143,7 +143,7 @@ A blank line starts a new paragraph.
 2. Press **GO HOME**.
 3. Start the first mission.
 
-Stuck? See [Restart the station](../fix/restart-the-station.md).
+Stuck? See [Station Restart](../fix/restart-the-station.md).
 ```
 
 **You get:**
@@ -163,9 +163,9 @@ single Enter does *not* start a new line on the website.
 | a smaller heading under it | `### Smaller heading` |
 | a bullet point | `- item` |
 | a numbered step | `1. step` (the numbers count themselves) |
-| a link to another page | `[Start the day](start-the-day.md)` |
-| a link to a page in another section | `[Restart the station](../fix/restart-the-station.md)` |
-| a link to one heading on a page | `[step 3](start-the-day.md#connect-the-real-arm)` |
+| a link to another page | `[Daily Startup](start-the-day.md)` |
+| a link to a page in another section | `[Station Restart](../fix/restart-the-station.md)` |
+| a link to one heading on a page | `[step 3](start-the-day.md#connecting-the-real-arm)` |
 | a link to a website | `[GitHub](https://github.com)` |
 
 **Links** point at the `.md` file, starting from the folder of the page
@@ -362,7 +362,7 @@ cd ~/arm_manual
       have the program ask for it, or use a fixed folder name the page
       tells them to make (`~/Downloads/new-part`).
     - Before it, say to paste it into a terminal and press **Enter**, and
-      link to [Type a command in the terminal](docs/fix/type-a-command.md)
+      link to [Terminal Commands](docs/fix/type-a-command.md)
       (from a page in `docs/`, the link is relative, as in
       `../fix/type-a-command.md`). After it, say what it prints when it
       worked, and how long it takes.

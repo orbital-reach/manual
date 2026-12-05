@@ -40,9 +40,9 @@ For the students themselves, print the
 controls, and what to do if something goes wrong, in their words.
 
 To write your own missions, see
-[Make or change a mission](../operate/make-a-mission.md).
+[Mission Editing](../operate/make-a-mission.md).
 
-## Simulation missions: done on the screen { #simulation-missions }
+## Simulation Missions { #simulation-missions }
 
 Ten of the missions happen in the **simulation**: the things to pick up
 are only on the screen, in the cameras window's **SIMULATION** views. They

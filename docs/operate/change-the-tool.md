@@ -1,4 +1,4 @@
-# Change the tool on the end of the arm
+# Arm Tools
 
 The arm can carry one tool at a time on its end. You fit the tool by hand,
 then tell the station which one it is, with **TOOL** in the ARM VIEW.
@@ -18,17 +18,17 @@ then tell the station which one it is, with **TOOL** in the ARM VIEW.
     - [ ] Set a home and a rest pose for one tool, and check GO HOME and
           GO TO REST POSE go there
 
-## The tools you can fit
+## Available Tools
 
 | TOOL | What it is | The two buttons under the sticks say |
 |---|---|---|
 | **Flexible gripper** | soft fingers that close round a thing | **Open**, **Close** |
 | **Adaptive gripper** | fingers that shape themselves to what they hold | **Open**, **Close** |
-| **Lidar** | a spinning laser that measures the room: see [Scan the room with the lidar](scan-with-the-lidar.md) | **Pause scan**, **Record scan** |
+| **Lidar** | a spinning laser that measures the room: see [Lidar Scanning](scan-with-the-lidar.md) | **Pause scan**, **Record scan** |
 | **Magnet** | an electromagnet that picks up steel | **Magnet off**, **Magnet on** |
 | **Nothing** | the arm's bare end | **Open**, **Close**, which do nothing |
 
-## Change the tool, step by step
+## Changing the Tool
 
 1. **Put the arm to rest.** Open **ARM POSES** at the top of the ARM VIEW
    and press **GO TO REST POSE**. Wait for the arm to stop.
@@ -48,7 +48,7 @@ then tell the station which one it is, with **TOOL** in the ARM VIEW.
         Never plug or unplug a gripper's cable while the arm is on. The
         gripper's motor shares one line with all of the arm's motors, and a
         loose wire there stops the whole arm: see
-        [The arm is floppy](../fix/arm-is-floppy.md).
+        [Floppy Arm](../fix/arm-is-floppy.md).
 
 5. **Tell the station.** In the ARM VIEW, open **TOOL** and choose the
    tool you fitted. It asks for the PIN, then:
@@ -65,7 +65,7 @@ then tell the station which one it is, with **TOOL** in the ARM VIEW.
 
 The station remembers the tool, even after a restart.
 
-### If TOOL does not match the arm
+### TOOL Mismatch
 
 TOOL only tells the station what is fitted: it cannot see the tool. If
 the two differ, the arm in the ARM VIEW is wrong, and so are where the
@@ -78,15 +78,15 @@ If CONTROLS says *Could not start the arm with that tool*, check TOOL
 names the tool that is on the arm, then
 [restart the station](../fix/restart-the-station.md).
 
-### The tool during block code
+### Tools in Block Code
 
 A block program can give the **arm on the screen** a different tool
-(see [Block coding](block-coding.md)). TOOL still shows what is on the
+(see [Block Coding](block-coding.md)). TOOL still shows what is on the
 real arm, and resting the mouse on it says what the screen arm has. The
 screen arm gets the real arm's tool back when **BLOCK CODE** is switched
 off.
 
-## Using the magnet { #the-magnet }
+## The Magnet { #the-magnet }
 
 - **Magnet on** switches it on, and stays lit while it is on.
   **Magnet off** switches it off, and drops what it holds.
@@ -95,7 +95,7 @@ off.
   stays stuck either way: use Magnet off to drop it.
 - The magnet is always off when the station starts.
 
-## Each tool's home and rest positions { #home-and-rest-for-each-tool }
+## Home and Rest Positions { #home-and-rest-for-each-tool }
 
 Each tool has its own **home** (where **GO HOME** and **TURN ARM ON**
 take the arm) and its own **rest pose** (where **GO TO REST POSE** puts it
@@ -107,7 +107,7 @@ the tool chosen in TOOL.
 the ARM VIEW. GO TO REST POSE goes home first, then straight down into the
 rest pose. Pressing GO HOME again stops the arm on its way.
 
-### Set a new home or rest pose
+### Setting Home and Rest Poses { #set-a-new-home-or-rest-pose }
 
 You can set them only on the real arm. On the arm on the screen, the SET
 items are greyed, with the reason over them, for example *Real arm only:

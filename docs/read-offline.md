@@ -1,17 +1,17 @@
-# Read the manual without internet
+# Offline Copy
 
 The manual is a website, <https://orbital-reach.github.io/manual/>, and
 opens in any browser: on a computer, a tablet or a phone. Without
 internet, there are two other ways to read it.
 
-## On the station computer
+## On the Station Computer
 
 The trailer has no internet, so the station computer keeps its own copy.
 Double-click **Manual** on its desktop. Or choose **Open the teachers'
 manual...** in the station's **Options** menu, at the top right of the mission
 list.
 
-## On your own computer
+## On Your Own Computer
 
 Download the whole manual once, while you have internet, and read it from
 a folder after that.

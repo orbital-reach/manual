@@ -1,4 +1,4 @@
-# Block coding: students program the arm on the screen
+# Block Coding
 
 Students can drive the arm with a program made of blocks, the way Scratch
 works. The blocks are in **TurboWarp**, a Scratch editor that runs on the
@@ -17,7 +17,7 @@ the **arm on the screen**, never the real arm.
           switches to the simulation after the PIN
     - [ ] Replace each "Photo needed" box with a picture
 
-## Start block coding
+## Starting Block Code
 
 1. Press **BLOCK CODE**, at the top of the main window's right-hand side,
    just left of **SHUT DOWN**.
@@ -32,7 +32,7 @@ the **arm on the screen**, never the real arm.
 
 !!! photo "Photo needed: TurboWarp open on the Robot arm project"
 
-## Run a program
+## Running a Program
 
 - Click the **green flag** to run a program. The starter project already
   has a short one under the green flag, with a note beside it.
@@ -44,7 +44,7 @@ the **arm on the screen**, never the real arm.
   over the arm's picture, or in a speech bubble if the program is on a
   sprite.
 
-## Stop a program
+## Stopping a Program
 
 Any of these stops the program at once:
 
@@ -56,14 +56,14 @@ Any of these stops the program at once:
 **STOP BLOCK CODE** leaves TurboWarp open, so nothing a student made is
 lost; the arm just stops listening to it.
 
-## Save a student's program
+## Saving Student Programs
 
 The **Robot arm** project is put back as it was every time TurboWarp is
 opened, so every class starts from the same one. To keep a program, use
 TurboWarp's **File**, then **Save to your computer**, with a different
 name. Opening that file later brings the blocks back.
 
-## What each block does
+## Block Reference
 
 One **square** is 5 cm: one square of the floor grid. **x** is forward,
 **y** is left, and **z** is up, all measured from the arm's base.
@@ -84,14 +84,14 @@ it first in a program. The real arm's tool is never changed by a program.
 **The World blocks change only the simulation.** They never touch the
 room's real lights or the real arm.
 
-### Blocks that need a mission
+### Mission-Only Blocks
 
 The tower blocks, **move above the [thing]** and the lists of things need
 a mission with a simulation scene open, such as **Block Tower Training**,
 and the cameras window on **SIMULATION**. Without one, the block says what
 to do first. The World and Things blocks also work with no mission open.
 
-### Blocks that speak
+### Speech Blocks
 
 **say [phrase] out loud** picks from the station's own list of phrases,
 and the station's voice reads it. **say my own words** only shows while a
@@ -100,10 +100,10 @@ list's **Options** (it asks for the PIN). That lasts until the station
 closes. Rude words are refused, but no filter catches everything: turn it
 on only while you are watching.
 
-## If block code shows a message { #messages }
+## Block Code Messages { #messages }
 
 The MISSION LOG's block code messages, and what to do about each, are in
-[What the MISSION LOG says](../fix/messages.md#block-code).
+[MISSION LOG Messages](../fix/messages.md#block-code).
 
 If the station says **TurboWarp is not installed on this computer**, block
 code is on but there is nothing to make programs in: ask whoever looks

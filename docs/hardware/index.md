@@ -12,7 +12,7 @@ are dated: where a part is still being built, it says so.
     - [ ] After a power cut, whether opening the station switches the
           lights' plug back on, or it has to be switched on by hand
 
-## The parts, and what each does
+## Components
 
 | Part | What it does |
 |---|---|
@@ -23,30 +23,30 @@ are dated: where a part is still being built, it says so.
 | **Router** (TP-Link Archer) | The trailer's own network. The computers are cabled to it, and the smart plugs join its Wi-Fi. It has no internet. |
 | **Room lights** | LED strips, driven by a small controller board (an ESP32) through a lighting decoder. |
 | **Smart plugs** (three) | Let the station switch the arm, the camera computer and the room lights on and off. |
-| **Game controller** (Logitech F310) | One way for students to control the arm: see [Move the arm](../operate/control-the-arm.md#the-game-controller). |
+| **Game controller** (Logitech F310) | One way for students to control the arm: see [Arm Controls](../operate/control-the-arm.md#the-game-controller). |
 | **Control panel** | A panel of sticks, buttons and switches, with its own small computer. **Still being built.** |
 
-### The arm's cords and end plate
+### Arm Cords and End Plate
 
-- [The arm's cords](arm-cords.md): what plugs into the arm, and where.
-- [The arm's end plate](arm-end.md): the plate that carries the camera,
+- [Arm Cords](arm-cords.md): what plugs into the arm, and where.
+- [Arm End Plate](arm-end.md): the plate that carries the camera,
   the flashlight and the tools, how it goes together, and its parts to
   print.
-- [Replace the arm](../fix/replace-the-arm.md): when the arm wears out.
+- [Arm Replacement](../fix/replace-the-arm.md): when the arm wears out.
 
-### The tools on the end of the arm
+### Arm Tools
 
 The **TOOL** menu in the ARM VIEW lists what can be fitted: **Flexible
 gripper**, **Adaptive gripper**, **Lidar** (a spinning laser that measures
 distances in one flat slice; the station builds a 3D picture of the room
 from its slices as the arm moves it), **Magnet**, and **Nothing**. Change it only after fitting
-that tool; see [Change the tool](../operate/change-the-tool.md).
+that tool; see [Arm Tools](../operate/change-the-tool.md).
 
-### The flashlight and the door switch
+### Flashlight and Door Switch
 
 The **flashlight** is a small light on the arm, beside its camera. The
 **Flashlight** slider in CONTROLS dims it (see
-[Move the arm](../operate/control-the-arm.md#manual-mode)). It is
+[Arm Controls](../operate/control-the-arm.md#manual-mode)). It is
 wired to a small controller board (an ESP32), which is plugged into the
 arm's own computer, so the station can reach it only while the arm is on.
 The magnet is switched by the same board.
@@ -64,11 +64,11 @@ DOOR IS OPEN** or **THE DOOR IS SHUT**.
     - [ ] Photos of the flashlight, the board, and the door switch
     - [ ] Whether the door's messages appear on the station in the trailer
 
-## Power: the three smart plugs
+## Power and Smart Plugs
 
 The station switches three smart plugs by itself. You can also switch
 them from the **Power Switches** icon while the station is closed (see
-[The arm will not switch on](../fix/arm-wont-switch-on.md#power-switches)).
+[Arm Power Problems](../fix/arm-wont-switch-on.md#power-switches)).
 
 | Smart plug | Powers | After a power cut |
 |---|---|---|
@@ -83,7 +83,7 @@ start of every day.
     Use **RESTART CAMERAS**, or SHUT DOWN, which switch it off safely
     first.
 
-### Switching everything on by hand
+### Manual Power-On Order
 
 If everything is off at the wall, switch on in this order. The router
 comes first, because every computer gets its network address from it.
@@ -94,7 +94,7 @@ comes first, because every computer gets its network address from it.
    computer on through their plugs when it opens, and the camera hub may
    be switched on before or after the camera computer.
 
-## Network: the trailer's router
+## Network
 
 The station computer, the camera computer and the arm are cabled to the
 trailer's own router, and the smart plugs join its Wi-Fi. There is no
@@ -107,7 +107,7 @@ public website. They are in the project's engineering notes.
     - [ ] Decide where teachers can find the network details if they need
           them (not on this website)
 
-## Pages still to come
+## Planned Pages
 
 - **Mechanical:** assembly instructions, the parts list (BOM) with
   suppliers, and the enclosure

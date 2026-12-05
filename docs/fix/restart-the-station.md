@@ -1,4 +1,4 @@
-# Restart the station
+# Station Restart
 
 Several MISSION LOG messages tell the students to "ask a grown-up to
 restart the station". This is how. About **5 minutes**.
@@ -7,9 +7,9 @@ restart the station". This is how. About **5 minutes**.
    still moves, open **ARM POSES** and press **GO TO REST POSE**. Wait for
    it to stop.
 2. **Press SHUT DOWN** (top right of the main window), type the PIN, and
-   press **Yes**. Wait for **GOODBYE**. See [End the day](../operate/end-the-day.md).
+   press **Yes**. Wait for **GOODBYE**. See [Daily Shutdown](../operate/end-the-day.md).
 3. **Open it again**: double-click **Arm Station**, and follow
-   [Start the day](../operate/start-the-day.md).
+   [Daily Startup](../operate/start-the-day.md).
 
 !!! danger "If the arm will not move to rest"
     SHUT DOWN switches the arm off where it is, and if it is standing up it
