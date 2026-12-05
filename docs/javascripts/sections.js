@@ -1,15 +1,19 @@
-/* Numbers each page's sections and lets them fold.
+/* Numbers each page's sections and lets them fold, and numbers the menu.
 
    On a page with two or more ## headings, each ## gets a number (1, 2, 3)
    and each ### under it a letter (2a, 2b), on the page and in the "On this
    page" list. Clicking a heading folds its section away; clicking it again
    opens it. Every section starts open.
 
+   In the menu on the left, every entry after Home gets a number (4 Operate)
+   and each page inside a section a letter (4a, 4b), in the order of `nav`
+   in zensical.toml. These numbers are not the page's own section numbers.
+
    The Markdown is untouched: nobody types the numbers, and a heading added
    or moved renumbers the rest. A page turns the numbers off (keeping the
    folds) with a class on its title line:
 
-       # The control panel { .no-section-numbers }
+       # The control panel, part by part { .no-section-numbers }
 
    Styling is in stylesheets/extra.css, under "Sections that fold". */
 
@@ -28,11 +32,20 @@
     return s;
   }
 
-  function numberSpan(text) {
+  function numberSpan(text, kind) {
     var span = document.createElement('span');
-    span.className = 'fold-num';
+    span.className = 'fold-num' + (kind ? ' fold-num--' + kind : '');
     span.textContent = text;
     return span;
+  }
+
+  // number | words, so a long entry in a list wraps under its words
+  function prefixLabel(label, number, kind) {
+    var words = document.createElement('span');
+    while (label.firstChild) words.appendChild(label.firstChild);
+    label.appendChild(numberSpan(number, kind));
+    label.appendChild(words);
+    label.classList.add('fold-numbered');
   }
 
   function setOpen(fold, open) {
@@ -90,13 +103,7 @@
       var sel = '.md-nav--secondary a.md-nav__link[href="#' +
         (window.CSS && CSS.escape ? CSS.escape(heading.id) : heading.id) + '"]';
       document.querySelectorAll(sel).forEach(function (link) {
-        // number | words, so a long entry wraps under its words
-        var label = link.querySelector('.md-ellipsis') || link;
-        var words = document.createElement('span');
-        while (label.firstChild) words.appendChild(label.firstChild);
-        label.appendChild(numberSpan(number));
-        label.appendChild(words);
-        label.classList.add('fold-numbered');
+        prefixLabel(link.querySelector('.md-ellipsis') || link, number);
       });
     }
     return fold;
@@ -172,9 +179,74 @@
     });
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
+  // The words of an entry's own links in the menu: the page's link, a
+  // section's name, and on a phone the current page's second link (the one
+  // that opens its "On this page" list). Not the entries under it.
+  function ownLabels(item) {
+    var labels = [];
+    item.querySelectorAll(':scope > .md-nav__link, ' +
+                          ':scope > .md-nav__container > .md-nav__link')
+      .forEach(function (link) {
+        var label = link.querySelector(':scope > .md-ellipsis');
+        if (label) labels.push(label);
+      });
+    return labels;
+  }
+
+  function numberMenu() {
+    var list = document.querySelector('.md-nav--primary > .md-nav__list');
+    if (!list) return;
+    var logo = document.querySelector('a.md-logo');
+    var home = logo ? logo.href : null;
+    var tabNumbers = {};
+    var n = 0;
+    list.querySelectorAll(':scope > .md-nav__item').forEach(function (item) {
+      var link = item.querySelector(':scope > a.md-nav__link, ' +
+                                    ':scope > .md-nav__container > a.md-nav__link');
+      if (link && link.href === home) return;         // Home: the cover
+      n += 1;
+      var number = String(n);
+      ownLabels(item).forEach(function (label) {
+        prefixLabel(label, number, 'menu');
+      });
+      if (link) tabNumbers[link.href] = number;
+
+      // A section's pages. Not the current page's own "On this page" list,
+      // which a phone shows here too.
+      var sub = item.querySelector(':scope > nav.md-nav:not(.md-nav--secondary)');
+      if (!sub) return;
+      // A phone shows the section's name over its pages: number it too.
+      var title = sub.querySelector(':scope > .md-nav__title');
+      if (title) {
+        var words = Array.prototype.filter.call(title.childNodes, function (c) {
+          return c.nodeType === 3 && c.textContent.trim();
+        })[0];
+        if (words) title.insertBefore(numberSpan(number, 'menu'), words);
+      }
+      var k = 0;
+      sub.querySelectorAll(':scope > .md-nav__list > .md-nav__item')
+        .forEach(function (page) {
+          k += 1;
+          ownLabels(page).forEach(function (label) {
+            prefixLabel(label, number + letters(k), 'menu-page');
+          });
+        });
+    });
+    // Tabs across the top, if they are ever turned on: the same numbers.
+    document.querySelectorAll('a.md-tabs__link').forEach(function (tab) {
+      var number = tabNumbers[tab.href];
+      if (number) tab.insertBefore(numberSpan(number), tab.firstChild);
+    });
+  }
+
+  function start() {
+    numberMenu();
     init();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start);
+  } else {
+    start();
   }
 })();

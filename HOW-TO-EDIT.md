@@ -526,7 +526,15 @@ So click your new entry once in the browser.
 The names with an arrow in the left menu (**Operate**, **Fix &
 maintain**, **Teach**…) are sections. Each is a folder in `docs/`. The
 arrow opens and closes the list of the section's pages; the section
-holding the page you are reading opens by itself. To add one, say
+holding the page you are reading opens by itself.
+
+The menu numbers itself, in the order of `nav` in `zensical.toml`: every
+entry after Home gets a number, and each page inside a section a letter
+(**4** Operate, **4b** Start the day). Don't type them; moving an entry in
+`nav` renumbers the rest. These are not the page's own section numbers
+(section 3).
+
+To add a section, say
 **Workshop**:
 
 1. **Make a folder:** `docs/workshop/`.
