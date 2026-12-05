@@ -85,7 +85,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background-color: var(--md-default-fg-color--lighter);
+  background-color: var(--md-default-fg-color--light);
   -webkit-mask: var(--md-details-icon) center / 0.75rem no-repeat;
   mask: var(--md-details-icon) center / 0.75rem no-repeat;
   transition: transform 0.25s, background-color 0.25s;
@@ -104,7 +104,12 @@
 /* Wider screens have more margin: the arrow moves out with it. */
 @media screen and (min-width: 76.25em) {
   .md-typeset .fold-toggle {
-    left: -1.1rem;
+    left: -1.15rem;
+    width: 1rem;
+  }
+  .md-typeset .fold-toggle::before {
+    -webkit-mask-size: 1rem;
+    mask-size: 1rem;
   }
 }
 
