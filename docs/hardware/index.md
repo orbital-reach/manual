@@ -32,7 +32,7 @@ are dated: where a part is still being built, it says so.
 - [Arm End Plate](arm-end.md): the plate that carries the camera,
   the flashlight and the tools, how it goes together, and its parts to
   print.
-- [Arm Replacement](../fix/replace-the-arm.md): when the arm wears out.
+- [Arm Replacement](../maintain/replace-the-arm.md): when the arm wears out.
 
 ### Arm Tools
 
@@ -71,7 +71,7 @@ DOOR IS OPEN** or **THE DOOR IS SHUT**.
 
 The station switches three smart plugs by itself. You can also switch
 them from the **Power Switches** icon while the station is closed (see
-[Arm Power Problems](../fix/arm-wont-switch-on.md#power-switches)).
+[Power Switches Icon](../maintain/power-switches.md)).
 
 | Smart plug | Powers | After a power cut |
 |---|---|---|
@@ -82,7 +82,7 @@ them from the **Power Switches** icon while the station is closed (see
 After a power cut, opening the station switches the arm back on, as at the
 start of every day. So does **RESTART EVERYTHING**, when the station shows
 **THE POWER WAS CUT**: see
-[Station Restart](../fix/restart-the-station.md#emergency-stop).
+[Station Restart](../maintain/restart-the-station.md#emergency-stop).
 
 !!! danger "Never pull the camera computer's power while it is running"
     Use **RESTART CAMERAS**, or SHUT DOWN, which switch it off safely

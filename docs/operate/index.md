@@ -51,7 +51,9 @@ arm.
 | [Block Coding](block-coding.md) | let students write a program of blocks, as in Scratch, that moves the arm on the screen. |
 | [Exploration Descent](exploration-descent.md) | offer a group that has finished its mission a short game while they wait: landing a spacecraft on a pad. |
 
-## Troubleshooting
+## Troubleshooting and Maintenance
 
-See [Troubleshooting & Maintenance](../fix/index.md): find what you see on the screen,
-and follow its page.
+When something goes wrong, see [Troubleshooting](../fix/index.md): find
+what you see on the screen, and follow its page. Restarting the station,
+switching its power from the desktop and replacing the arm are in
+[Maintenance](../maintain/index.md).

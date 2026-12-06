@@ -107,4 +107,4 @@ station that has strips. **TEST LIGHTS** is not shown.
 - The lights' smart plug stays off after a power cut, until the station
   starts. With the station closed, the **Power Switches** icon switches it
   on: **ROOM LIGHTS**, **TURN ON**. See
-  [Power Switches Icon](../fix/arm-wont-switch-on.md#power-switches).
+  [Power Switches Icon](../maintain/power-switches.md).

@@ -103,7 +103,7 @@ them from it.
 
 **To open the folder:** press **Ctrl+Alt+T**, paste this with
 **Ctrl+Shift+V**, and press **Enter**
-([Terminal Commands](../fix/type-a-command.md)). The folder
+([Terminal Commands](../maintain/type-a-command.md)). The folder
 opens in the file manager:
 
 ```bash

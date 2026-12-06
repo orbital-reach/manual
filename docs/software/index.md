@@ -35,7 +35,7 @@ start with a dot).
 
 **Make a backup.** With the station closed, paste this into a terminal
 (**Ctrl+Alt+T**, then **Ctrl+Shift+V**, then **Enter**:
-[Terminal Commands](../fix/type-a-command.md)). It puts both
+[Terminal Commands](../maintain/type-a-command.md)). It puts both
 folders into one file, `station-backup.tar.gz`, in the Home folder, and
 its last line shows the file. Copy that file to a USB stick.
 
@@ -58,7 +58,7 @@ On a new computer, check `~/.config/arm_station/ros.env` afterwards (step
 
 Paste each command into a terminal (**Ctrl+Alt+T**, then
 **Ctrl+Shift+V**, then **Enter**:
-[Terminal Commands](../fix/type-a-command.md)), and wait for
+[Terminal Commands](../maintain/type-a-command.md)), and wait for
 it to finish before the next. A command that asks for a password wants
 this computer's own.
 

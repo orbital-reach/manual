@@ -30,16 +30,16 @@ do.
 | **ALL SYSTEMS GO** | ready | nothing |
 | **ARM ONLINE** | the arm is listening and reporting where it is | nothing |
 | **WAKING UP THE ARM** | its controls are still starting | wait a few seconds |
-| **THE ARM DID NOT WAKE UP** | part of the arm's controls did not start | [restart the station](restart-the-station.md) |
-| **THE ARM IS NOT RESPONDING** | the arm stopped listening to the controls | [restart the station](restart-the-station.md) |
-| **LOST TRACK OF THE ARM** | the station cannot tell where the arm is, so it will not move it | check the arm's cables are plugged in, then [restart the station](restart-the-station.md) |
+| **THE ARM DID NOT WAKE UP** | part of the arm's controls did not start | [restart the station](../maintain/restart-the-station.md) |
+| **THE ARM IS NOT RESPONDING** | the arm stopped listening to the controls | [restart the station](../maintain/restart-the-station.md) |
+| **LOST TRACK OF THE ARM** | the station cannot tell where the arm is, so it will not move it | check the arm's cables are plugged in, then [restart the station](../maintain/restart-the-station.md) |
 | **EMERGENCY STOP IS ON** | someone pressed STOP | press **STOP** again to let the arm move |
 | **ARM AT THE INVISIBLE WALL** | it is as far as it may go that way | steer it back the other way |
 | **THE ARM IS PUSHING ON SOMETHING** | the arm feels something in its way | fine while picking something up; otherwise steer it back the way it came |
 | **ARM IS PUSHING HARD ON SOMETHING** | it pushed hard | let go of the controls, then steer it gently back |
 | **ARM HIT SOMETHING AND STOPPED** | it pushed hard and stopped itself | see [Arm Stopped](arm-stopped.md) |
 | **CONTROLS CONNECTED** | the controls reach the arm | nothing |
-| **CONTROLS UNPLUGGED** | the station cannot hear the controls | [restart the station](restart-the-station.md) |
+| **CONTROLS UNPLUGGED** | the station cannot hear the controls | [restart the station](../maintain/restart-the-station.md) |
 
 ## Real Arm Power
 
@@ -51,7 +51,7 @@ do.
 | **REAL ARM SWITCHING OFF** | the arm is switching off where it is | hands clear |
 | **REAL ARM OFF** | the real arm is off; the controls move the arm on the screen | **TURN ARM ON** if you need it |
 | **ARM POWER DID NOT WORK** | the arm could not be switched on or off | see [Arm Power Problems](arm-wont-switch-on.md) |
-| **COULD NOT SWITCH TO THE SCREEN** | the controls still move the real arm | try again; if it fails, [restart the station](restart-the-station.md) |
+| **COULD NOT SWITCH TO THE SCREEN** | the controls still move the real arm | try again; if it fails, [restart the station](../maintain/restart-the-station.md) |
 
 ## Device Connections { #network }
 
@@ -66,7 +66,7 @@ lines come back by themselves once the device answers again.
 | **NO CONTACT: CAMERA COMPUTER** | the camera computer is off, unplugged, or cut off | press **RESTART CAMERAS** (or **TURN CAMERAS ON**); see [No Camera Picture](no-camera-picture.md) |
 | **LIGHTS CONNECTED** | the station can reach the room lights | nothing |
 | **NO CONTACT WITH THE LIGHTS** | the lights' power or network cable may be out | check them; they come back by themselves |
-| **THE POWER WAS CUT** | the arm, the cameras and the lights stopped answering at once: the emergency stop was pressed, or the enclosure lost its power | when it is safe, release the emergency stop, then press **RESTART EVERYTHING**: see [Station Restart](restart-the-station.md#emergency-stop) |
+| **THE POWER WAS CUT** | the arm, the cameras and the lights stopped answering at once: the emergency stop was pressed, or the enclosure lost its power | when it is safe, release the emergency stop, then press **RESTART EVERYTHING**: see [Station Restart](../maintain/restart-the-station.md#emergency-stop) |
 | **THE POWER IS BACK** | everything that lost its power answers again | nothing |
 
 ## Cameras
@@ -111,4 +111,4 @@ lines come back by themselves once the device answers again.
 | **BLOCK CODE ON** / **OFF** | block code was switched on or off | nothing |
 | **PROGRAM CONNECTED** | a block program can move the arm | press the red stop sign in TurboWarp, or **STOP**, to stop it |
 | **PROGRAM NOT DRIVING** | TurboWarp was closed, or block code switched off | nothing |
-| **BLOCK CODE DISCONNECTED** | the part that runs block programs stopped | [restart the station](restart-the-station.md) |
+| **BLOCK CODE DISCONNECTED** | the part that runs block programs stopped | [restart the station](../maintain/restart-the-station.md) |

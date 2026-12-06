@@ -27,7 +27,7 @@ there stops the whole arm from answering.
 
 1. **Check that it really is floppy.** Gently try to move the arm's tip
    by hand. If it holds firm, this is not your problem: go back to
-   [Troubleshooting & Maintenance](index.md).
+   [Troubleshooting](index.md).
 
 2. **Switch the arm off.** Press **TURN ARM OFF** on the station. It asks
    for the station PIN, then asks you to confirm.

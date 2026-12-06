@@ -1,7 +1,7 @@
 # Arm Cords
 
 What plugs into the arm, and where. Use it when the arm is replaced
-([Arm Replacement](../fix/replace-the-arm.md)), or when a cord has come out.
+([Arm Replacement](../maintain/replace-the-arm.md)), or when a cord has come out.
 
 !!! check "To check: drafted by Claude from the project's notes"
     The notes say what connects to what, but not where each socket is on
@@ -99,11 +99,11 @@ With the station closed, the set-up program's check says whether each
 camera, the flashlight's board and the lidar are found, and where a camera
 is if it is in the wrong socket. It changes nothing. Press **Ctrl+Alt+T**,
 paste this with **Ctrl+Shift+V**, and press **Enter**
-([Terminal Commands](../fix/type-a-command.md)):
+([Terminal Commands](../maintain/type-a-command.md)):
 
 ```bash
 ~/arm_ws/scripts/new_arm_setup.py --check
 ```
 
-See [Arm Replacement](../fix/replace-the-arm.md#run-the-set-up-program)
+See [Arm Replacement](../maintain/replace-the-arm.md#run-the-set-up-program)
 for what it says.

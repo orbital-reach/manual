@@ -50,7 +50,7 @@ nav = [
           { "Exploration Descent" = "operate/exploration-descent.md" },
       ] },
   ] },
-  { "Troubleshooting & Maintenance" = [
+  { "Troubleshooting" = [
       "fix/index.md",
       { "Station Computer and Screens" = "fix/computer-and-screens.md" },
       { "MISSION LOG Messages" = "fix/messages.md" },
@@ -58,9 +58,13 @@ nav = [
       { "Arm Power Problems" = "fix/arm-wont-switch-on.md" },
       { "Floppy Arm" = "fix/arm-is-floppy.md" },
       { "No Camera Picture" = "fix/no-camera-picture.md" },
-      { "Station Restart" = "fix/restart-the-station.md" },
-      { "Arm Replacement" = "fix/replace-the-arm.md" },
-      { "Terminal Commands" = "fix/type-a-command.md" },
+  ] },
+  { "Maintenance" = [
+      "maintain/index.md",
+      { "Station Restart" = "maintain/restart-the-station.md" },
+      { "Power Switches Icon" = "maintain/power-switches.md" },
+      { "Terminal Commands" = "maintain/type-a-command.md" },
+      { "Arm Replacement" = "maintain/replace-the-arm.md" },
   ] },
   { "Mission Guides" = [
       "teach/index.md",
@@ -108,7 +112,7 @@ favicon = "assets/logo.png"
 features = [
   "content.action.edit",
   # A copy button on every grey command box, so a teacher pastes a command
-  # whole instead of typing it (docs/fix/type-a-command.md).
+  # whole instead of typing it (docs/maintain/type-a-command.md).
   "content.code.copy",
   "content.tooltips",
   "navigation.footer",

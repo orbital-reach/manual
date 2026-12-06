@@ -12,7 +12,7 @@ not, each step can be done by hand.
     - [ ] Started by its own button, does the computer show STANDBY, or
           the plain desktop?
     - [ ] Where the station's terminal window is while its windows are
-          up (for [Station Restart](restart-the-station.md#station-frozen))
+          up (for [Station Restart](../maintain/restart-the-station.md#station-frozen))
 
 ## Computer Stays Off { #computer-stays-off }
 

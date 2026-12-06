@@ -1,10 +1,13 @@
-# Troubleshooting & Maintenance
+# Troubleshooting
 
 Find what you see in the list, and follow its page. Each page starts with
 the quickest, safest thing to try. Most problems show first as a message
 in the **MISSION LOG**, the strip of messages along the bottom of the
 main window (see [Screen Layout](../operate/the-screens.md)), and
 [MISSION LOG Messages](messages.md) says what to do about each one.
+
+Jobs that are not the fix for one problem, like restarting the station or
+replacing the arm, are in [Maintenance](../maintain/index.md).
 
 ## Symptoms
 
@@ -15,9 +18,9 @@ main window (see [Screen Layout](../operate/the-screens.md)), and
 | The station computer does not come on | [Station Computer and Screens](computer-and-screens.md#computer-stays-off) |
 | A monitor stays dark | [Dark Screens](computer-and-screens.md#dark-screens) |
 | The screens stay on **STANDBY**, and the station does not open | [Station Not Opening](computer-and-screens.md#station-not-opening) |
-| The students are told to "restart the station", or several things stop working at once | [Station Restart](restart-the-station.md) |
-| The station does not respond, and SHUT DOWN does nothing | [Frozen Station](restart-the-station.md#station-frozen) |
-| **THE POWER WAS CUT** across the top of the screens | [Emergency Stop](restart-the-station.md#emergency-stop) |
+| The students are told to "restart the station", or several things stop working at once | [Station Restart](../maintain/restart-the-station.md) |
+| The station does not respond, and SHUT DOWN does nothing | [Frozen Station](../maintain/restart-the-station.md#station-frozen) |
+| **THE POWER WAS CUT** across the top of the screens | [Emergency Stop](../maintain/restart-the-station.md#emergency-stop) |
 
 ### Arm
 
@@ -56,20 +59,6 @@ main window (see [Screen Layout](../operate/the-screens.md)), and
 | The room lights do not come on, or do not change | [Room Lighting](../operate/room-lighting.md#lights-not-changing) |
 | The lidar's dots do not stay | [Lidar Scanning](../operate/scan-with-the-lidar.md#starting-and-pausing): press **Record scan** |
 | A simulation mission shows nothing to pick up | [Simulation Missions](../teach/index.md#simulation-missions): press **SWITCH TO SIMULATION** first |
-
-### Arm Replacement and Commands
-
-| What you see | Page |
-|---|---|
-| The arm has worn out, and a new one has come | [Arm Replacement](replace-the-arm.md) |
-| A page asks you to paste a command into the terminal | [Terminal Commands](type-a-command.md) |
-
-## Regular Care
-
-| How often | What | Page |
-|---|---|---|
-| *Every week* | *coming* | |
-| *Every term* | *coming* | |
 
 ## Getting Help { #when-to-call-for-help }
 

@@ -39,12 +39,19 @@ teach with it, and how to make new parts yourself.
     screens and controls, the sound, writing missions, the arm's tools,
     and block coding.
 
--   :material-wrench: **[Troubleshooting & Maintenance](fix/index.md)**
+-   :material-wrench: **[Troubleshooting](fix/index.md)**
 
     ---
 
     Something looks wrong? Find what you see on the screen or on the
     arm, and follow the steps.
+
+-   :material-hammer-wrench: **[Maintenance](maintain/index.md)**
+
+    ---
+
+    Restarting the station, switching its power from the desktop,
+    running a command, and replacing a worn-out arm.
 
 -   :material-school: **[Mission Guides](teach/index.md)**
 
@@ -86,8 +93,8 @@ teach with it, and how to make new parts yourself.
     This manual works without it. The station computer has its own copy,
     and you can download one for your own computer:
     [Offline Copy](read-offline.md). The
-    [Running the Exhibit](operate/index.md) and [Troubleshooting & Maintenance](fix/index.md)
-    sections are also printed in the binder kept with the exhibit.
+    [Running the Exhibit](operate/index.md), [Troubleshooting](fix/index.md)
+    and [Maintenance](maintain/index.md) sections are also printed in the binder kept with the exhibit.
 
 !!! check "To do before this page is true"
     - [ ] Put the manual's offline copy on the station computer

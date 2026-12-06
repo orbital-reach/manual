@@ -63,5 +63,4 @@ If the arm or the cameras are in the middle of something, the station says
 The station stays open, and offers **BACK TO THE STATION**, **FORCE SHUT
 DOWN** or **CLOSE ANYWAY** (close it, and leave the rest as it is).
 Press **BACK TO THE STATION** and try SHUT DOWN again. If it still fails,
-see [Arm Power Problems](../fix/arm-wont-switch-on.md#power-switches),
-which explains the Power Switches icon.
+see [Power Switches Icon](../maintain/power-switches.md).

@@ -76,7 +76,7 @@ where it is.
 
 If CONTROLS says *Could not start the arm with that tool*, check TOOL
 names the tool that is on the arm, then
-[restart the station](../fix/restart-the-station.md).
+[restart the station](../maintain/restart-the-station.md).
 
 ### Tools in Block Code
 
@@ -116,7 +116,7 @@ SWITCH TO REAL ARM first*.
 | *A joint is at the end of its travel...* | move the arm back a little, then try again |
 | *Not saved: part of the arm is outside its invisible walls...* (home only) | move the arm back inside, then try again |
 | *Not saved: on its way ... the arm would pass lower than it rests...* | for a home: pick one more nearly above the rest pose. For a rest pose: pick one the arm can come straight down into from home |
-| *The station cannot tell where the arm is right now...* | wait a moment and try again; if it says the same, [restart the station](../fix/restart-the-station.md) |
+| *The station cannot tell where the arm is right now...* | wait a moment and try again; if it says the same, [restart the station](../maintain/restart-the-station.md) |
 
 Choose a rest pose where the arm can safely go limp. TURN ARM OFF and SHUT
 DOWN switch the arm off wherever it is, and whether it stays put when its

@@ -34,7 +34,7 @@ whatever opens the arm's base bolts and the plate's screws.
 2. Press **SHUT DOWN** and follow [Daily Shutdown](../operate/end-the-day.md).
 3. Double-click **Power Switches** on the desktop and check the **REAL
    ARM** row says **PLUG OFF**
-   ([Power Switches](arm-wont-switch-on.md#power-switches)).
+   ([Power Switches Icon](power-switches.md)).
 
 ## Removing the Old Arm
 
@@ -157,7 +157,7 @@ Nothing on the arm moves. It:
 | *The arm did not come back at 192.168.50.2* | In Power Switches, TURN OFF the REAL ARM, wait 10 seconds, TURN ON, wait two minutes, and run the program again. |
 | *Wrist camera: NOT FOUND in its socket* (or *Overhead camera*) | That camera's cord is not in its own socket on the USB strip. The line says where cameras were found instead. Switch the arm off, swap the cords, switch on, and check again (below). |
 | *Flashlight and door board: NOT FOUND* | Its USB cord is not in the strip, or not pushed fully in. |
-| *The motors did not answer* | See whether the arm is stiff or floppy: [Floppy Arm](arm-is-floppy.md). |
+| *The motors did not answer* | See whether the arm is stiff or floppy: [Floppy Arm](../fix/arm-is-floppy.md). |
 | *Elephant's relay program ... is not on this arm* | The new arm's software is not the version the station knows. Call for help, and send the record file. |
 
 ### Check-Only Run

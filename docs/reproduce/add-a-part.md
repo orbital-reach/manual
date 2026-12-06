@@ -15,7 +15,7 @@ There are three ways to add a part, depending on what you have.
 [README](https://github.com/orbital-reach/manual#set-it-up-on-your-computer-once-ubuntu)
 says how to set one up. Each command below is pasted into a terminal
 (**Ctrl+Alt+T**) with **Ctrl+Shift+V**, then **Enter**:
-[Terminal Commands](../fix/type-a-command.md).
+[Terminal Commands](../maintain/type-a-command.md).
 
 1. From SolidWorks, export the part as **STL** (for printing) and **STEP**
    (for other CAD programs), and save its drawing as a **PDF**.

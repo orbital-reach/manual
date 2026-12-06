@@ -149,5 +149,6 @@ Some buttons are for teachers only, and ask for a number code first, the
 | learn the buttons on the two monitors | [Screen Layout](operate/the-screens.md) |
 | learn how the controls move the arm | [Arm Controls](operate/control-the-arm.md) |
 | choose missions for a class, and know what each teaches | [Mission Guides](teach/index.md) |
-| fix something that has gone wrong | [Troubleshooting & Maintenance](fix/index.md) |
+| fix something that has gone wrong | [Troubleshooting](fix/index.md) |
+| restart the station, or replace a worn-out arm | [Maintenance](maintain/index.md) |
 | look up a word | [Glossary](glossary.md) |
