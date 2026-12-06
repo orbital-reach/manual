@@ -6,9 +6,10 @@ small ESP32 board on the exhibit's Wi-Fi, over a DMX cable. DMX is the
 stage-lighting signal; here it runs on ordinary network patch cables. How
 the station chooses the lighting is on [Room Lighting](../operate/room-lighting.md).
 
+There are six strips. **Strip 3 is on the enclosure's floor**; the other
+five, Strips 1, 2, 4, 5 and 6, are on its ceiling.
+
 !!! check "To check: draft written by Claude from the engineering notes"
-    - [ ] Which wall or corner each strip lights. The station calls them
-          Strip 1 to Strip 6 until someone writes it down
     - [ ] The order of each output's four terminals as printed on our
           decoders. The close-up follows the decoder maker's drawing,
           whose print is too small to read the order from
@@ -20,7 +21,7 @@ the station chooses the lighting is on [Room Lighting](../operate/room-lighting.
     [Power Switches Icon](../maintain/power-switches.md). It powers the
     decoders, the strips and the lights board.
 
-![The lights board's TX2, VIN and GND pins go to a MAX485 module's DI, VCC and GND. The MAX485's A, B and GND go to terminals 1, 2 and 7 of an RJ45 breakout. A network patch cable goes from the breakout to decoder 1's DMX IN, and another from decoder 1's DMX OUT to decoder 2's DMX IN. Decoder 1, at DMX address 001, drives strips 1 to 4. Decoder 2, at address 013, drives strips 5 and 6; its outputs 3 and 4 are free. Below, one decoder's screw terminals close up: the 24 V supply's + and minus to POWER INPUT, and on each of the four outputs, terminals V+, R, G and B, which take a strip's +, R, G and B wires.](images/room-lights-wiring.svg)
+![The lights board's TX2, VIN and GND pins go to a MAX485 module's DI, VCC and GND. The MAX485's A, B and GND go to terminals 1, 2 and 7 of an RJ45 breakout. A network patch cable goes from the breakout to decoder 1's DMX IN, and another from decoder 1's DMX OUT to decoder 2's DMX IN. Decoder 1, at DMX address 001, drives strips 1 to 4. Strip 3 is on the enclosure's floor, the other five strips on its ceiling. Decoder 2, at address 013, drives strips 5 and 6; its outputs 3 and 4 are free. Below, one decoder's screw terminals close up: the 24 V supply's + and minus to POWER INPUT, and on each of the four outputs, terminals V+, R, G and B, which take a strip's +, R, G and B wires.](images/room-lights-wiring.svg)
 
 ## Lights Board to First Decoder
 
@@ -54,7 +55,7 @@ is ON.**
 
 | Decoder | Address | Switches down | Switches up | Its strips |
 |---|---|---|---|---|
-| 1 | 001 | 1 | 2 to 10 | Strips 1, 2, 3 and 4, on outputs 1 to 4 |
+| 1 | 001 | 1 | 2 to 10 | Strips 1, 2, 3 (the floor's) and 4, on outputs 1 to 4 |
 | 2 | 013 | 1, 3 and 4 | 2, and 5 to 10 | Strips 5 and 6, on outputs 1 and 2. Outputs 3 and 4 are free: the lights board already has Strips 7 and 8 for them |
 
 !!! warning "Switch 10 must be UP"

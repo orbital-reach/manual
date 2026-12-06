@@ -98,7 +98,7 @@
   <rect x="20" y="660" width="920" height="104" rx="8" fill="#ffffff" stroke="#c53030" stroke-width="2"/>
   <text x="40" y="686" font-weight="bold">Power</text>
   <text x="120" y="686" font-size="14"><tspan font-weight="bold">3.3 V</tspan> for the 74HC165s, the ADC and the 74HC595s: the Pi's pin 1, to both boards</text>
-  <text x="120" y="708" font-size="14"><tspan font-weight="bold">12 V</tspan> for the lights: the panel's power cable, through a glass fuse on the output board</text>
-  <text x="120" y="730" font-size="14"><tspan font-weight="bold">5 V</tspan> for the 74HCT125 and the MAX7219s: the terminal marked "+5.5V" <tspan fill="#b7791f">(fed from where: to check)</tspan></text>
-  <text x="120" y="752" font-size="14"><tspan font-weight="bold">The Pi</tspan>: its own micro-USB socket <tspan fill="#b7791f">(fed from where: to check)</tspan></text>
+  <text x="120" y="708" font-size="14"><tspan font-weight="bold">12 V</tspan> for the lights: their own 12 V supply, through a glass fuse on the output board</text>
+  <text x="120" y="730" font-size="14"><tspan font-weight="bold">5 V</tspan> for the 74HCT125 and the MAX7219s: the Pi's 5 V pins, through the terminal marked "+5.5V"</text>
+  <text x="120" y="752" font-size="14"><tspan font-weight="bold">The Pi</tspan>: its own 5 V supply, into its micro-USB socket. Both supplies plug into surge protector A</text>
 </svg>

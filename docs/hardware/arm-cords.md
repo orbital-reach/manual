@@ -14,8 +14,7 @@ What plugs into the arm, and where. Use it when the arm is replaced
           numbers are the ones the computer counts, which may not match
           any marking on the strip). The set-up program's check says
           whether each camera is in its own socket
-    - [ ] Where the flashlight's board is fixed, and where the vibration
-          sensor is
+    - [ ] Where the flashlight's board is fixed
     - [ ] A photo of the cable organiser, with the slack each cord needs
 
 !!! danger "Only with the arm's plug OFF"
@@ -39,7 +38,7 @@ All of this is in the lower chamber, under the floor.
 | the USB strip's power adapter | smart plug 2 | the USB strip | So the strip, and everything on it, goes off with the arm. |
 | network cable | the arm's network socket | the router, any socket | |
 | the USB strip | the arm's USB socket | | **Always the same socket on the arm.** |
-| flashlight board | the strip, any socket | | Also reads the door switch and the motion sensors, and drives the magnet. |
+| flashlight board | the strip, any socket | | Also reads the door switch and the motion sensor, and drives the magnet. |
 | wrist camera | the strip's **port 2** | | **Only its own socket**, or it shows STANDBY. |
 | overhead camera | the strip's **port 3** | | **Only its own socket**, or it shows STANDBY. |
 | lidar | the strip, any socket | | Only while the lidar is the tool on the arm. |
@@ -64,6 +63,7 @@ each have a name of their own, so they are found in any socket.
 | gripper's cable | the gripper | the socket on top of the arm | **Grippers only.** Never with the arm on: see [Arm Tools](../operate/change-the-tool.md). |
 | lidar's USB cable | the lidar | the strip, any socket | **Lidar only.** |
 | magnet's wires | the magnet | its driver board, wired to the flashlight board | **Magnet only.** |
+| vibration sensor's cord | nothing: the sensor is no longer fitted | the flashlight board, if still wired (to check) | **Not in use.** It is still in the cable organiser. |
 
 !!! photo "Photos needed"
     - The arm's end from above and from each side, with the camera's cable

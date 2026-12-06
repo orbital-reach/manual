@@ -6,8 +6,6 @@ are dated: where a part is still being built, it says so.
 
 !!! check "To check"
     - [ ] Where each part is, with a photo of each
-    - [ ] Where the station computer, its screens and the control panel
-          plug in (everything else: [Power and Network](power-and-network.md))
     - [ ] How many of the six cameras are fitted now
     - [ ] After a power cut, whether opening the station switches the
           lights' plug back on, or it has to be switched on by hand
@@ -37,15 +35,16 @@ are dated: where a part is still being built, it says so.
 ### Wiring Diagrams
 
 - [Power and Network](power-and-network.md): what each smart plug powers,
-  what the emergency stop cuts, and what is cabled to what.
+  what the emergency stop cuts, what is cabled to what, and the control
+  station's power and cables.
 - [Control Panel Wiring](control-panel-wiring.md): the panel's computer
-  and its two boards, which part and light is on which pin, and the
-  builders' drawing of the panel.
+  and its two boards, its schematic, drawn in KiCad, and which part and
+  light is on which pin.
 - [Room Lights Wiring](room-lights-wiring.md): the lights board, the two
   lighting decoders and the LED strips, and a test for one strip.
 - [Flashlight Board Wiring](flashlight-board-wiring.md): the small board
-  on the arm, with the flashlight, the door switch, the motion and
-  vibration sensors, and the magnet.
+  on the arm, with the flashlight, the door switch, the motion sensor and
+  the magnet.
 
 ### Arm Tools
 
@@ -94,8 +93,9 @@ them from the **Power Switches** icon while the station is closed (see
 | Plug 3 | the room lights (the decoders' 24 V supply, and the lights board), and the enclosure's two cooling fans | stays **off** |
 
 The emergency stop cuts all three plugs and the router; it does not cut
-the station computer or the control panel. Drawn, with everything on each
-plug: [Power and Network](power-and-network.md).
+the station computer or the control panel, which are on two surge
+protectors of their own under the control station. Drawn, with everything
+on each plug: [Power and Network](power-and-network.md).
 
 After a power cut, opening the station switches the arm back on, as at the
 start of every day. So does **RESTART EVERYTHING**, when the station shows

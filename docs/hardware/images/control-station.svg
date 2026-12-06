@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 760" width="960" height="760" font-family="Helvetica, Arial, sans-serif" font-size="15">
+  <title>The control station: its power, and the cables into the station computer</title>
+  <rect x="0" y="0" width="960" height="760" fill="#ffffff"/>
+
+  <!-- power -->
+  <text x="20" y="28" font-weight="bold" font-size="17">Power at the control station</text>
+
+  <rect x="20" y="44" width="200" height="60" rx="8" fill="#fff4d6" stroke="#b7791f" stroke-width="2"/>
+  <text x="120" y="80" text-anchor="middle" font-weight="bold">Wall socket</text>
+
+  <rect x="300" y="44" width="300" height="60" rx="8" fill="#fff4d6" stroke="#b7791f" stroke-width="2"/>
+  <text x="450" y="70" text-anchor="middle" font-weight="bold">Surge protector A</text>
+  <text x="450" y="90" text-anchor="middle" font-size="13" fill="#555">under the control station</text>
+
+  <path d="M 220 74 L 300 74" stroke="#b7791f" stroke-width="3" fill="none"/>
+
+  <!-- from A to the three things plugged into it -->
+  <path d="M 450 104 L 450 140" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <path d="M 122 140 L 810 140" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <path d="M 122 140 L 122 170" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <path d="M 357 140 L 357 170" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <path d="M 810 140 L 810 170" stroke="#b7791f" stroke-width="3" fill="none"/>
+
+  <rect x="20" y="170" width="205" height="76" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="122" y="194" text-anchor="middle" font-weight="bold" font-size="14">Panel computer's supply</text>
+  <text x="122" y="214" text-anchor="middle" font-size="13" fill="#555">5 V, into the Pi's</text>
+  <text x="122" y="230" text-anchor="middle" font-size="13" fill="#555">micro-USB socket</text>
+
+  <rect x="255" y="170" width="205" height="76" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="357" y="194" text-anchor="middle" font-weight="bold" font-size="14">Panel lights' supply</text>
+  <text x="357" y="214" text-anchor="middle" font-size="13" fill="#555">12 V, on the panel's</text>
+  <text x="357" y="230" text-anchor="middle" font-size="13" fill="#555">power cable</text>
+
+  <rect x="680" y="170" width="260" height="76" rx="8" fill="#fff4d6" stroke="#b7791f" stroke-width="2"/>
+  <text x="810" y="200" text-anchor="middle" font-weight="bold">Surge protector B</text>
+  <text x="810" y="222" text-anchor="middle" font-size="13" fill="#555">plugged into A</text>
+
+  <!-- the panel's two supplies -->
+  <path d="M 122 246 L 122 300" stroke="#97266d" stroke-width="3" fill="none"/>
+  <text x="132" y="278" font-size="13" fill="#97266d">5 V</text>
+  <path d="M 357 246 L 357 300" stroke="#97266d" stroke-width="3" fill="none"/>
+  <text x="367" y="278" font-size="13" fill="#97266d">12 V</text>
+  <rect x="20" y="300" width="440" height="60" rx="8" fill="#e8f0fb" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="240" y="325" text-anchor="middle" font-weight="bold">Control panel</text>
+  <text x="240" y="345" text-anchor="middle" font-size="13" fill="#555">5 V for its computer, 12 V for its lights</text>
+
+  <!-- from B to the three things plugged into it -->
+  <path d="M 810 246 L 810 276" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <path d="M 545 276 L 870 276" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <path d="M 545 276 L 545 300" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <path d="M 710 276 L 710 300" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <path d="M 870 276 L 870 300" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <rect x="470" y="300" width="150" height="60" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="545" y="325" text-anchor="middle" font-weight="bold" font-size="14">Station computer</text>
+  <text x="545" y="345" text-anchor="middle" font-size="13" fill="#555">its power</text>
+  <rect x="635" y="300" width="150" height="60" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="710" y="325" text-anchor="middle" font-weight="bold" font-size="14">Monitors</text>
+  <text x="710" y="345" text-anchor="middle" font-size="13" fill="#555">their power</text>
+  <rect x="800" y="300" width="140" height="60" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="870" y="325" text-anchor="middle" font-weight="bold" font-size="14">Speaker</text>
+  <text x="870" y="345" text-anchor="middle" font-size="13" fill="#555">its power</text>
+
+  <text x="20" y="396" font-size="14" fill="#c53030">Neither surge protector is behind the emergency stop: it does not cut the station computer or the control panel.</text>
+
+  <!-- cables -->
+  <text x="20" y="440" font-weight="bold" font-size="17">Cables into the station computer</text>
+
+  <rect x="360" y="456" width="240" height="234" rx="8" fill="#e8f0fb" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="480" y="578" text-anchor="middle" font-weight="bold" font-size="16">Station computer</text>
+
+  <rect x="20" y="456" width="230" height="44" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="135" y="483" text-anchor="middle" font-size="14">Monitors</text>
+  <path d="M 250 478 L 360 478" stroke="#2b6cb0" stroke-width="3" fill="none"/>
+  <text x="305" y="470" text-anchor="middle" font-size="12" fill="#2b6cb0">DisplayPort</text>
+
+  <rect x="20" y="512" width="230" height="44" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="135" y="539" text-anchor="middle" font-size="14">Keyboard and mouse</text>
+  <path d="M 250 534 L 360 534" stroke="#2b6cb0" stroke-width="3" fill="none"/>
+  <text x="305" y="526" text-anchor="middle" font-size="12" fill="#2b6cb0">USB</text>
+
+  <rect x="20" y="568" width="230" height="44" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="135" y="595" text-anchor="middle" font-size="14">Game controller</text>
+  <path d="M 250 590 L 360 590" stroke="#2b6cb0" stroke-width="3" fill="none"/>
+  <text x="305" y="582" text-anchor="middle" font-size="12" fill="#2b6cb0">USB</text>
+
+  <rect x="20" y="624" width="230" height="44" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="135" y="651" text-anchor="middle" font-size="14">Bluetooth and Wi-Fi adapters</text>
+  <path d="M 250 646 L 360 646" stroke="#2b6cb0" stroke-width="3" fill="none"/>
+  <text x="305" y="638" text-anchor="middle" font-size="12" fill="#2b6cb0">USB</text>
+
+  <rect x="710" y="456" width="230" height="44" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="825" y="477" text-anchor="middle" font-size="14">Router</text>
+  <text x="825" y="493" text-anchor="middle" font-size="12" fill="#555">in the enclosure</text>
+  <path d="M 600 478 L 710 478" stroke="#2b6cb0" stroke-width="3" fill="none"/>
+  <text x="655" y="470" text-anchor="middle" font-size="12" fill="#2b6cb0">network cable</text>
+
+  <rect x="710" y="512" width="230" height="44" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="825" y="533" text-anchor="middle" font-size="14">Control panel's computer</text>
+  <text x="825" y="549" text-anchor="middle" font-size="12" fill="#555">its Ethernet socket</text>
+  <path d="M 600 534 L 710 534" stroke="#2b6cb0" stroke-width="3" fill="none"/>
+  <text x="655" y="526" text-anchor="middle" font-size="12" fill="#2b6cb0">network cable</text>
+
+  <rect x="710" y="568" width="230" height="44" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="825" y="595" text-anchor="middle" font-size="14">Speaker</text>
+  <path d="M 600 590 L 710 590" stroke="#2b6cb0" stroke-width="3" fill="none"/>
+  <text x="655" y="582" text-anchor="middle" font-size="12" fill="#2b6cb0">audio cable</text>
+
+  <!-- key -->
+  <text x="20" y="728" font-weight="bold" font-size="14">Key</text>
+  <path d="M 70 723 L 120 723" stroke="#b7791f" stroke-width="3"/>
+  <text x="130" y="728" font-size="14">mains power</text>
+  <path d="M 250 723 L 300 723" stroke="#97266d" stroke-width="3"/>
+  <text x="310" y="728" font-size="14">low voltage (DC)</text>
+  <path d="M 460 723 L 510 723" stroke="#2b6cb0" stroke-width="3"/>
+  <text x="520" y="728" font-size="14">signal cable</text>
+</svg>

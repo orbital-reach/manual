@@ -30,13 +30,13 @@
   <text x="165" y="266" text-anchor="middle" font-size="13">one leg to D33, the other to GND</text>
   <path d="M 310 230 L 322 230 L 322 332 L 360 332" stroke="#4a5568" stroke-width="3" fill="none"/>
 
-  <!-- vibration sensor -->
+  <!-- the vibration sensor's cord -->
   <rect x="20" y="320" width="290" height="116" rx="8" fill="#ffffff" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 4"/>
-  <text x="165" y="346" text-anchor="middle" font-weight="bold">Vibration sensor</text>
-  <text x="165" y="366" text-anchor="middle" font-size="13" fill="#555">Phidgets 1104</text>
-  <text x="165" y="386" text-anchor="middle" font-size="13" fill="#b7791f">still fitted? to check</text>
-  <text x="165" y="408" text-anchor="middle" font-size="13">its signal to D34, through</text>
-  <text x="165" y="425" text-anchor="middle" font-size="13">two resistors (table below)</text>
+  <text x="165" y="346" text-anchor="middle" font-weight="bold">Vibration sensor's cord</text>
+  <text x="165" y="366" text-anchor="middle" font-size="13" fill="#555">the sensor is no longer fitted;</text>
+  <text x="165" y="383" text-anchor="middle" font-size="13" fill="#555">its cord is in the arm's cable bundle</text>
+  <text x="165" y="408" text-anchor="middle" font-size="13" fill="#b7791f">still wired to D34, VIN and GND?</text>
+  <text x="165" y="425" text-anchor="middle" font-size="13" fill="#b7791f">to check</text>
   <path d="M 310 397 L 360 397" stroke="#4a5568" stroke-width="3" fill="none" stroke-dasharray="6 4"/>
 
   <!-- motion sensor -->

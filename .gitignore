@@ -7,3 +7,5 @@ site/
 Thumbs.db
 desktop.ini
 .DS_Store
+# Python leaves these beside scripts/panel_schematic.py when it imports kicadlib.
+__pycache__/

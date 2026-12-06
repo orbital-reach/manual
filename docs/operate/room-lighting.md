@@ -1,9 +1,10 @@
 # Room Lighting
 
-LED strips above the rack light the inside of the enclosure, and the
-station chooses how they look: one lighting while no mission is open, and
-a lighting for each mission that has one of its own. They switch off with
-the rest of the exhibit at the end of the day.
+LED strips light the inside of the enclosure, five on its ceiling and
+one on its floor, and the station chooses how they look: one lighting
+while no mission is open, and a lighting for each mission that has one
+of its own. They switch off with the rest of the exhibit at the end of
+the day.
 
 !!! check "To check: draft written by Claude from the station's code"
     The station's lighting has been tested in its code, but these steps

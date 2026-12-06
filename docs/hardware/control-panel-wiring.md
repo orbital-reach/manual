@@ -3,47 +3,98 @@
 The control panel has its own small computer, a **Raspberry Pi 3 B+**, and
 two hand-soldered boards. The **input board** reads every switch, button,
 knob, stick and slider; the **output board** lights the lights and runs the
-three number displays. One of the panel's builders drew the panel as
-built. This page is a guide to that drawing, the places where the panel
-now differs from it, and which part is on which pin.
+three number displays. This page has the panel's **schematic**, drawn in
+KiCad from the builders' drawing and from testing the panel, and tables of
+which part is on which pin.
 
 For what each part does, see [Control Panel](../operate/control-panel.md).
 This page uses its names, as printed on the panel, and its numbers and
 letters.
 
 !!! check "To check: draft written by Claude from the engineering notes"
-    - [ ] That the drawing's author is happy for it to be on this public
-          website
-    - [ ] Where the Pi's micro-USB power, the panel's 12 V power cable and
-          its "+5.5V" terminal are fed from
-    - [ ] **The lights' enable line.** The drawing ties the 74HC595s'
-          enable (pin 13) to ground. The panel's program also drives
-          GPIO 18 as that enable, and a photo in the full drawing shows a
-          GPIO 18 wire to the output board. Which one is built
+    - [ ] **The schematic**, page by page, against the boards themselves:
+          it was drawn from the builders' drawing and the panel's tests,
+          not from the boards
+    - [ ] **The lights' enable line.** The builders' drawing ties the
+          74HC595s' enable (pin 13) to ground. The panel's program also
+          drives GPIO 18 as that enable, and a GPIO 18 wire reaches the
+          output board. Which one is built
     - [ ] Light **G** on OR2.QE, and the light in **HELP** (14) on
           OR2.QC: worked out from the check's answers ("3" and
           "help/freeze"), not yet confirmed
+    - [ ] The glass fuse's rating, and the MAX7219s' ISET resistor:
+          30 kΩ or 68 kΩ
+    - [ ] The ROTATE knob (19): which of its CLK and DT pins is on IR1.B,
+          and whether its push switch (SW) is wired
     - [ ] Photos of both boards in the panel, with the cables labelled
 
 !!! danger "Unplug the panel first"
     Unplug the panel's 12 V power cable and its computer's power before
     touching a wire.
 
-![The panel's Raspberry Pi in the middle. On its left: the input board, five 74HC165 chips that read 33 inputs from the switches, buttons, knobs and sticks, on GPIO 23, 25 and 24; the ADC that reads the three sliders, on GPIO 21 and 20; and switch 1 on GPIO 3. On its right: the output board, three 74HC595 chips each driving a ULN2803 that lights the 20 lights, on GPIO 17, 27, 22 and 18; and a 74HCT125 that passes GPIO 10, 11 and 8 to three chained MAX7219 chips, one for each display. Power: 3.3 V from the Pi's pin 1, 12 V for the lights through a fuse, and 5 V for the displays from a terminal marked +5.5V.](images/control-panel-wiring.svg)
+![The panel's Raspberry Pi in the middle. On its left: the input board, five 74HC165 chips that read 33 inputs from the switches, buttons, knobs and sticks, on GPIO 23, 25 and 24; the ADC that reads the three sliders, on GPIO 21 and 20; and switch 1 on GPIO 3. On its right: the output board, three 74HC595 chips each driving a ULN2803 that lights the 20 lights, on GPIO 17, 27, 22 and 18; and a 74HCT125 that passes GPIO 10, 11 and 8 to three chained MAX7219 chips, one for each display. Power: 3.3 V from the Pi's pin 1, 12 V for the lights through a fuse, and 5 V for the displays from the Pi's 5 V pins, through a terminal marked +5.5V.](images/control-panel-wiring.svg)
 
-## Panel Drawing { #drawing }
+## Schematic { #schematic }
 
-The builders drew the panel by hand. A schematic of it as built is to come.
+The panel's schematic, as built, on five pages. **Click a page to open it
+full size**, then zoom in (++ctrl+plus++). The PDF below holds all five.
+
+=== "1. Overview"
+
+    [![Page 1 of the schematic: the Raspberry Pi 3 B+, with the signal on each GPIO pin the panel uses and every other pin marked not connected; switch 1 from GPIO 3 (pin 5) to ground; the power, J1, the 12 V cable, through fuse F1, with +5 V and +3.3 V from the Pi; and the four other pages](images/control-panel-sheet-1-overview.svg)](images/control-panel-sheet-1-overview.svg)
+
+=== "2. Input Board"
+
+    [![Page 2: the five 74HC165 chips, IR1 to IR5, chained, each input with its own 10 kΩ resistor up to 3.3 V; and the ADS1115 ADC, with the three sliders on A0, A1 and A2](images/control-panel-sheet-2-input-board.svg)](images/control-panel-sheet-2-input-board.svg)
+
+=== "3. Controls"
+
+    [![Page 3: every switch, button, knob, stick and slider on the faceplate, by its number and printed name, each contact between ground and its input](images/control-panel-sheet-3-controls.svg)](images/control-panel-sheet-3-controls.svg)
+
+=== "4. Lights"
+
+    [![Page 4: the three 74HC595 chips, OR1 to OR3, chained, each driving a ULN2803A; and the 20 lights, each from 12 V to its ULN2803A output](images/control-panel-sheet-4-lights.svg)](images/control-panel-sheet-4-lights.svg)
+
+=== "5. Displays"
+
+    [![Page 5: the 74HCT125 that turns the Pi's signals into 5 V ones, and the three chained MAX7219 chips, each with its two screw terminals and its 4-digit display: M, SPEED; L, PERIOD IN MISSION; K, CURRENT TIME](images/control-panel-sheet-5-displays.svg)](images/control-panel-sheet-5-displays.svg)
+
+### Schematic Files
+
+| File | What it is for | Size |
+|---|---|---|
+| [`control-panel-schematic.pdf`](control-panel-schematic/control-panel-schematic.pdf) | All five pages: read, zoom into or print (A3) in any PDF reader | 1.6 MB |
+| [`control-panel.kicad_pro`](control-panel-schematic/control-panel.kicad_pro) | The KiCad project: open this one in KiCad | 1 KB |
+| [`control-panel.kicad_sch`](control-panel-schematic/control-panel.kicad_sch) | Page 1, Overview | 53 KB |
+| [`input-board.kicad_sch`](control-panel-schematic/input-board.kicad_sch) | Page 2, Input Board | 141 KB |
+| [`panel-controls.kicad_sch`](control-panel-schematic/panel-controls.kicad_sch) | Page 3, Controls | 83 KB |
+| [`output-lights.kicad_sch`](control-panel-schematic/output-lights.kicad_sch) | Page 4, Lights | 102 KB |
+| [`output-displays.kicad_sch`](control-panel-schematic/output-displays.kicad_sch) | Page 5, Displays | 135 KB |
+
+**To open it in KiCad**, download the six KiCad files (all but the PDF)
+into one folder, then open `control-panel.kicad_pro`. KiCad is free, for
+Windows, macOS and Linux, from
+[kicad.org](https://www.kicad.org/download/); these files need version 7
+or later. Saved from a newer KiCad, they take on that version's format.
+
+**How it was made:** a script in this manual's repository,
+`scripts/panel_schematic.py`, drew it from the builders' drawing and the
+panel's tests. It then had KiCad list every connection on the pages, and
+checked all 601 pins against its own tables. **To change the schematic,
+edit it in KiCad**, then export the PDF again (**File → Plot**), and each
+page as an SVG for the pictures on this page. Running the script again
+would overwrite edits made in KiCad.
 
 The project's code also holds a **KiCad design** for a printed circuit
 board for the panel (the `pcb` folder). **That design is not what is in
-the panel**, which is hand-soldered on prototype boards. You need KiCad
-(free, from [kicad.org](https://www.kicad.org/)) only to open that design.
+the panel**, which is hand-soldered on prototype boards, and its schematic
+is not this one.
 
-### Differences From the Drawing
+### Where the Panel Differs From the Builders' Drawing
 
-Found by testing the panel since the drawing was made. **Go by these, and
-by the tables below, over the drawing.**
+The panel's builders drew it by hand as they built it. The schematic
+follows the panel as tested since. Where the two differ, **go by the
+schematic and the tables below**:
 
 1. **Switch 1 (OFF / ON) is on the Pi's pin 5** (GPIO 3) and ground, not
    on pin 3 as drawn. Only pin 5 wakes a Pi that has been shut down.
@@ -57,7 +108,10 @@ by the tables below, over the drawing.**
 
 3. **The Pi is a 3 B+.** The drawing was made with an older Pi in the
    panel. Both have the same 40-pin header, so the pin numbers hold.
-4. **Which part is on which input has changed**: the panel was rewired
+4. **The three 74HC595s are chained**, each one's QH' into the next one's
+   SER: lit one at a time on 2026-12-04, each of the 24 outputs lit one
+   light, or none. The drawing puts every SER on GPIO 17.
+5. **Which part is on which input has changed**: the panel was rewired
    after the drawing, and a repair on 2026-12-04 moved switches 2, 4 and
    6. The tables below were measured on the panel.
 
@@ -70,6 +124,7 @@ pins come out on a red breakout board printed with each GPIO name.
 | Header pin | GPIO | Goes to |
 |---|---|---|
 | 1 | (3.3 V) | both boards' 3.3 V line |
+| 2 and 4 | (5 V) | the output board's "+5.5V" terminal: the 74HCT125 and the MAX7219s |
 | 5 | GPIO 3 | switch 1 (OFF / ON); its other side to ground |
 | 16 | GPIO 23 | input board: every 74HC165's load |
 | 22 | GPIO 25 | input board: every 74HC165's clock |
@@ -85,9 +140,9 @@ pins come out on a red breakout board printed with each GPIO name.
 | 24 | GPIO 8 | through the 74HCT125 to every MAX7219's load |
 | any GND | (ground) | both boards' ground |
 
-The panel's network cable goes straight to the station computer's own
-network socket, not to the router: see
-[Power and Network](power-and-network.md#network).
+The panel's network cable runs from the Pi's Ethernet socket, inside the
+panel, straight to the station computer's own Ethernet socket, not to the
+router: see [Power and Network](power-and-network.md#network).
 
 ## Control Inputs
 
@@ -179,13 +234,14 @@ SPEED display, one segment did not light in a 4 and one in a 7.
 
 | Supply | Feeds | From |
 |---|---|---|
-| 3.3 V | the 74HC165s, the ADC and the 74HC595s, on both boards | the Pi's pin 1 |
-| 12 V | the lights | the panel's power cable, through a glass fuse on the output board |
-| 5 V | the 74HCT125 and the three MAX7219s | the output board's terminal marked "+5.5V" (fed from where: to check) |
-| the Pi | | its own micro-USB socket (fed from where: to check) |
+| 3.3 V | the 74HC165s and their resistors, the ADC, the sliders, the ROTATE knob and the 74HC595s | the Pi's 3.3 V pin (pin 1) |
+| 5 V | the 74HCT125 and the three MAX7219s, through the output board's terminal marked "+5.5V" | the Pi's 5 V pins (2 and 4) |
+| 12 V | the lights only, through a glass fuse on the output board | the panel's own 12 V supply, on its power cable |
+| the Pi | everything above but the lights | its own 5 V supply, into its micro-USB socket |
 
-The panel is not behind the emergency stop: see
-[Power and Network](power-and-network.md).
+**Both supplies, the Pi's and the 12 V one, plug into surge protector A**
+under the control station, which is not behind the emergency stop: see
+[Power and Network](power-and-network.md#control-station).
 
 ## Rewiring Checks
 
@@ -202,5 +258,4 @@ changed to match.
 
 The panel's notes are in the project's `docs/control-panel.md`: how to
 run each check program is in sections 14, 22 and 24, and what each wiring
-fault looked like from the Pi in section 12. The builders' full drawing is
-`docs/control-panel/capstone-control-board-2026-11-21.pdf`.
+fault looked like from the Pi in section 12.

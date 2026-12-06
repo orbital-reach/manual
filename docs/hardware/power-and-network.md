@@ -1,7 +1,8 @@
 # Power and Network
 
-How mains power reaches everything in the enclosure, and how the
-exhibit's computers, smart plugs and controller boards reach each other.
+How mains power reaches everything in the enclosure and at the control
+station, and how the exhibit's computers, smart plugs and controller boards
+reach each other.
 The pages after this one go down to each wire:
 [Control Panel Wiring](control-panel-wiring.md),
 [Room Lights Wiring](room-lights-wiring.md) and
@@ -11,11 +12,9 @@ The pages after this one go down to each wire:
     Power and network as the project's builders described them on
     2026-12-06. On this page:
 
-    - [ ] Where the station computer, its screens and the control panel
-          plug in. They are not behind the emergency stop
     - [ ] That the enclosure's two cooling fans run from the lights' 24 V
           supply, as drawn
-    - [ ] Photos of the relay, the surge protector and the smart plugs,
+    - [ ] Photos of the relay, the surge protectors and the smart plugs,
           each labelled
 
 !!! danger "Switch the power off before you touch a wire"
@@ -34,7 +33,9 @@ The pages after this one go down to each wire:
 
 - **The emergency stop cuts everything in the enclosure**, the router
   included: it opens the relay between the wall socket and the surge
-  protector. It does not cut the station computer or the control panel.
+  protector. It does not cut the station computer or the control panel,
+  which have surge protectors of their own: see
+  [Control Station](#control-station).
 - **Each smart plug carries one group of parts**, and switching the plug
   switches the whole group:
     - **Plug 1, CAMERAS:** the camera computer, and the powered USB hub
@@ -55,6 +56,28 @@ The pages after this one go down to each wire:
 - What each plug does after a power cut, and the order to switch things on
   by hand: [Power and Smart Plugs](index.md#power-and-smart-plugs).
 
+## Control Station { #control-station }
+
+![Power at the control station: a wall socket feeds surge protector A, under the control station. Into A: the control panel computer's 5 V supply, into the Pi's micro-USB socket; the panel lights' 12 V supply, on the panel's power cable; and surge protector B. Into B: the station computer, the monitors and the speaker. Neither surge protector is behind the emergency stop. Cables into the station computer: the monitors by DisplayPort; the keyboard and mouse, the game controller, and the Bluetooth and Wi-Fi adapters by USB; network cables to the router and to the control panel's computer; and the speaker by an audio cable.](images/control-station.svg)
+
+- **Two surge protectors under the control station** power it from a
+  wall socket. **Neither is behind the emergency stop.**
+    - **Surge protector A** plugs into the wall socket. Into it: the
+      control panel's two supplies, and surge protector B.
+    - **Surge protector B** plugs into A. Into it: the station computer,
+      its monitors and the speaker.
+- **The control panel has two supplies:** a 5 V one into its computer's
+  micro-USB socket, and a 12 V one, on the panel's power cable, for its
+  lights only. Its computer feeds the panel's chips and displays from its
+  own pins: see [Control Panel Wiring](control-panel-wiring.md#panel-power).
+- **Into the station computer:**
+    - the **monitors**, each by a DisplayPort cable;
+    - the **keyboard, mouse and game controller**, and the USB
+      **Bluetooth and Wi-Fi adapters**, into its USB sockets;
+    - the **speaker**, by an audio (aux) cable into its audio socket;
+    - two **network cables**: one to the router, and one straight to the
+      control panel's computer.
+
 ## Network
 
 ![The router in the middle. Cabled to it: the station computer, the camera computer and the arm's own computer. The control panel's computer is cabled to the station computer, not to the router. On the router's Wi-Fi: the three smart plugs and the lights board. The flashlight board is not on the network: it is plugged into the arm's USB strip.](images/network.svg)
@@ -62,7 +85,9 @@ The pages after this one go down to each wire:
 - **Cabled to the router:** the station computer, the camera computer and
   the arm's own computer.
 - **The control panel's computer is cabled straight to the station
-  computer's own network socket**, not to the router.
+  computer**, not to the router: from the Ethernet socket of the
+  panel's computer, inside the panel, to the station computer's own
+  Ethernet socket.
 - **On the router's Wi-Fi:** the three smart plugs and the lights board.
 - **The flashlight board is not on the network.** It is plugged into the
   arm's USB strip, and the station reaches it through the arm's computer.

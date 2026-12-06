@@ -78,45 +78,51 @@
   <path d="M 670 400 L 670 440" stroke="#97266d" stroke-width="3"/>
   <path d="M 775 400 L 775 440" stroke="#97266d" stroke-width="3"/>
   <path d="M 880 400 L 880 440" stroke="#97266d" stroke-width="3"/>
-  <rect x="520" y="440" width="90" height="56" rx="6" fill="#fdf0fa" stroke="#97266d" stroke-width="2"/>
+  <rect x="520" y="440" width="90" height="72" rx="6" fill="#fdf0fa" stroke="#97266d" stroke-width="2"/>
   <text x="565" y="463" text-anchor="middle" font-weight="bold">Strip 1</text>
   <text x="565" y="483" text-anchor="middle" font-size="13" fill="#555">output 1</text>
-  <rect x="625" y="440" width="90" height="56" rx="6" fill="#fdf0fa" stroke="#97266d" stroke-width="2"/>
+  <text x="565" y="501" text-anchor="middle" font-size="13" fill="#555">ceiling</text>
+  <rect x="625" y="440" width="90" height="72" rx="6" fill="#fdf0fa" stroke="#97266d" stroke-width="2"/>
   <text x="670" y="463" text-anchor="middle" font-weight="bold">Strip 2</text>
   <text x="670" y="483" text-anchor="middle" font-size="13" fill="#555">output 2</text>
-  <rect x="730" y="440" width="90" height="56" rx="6" fill="#fdf0fa" stroke="#97266d" stroke-width="2"/>
+  <text x="670" y="501" text-anchor="middle" font-size="13" fill="#555">ceiling</text>
+  <rect x="730" y="440" width="90" height="72" rx="6" fill="#fdf0fa" stroke="#97266d" stroke-width="2"/>
   <text x="775" y="463" text-anchor="middle" font-weight="bold">Strip 3</text>
   <text x="775" y="483" text-anchor="middle" font-size="13" fill="#555">output 3</text>
-  <rect x="835" y="440" width="90" height="56" rx="6" fill="#fdf0fa" stroke="#97266d" stroke-width="2"/>
+  <text x="775" y="501" text-anchor="middle" font-size="13" fill="#97266d" font-weight="bold">floor</text>
+  <rect x="835" y="440" width="90" height="72" rx="6" fill="#fdf0fa" stroke="#97266d" stroke-width="2"/>
   <text x="880" y="463" text-anchor="middle" font-weight="bold">Strip 4</text>
   <text x="880" y="483" text-anchor="middle" font-size="13" fill="#555">output 4</text>
+  <text x="880" y="501" text-anchor="middle" font-size="13" fill="#555">ceiling</text>
 
   <!-- strips on decoder 2 -->
   <path d="M 65 400 L 65 440" stroke="#97266d" stroke-width="3"/>
   <path d="M 170 400 L 170 440" stroke="#97266d" stroke-width="3"/>
-  <rect x="20" y="440" width="90" height="56" rx="6" fill="#fdf0fa" stroke="#97266d" stroke-width="2"/>
+  <rect x="20" y="440" width="90" height="72" rx="6" fill="#fdf0fa" stroke="#97266d" stroke-width="2"/>
   <text x="65" y="463" text-anchor="middle" font-weight="bold">Strip 5</text>
   <text x="65" y="483" text-anchor="middle" font-size="13" fill="#555">output 1</text>
-  <rect x="125" y="440" width="90" height="56" rx="6" fill="#fdf0fa" stroke="#97266d" stroke-width="2"/>
+  <text x="65" y="501" text-anchor="middle" font-size="13" fill="#555">ceiling</text>
+  <rect x="125" y="440" width="90" height="72" rx="6" fill="#fdf0fa" stroke="#97266d" stroke-width="2"/>
   <text x="170" y="463" text-anchor="middle" font-weight="bold">Strip 6</text>
   <text x="170" y="483" text-anchor="middle" font-size="13" fill="#555">output 2</text>
-  <rect x="230" y="440" width="190" height="56" rx="6" fill="#ffffff" stroke="#97266d" stroke-width="2" stroke-dasharray="6 4"/>
-  <text x="325" y="463" text-anchor="middle" font-size="14">outputs 3 and 4: free</text>
-  <text x="325" y="483" text-anchor="middle" font-size="13" fill="#555">Strips 7 and 8 if used</text>
+  <text x="170" y="501" text-anchor="middle" font-size="13" fill="#555">ceiling</text>
+  <rect x="230" y="440" width="190" height="72" rx="6" fill="#ffffff" stroke="#97266d" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="325" y="471" text-anchor="middle" font-size="14">outputs 3 and 4: free</text>
+  <text x="325" y="491" text-anchor="middle" font-size="13" fill="#555">Strips 7 and 8 if used</text>
 
   <!-- key -->
-  <text x="20" y="540" font-weight="bold" font-size="14">Key</text>
-  <path d="M 70 535 L 110 535" stroke="#2f855a" stroke-width="3"/>
-  <text x="118" y="540" font-size="14">signal</text>
-  <path d="M 180 535 L 220 535" stroke="#c53030" stroke-width="3"/>
-  <text x="228" y="540" font-size="14">5 V</text>
-  <path d="M 280 535 L 320 535" stroke="#222222" stroke-width="3"/>
-  <text x="328" y="540" font-size="14">ground</text>
-  <path d="M 410 535 L 450 535" stroke="#2b6cb0" stroke-width="5"/>
-  <text x="458" y="540" font-size="14">network patch cable</text>
-  <path d="M 620 535 L 660 535" stroke="#97266d" stroke-width="3"/>
-  <text x="668" y="540" font-size="14">24 V strip, four wires</text>
-  <text x="20" y="574" font-size="13" fill="#555">Either decoder can come first along the cable: each takes its own 12 channels from the same signal.</text>
+  <text x="20" y="552" font-weight="bold" font-size="14">Key</text>
+  <path d="M 70 547 L 110 547" stroke="#2f855a" stroke-width="3"/>
+  <text x="118" y="552" font-size="14">signal</text>
+  <path d="M 180 547 L 220 547" stroke="#c53030" stroke-width="3"/>
+  <text x="228" y="552" font-size="14">5 V</text>
+  <path d="M 280 547 L 320 547" stroke="#222222" stroke-width="3"/>
+  <text x="328" y="552" font-size="14">ground</text>
+  <path d="M 410 547 L 450 547" stroke="#2b6cb0" stroke-width="5"/>
+  <text x="458" y="552" font-size="14">network patch cable</text>
+  <path d="M 620 547 L 660 547" stroke="#97266d" stroke-width="3"/>
+  <text x="668" y="552" font-size="14">24 V strip, four wires</text>
+  <text x="20" y="586" font-size="13" fill="#555">Either decoder can come first along the cable: each takes its own 12 channels from the same signal.</text>
 
   <!-- close-up of one decoder's screw terminals, after the maker's wiring diagram -->
   <path d="M 20 605 L 940 605" stroke="#cccccc" stroke-width="1"/>

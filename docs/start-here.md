@@ -69,9 +69,9 @@ one looks down from above, and one is in each of the four corners of the
 ceiling.
 
 One wall is a **door** that swings open, and a switch on it tells the
-computer whether it is shut. The lid lifts off. LED strips above the rack
-light the inside, and the station can change their colour, for
-example for a mission.
+computer whether it is shut. The lid lifts off. LED strips on the ceiling
+and the floor light the inside, and the station can change their colour,
+for example for a mission.
 
 !!! check "To check"
     - [ ] A photo of the whole exhibit: the enclosure and the desk

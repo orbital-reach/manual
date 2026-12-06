@@ -10,10 +10,9 @@ the arm's own computer. So it is on only while the arm's plug
 !!! check "To check: draft written by Claude from the engineering notes"
     - [ ] Where the board is fixed, and a photo of it with every wire
           labelled
-    - [ ] Whether the vibration sensor is still wired to **D34**, now that
-          the motion sensor is on the arm
-    - [ ] The vibration sensor's two resistors: the values fitted were not
-          checked
+    - [ ] Whether the old vibration sensor's cord, still in the arm's
+          cable bundle, is still wired to the board's **D34**, **VIN** and
+          **GND**
     - [ ] Where the buck converter, the L298N and the magnet's power
           supply are
     - [ ] What the buck converter is set to, measured at the L298N's
@@ -30,7 +29,7 @@ the arm's own computer. So it is on only while the arm's plug
     strip and the magnet's power supply all go off with it. Never plug or
     unplug anything on the arm while its plug is on.
 
-![The flashlight board, an ESP32, in the middle. The flashlight on D27, VIN and GND, through a transistor. The door switch on D33 and GND. The vibration sensor, if it is still fitted, on D34, VIN and GND. The motion sensor on 3V3, GND, D21 and D22. The magnet driver, an L298N, on D25, D26 and GND, with a buck converter feeding it and the electromagnet on its outputs; the buck converter's own power supply is on smart plug 2, REAL ARM. The board's USB cable goes to the arm's USB strip.](images/flashlight-board-wiring.svg)
+![The flashlight board, an ESP32, in the middle. The flashlight on D27, VIN and GND, through a transistor. The door switch on D33 and GND. On D34, VIN and GND, maybe still, the cord of a vibration sensor that is no longer fitted. The motion sensor on 3V3, GND, D21 and D22. The magnet driver, an L298N, on D25, D26 and GND, with a buck converter feeding it and the electromagnet on its outputs; the buck converter's own power supply is on smart plug 2, REAL ARM. The board's USB cable goes to the arm's USB strip.](images/flashlight-board-wiring.svg)
 
 Pins go by the name printed beside each pin on the board, such as **D27**,
 **D33** or **3V3**. **VIN** is the board's 5 V pin: nothing on it is
@@ -89,9 +88,11 @@ check this wire and the magnet's place first.
 
 The sensor sits on the arm's head, behind the wrist camera.
 
-## Vibration Sensor
+## Vibration Sensor Cord
 
-If it is still fitted (see the check list above):
+**The vibration sensor is no longer fitted**, but its cord is still in
+the arm's cable bundle. The sensor, a Phidgets 1104, was wired like this,
+and the cord may still be (see the check list above):
 
 | # | From | To |
 |---|---|---|
@@ -99,9 +100,6 @@ If it is still fitted (see the check list above):
 | 2 | the sensor's **GND** | board **GND** |
 | 3 | the sensor's signal | a 10 kΩ resistor, then board **D34** |
 | 4 | board **D34** | a 15 kΩ resistor, then board **GND** |
-
-A Phidgets 1104. Its signal swings up to 5 V; the two resistors bring it
-down to about 3 V, which D34 can take.
 
 ## Magnet
 

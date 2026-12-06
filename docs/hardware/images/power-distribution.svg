@@ -97,11 +97,11 @@
   <text x="862" y="499" text-anchor="middle" font-size="13" fill="#555">its USB power brick</text>
 
   <!-- not behind the emergency stop -->
-  <rect x="20" y="600" width="440" height="100" rx="8" fill="#ffffff" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="20" y="600" width="440" height="100" rx="8" fill="#ffffff" stroke="#4a5568" stroke-width="2"/>
   <text x="240" y="628" text-anchor="middle" font-weight="bold">NOT behind the emergency stop</text>
-  <text x="240" y="652" text-anchor="middle" font-size="14">the station computer and its screens,</text>
-  <text x="240" y="672" text-anchor="middle" font-size="14">and the control panel</text>
-  <text x="240" y="690" text-anchor="middle" font-size="13" fill="#b7791f">where they plug in: to check</text>
+  <text x="240" y="652" text-anchor="middle" font-size="14">the station computer, its monitors and speaker,</text>
+  <text x="240" y="672" text-anchor="middle" font-size="14">and the control panel: on two surge protectors</text>
+  <text x="240" y="690" text-anchor="middle" font-size="14">under the control station, from a wall socket</text>
 
   <!-- key -->
   <text x="520" y="620" font-weight="bold" font-size="14">Key</text>
