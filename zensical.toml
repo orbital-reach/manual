@@ -99,6 +99,12 @@ nav = [
       "hardware/index.md",
       { "Arm Cords" = "hardware/arm-cords.md" },
       { "Arm End Plate" = "hardware/arm-end.md" },
+      { "Wiring Diagrams" = [
+          { "Power and Network" = "hardware/power-and-network.md" },
+          { "Control Panel Wiring" = "hardware/control-panel-wiring.md" },
+          { "Room Lights Wiring" = "hardware/room-lights-wiring.md" },
+          { "Flashlight Board Wiring" = "hardware/flashlight-board-wiring.md" },
+      ] },
   ] },
   { "Software Docs" = "software/index.md" },
   { "Offline Copy" = "read-offline.md" },

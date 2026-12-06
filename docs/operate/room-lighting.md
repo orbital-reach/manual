@@ -101,10 +101,14 @@ station that has strips. **TEST LIGHTS** is not shown.
 ## Lights Not Changing { #lights-not-changing }
 
 - **Switch 4** on the control panel may be off: see [above](#lights-off).
-- **NO CONTACT WITH THE LIGHTS** in the MISSION LOG: the lights' power or
-  network cable may be out. Check them: **LIGHTS CONNECTED** shows by
-  itself once the station can reach the lights again. See [MISSION LOG Messages](../fix/messages.md#network).
+- **NO CONTACT WITH THE LIGHTS** in the MISSION LOG: the lights board may
+  have no power, or may have dropped off the exhibit's Wi-Fi. Check its
+  plug: **LIGHTS CONNECTED** shows by itself once the station can reach
+  the lights again. See [MISSION LOG Messages](../fix/messages.md#network).
 - The lights' smart plug stays off after a power cut, until the station
   starts. With the station closed, the **Power Switches** icon switches it
   on: **ROOM LIGHTS**, **TURN ON**. See
   [Power Switches Icon](../maintain/power-switches.md).
+- **One strip stays dark, or shows the wrong colour,** while the others
+  change: test it from its decoder alone, as on
+  [Room Lights Wiring](../hardware/room-lights-wiring.md#strip-test).

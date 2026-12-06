@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660" font-family="Helvetica, Arial, sans-serif" font-size="15">
+  <title>The flashlight board: what is wired to it</title>
+  <rect x="0" y="0" width="960" height="660" fill="#ffffff"/>
+
+  <!-- the board -->
+  <rect x="360" y="170" width="240" height="300" rx="10" fill="#e8f5ec" stroke="#2f855a" stroke-width="3"/>
+  <text x="480" y="198" text-anchor="middle" font-weight="bold" font-size="17">Flashlight board</text>
+  <text x="480" y="218" text-anchor="middle" font-size="13" fill="#555">ESP32 DevKit</text>
+  <text x="372" y="282" font-size="14" font-weight="bold">D27 VIN GND</text>
+  <text x="372" y="337" font-size="14" font-weight="bold">D33 GND</text>
+  <text x="372" y="402" font-size="14" font-weight="bold">D34 VIN GND</text>
+  <text x="588" y="257" text-anchor="end" font-size="14" font-weight="bold">3V3 GND D21 D22</text>
+  <text x="588" y="352" text-anchor="end" font-size="14" font-weight="bold">D25 D26 GND</text>
+  <text x="480" y="452" text-anchor="middle" font-size="13" fill="#555">USB socket</text>
+
+  <!-- flashlight -->
+  <rect x="20" y="30" width="290" height="116" rx="8" fill="#fffbea" stroke="#b7791f" stroke-width="2"/>
+  <text x="165" y="56" text-anchor="middle" font-weight="bold">Flashlight</text>
+  <text x="165" y="78" text-anchor="middle" font-size="13" fill="#555">on the arm's end; its batteries out,</text>
+  <text x="165" y="95" text-anchor="middle" font-size="13" fill="#555">its own switch left on</text>
+  <text x="165" y="117" text-anchor="middle" font-size="13">dimmed by D27, through</text>
+  <text x="165" y="134" text-anchor="middle" font-size="13">a transistor (drawing below)</text>
+  <path d="M 310 88 L 335 88 L 335 277 L 360 277" stroke="#4a5568" stroke-width="3" fill="none"/>
+
+  <!-- door switch -->
+  <rect x="20" y="180" width="290" height="100" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="165" y="206" text-anchor="middle" font-weight="bold">Door switch</text>
+  <text x="165" y="228" text-anchor="middle" font-size="13" fill="#555">a magnetic switch on the</text>
+  <text x="165" y="245" text-anchor="middle" font-size="13" fill="#555">enclosure's door</text>
+  <text x="165" y="266" text-anchor="middle" font-size="13">one leg to D33, the other to GND</text>
+  <path d="M 310 230 L 322 230 L 322 332 L 360 332" stroke="#4a5568" stroke-width="3" fill="none"/>
+
+  <!-- vibration sensor -->
+  <rect x="20" y="320" width="290" height="116" rx="8" fill="#ffffff" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="165" y="346" text-anchor="middle" font-weight="bold">Vibration sensor</text>
+  <text x="165" y="366" text-anchor="middle" font-size="13" fill="#555">Phidgets 1104</text>
+  <text x="165" y="386" text-anchor="middle" font-size="13" fill="#b7791f">still fitted? to check</text>
+  <text x="165" y="408" text-anchor="middle" font-size="13">its signal to D34, through</text>
+  <text x="165" y="425" text-anchor="middle" font-size="13">two resistors (table below)</text>
+  <path d="M 310 397 L 360 397" stroke="#4a5568" stroke-width="3" fill="none" stroke-dasharray="6 4"/>
+
+  <!-- motion sensor -->
+  <rect x="650" y="30" width="290" height="116" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="795" y="56" text-anchor="middle" font-weight="bold">Motion sensor</text>
+  <text x="795" y="78" text-anchor="middle" font-size="13" fill="#555">BNO055 breakout, on the arm's head</text>
+  <text x="795" y="95" text-anchor="middle" font-size="13" fill="#555">behind the wrist camera</text>
+  <text x="795" y="117" text-anchor="middle" font-size="13">VIN to <tspan font-weight="bold">3V3</tspan>, not to VIN</text>
+  <text x="795" y="134" text-anchor="middle" font-size="13">SDA to D21, SCL to D22</text>
+  <path d="M 650 88 L 625 88 L 625 252 L 600 252" stroke="#4a5568" stroke-width="3" fill="none"/>
+
+  <!-- magnet driver -->
+  <rect x="650" y="270" width="290" height="116" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="795" y="296" text-anchor="middle" font-weight="bold">Magnet driver</text>
+  <text x="795" y="316" text-anchor="middle" font-size="13" fill="#555">L298N module, its channel A</text>
+  <text x="795" y="338" text-anchor="middle" font-size="13">D25 to IN1, D26 to IN2,</text>
+  <text x="795" y="355" text-anchor="middle" font-size="13">10 kΩ from each to GND;</text>
+  <text x="795" y="372" text-anchor="middle" font-size="13">ENA jumper on</text>
+  <path d="M 650 347 L 600 347" stroke="#4a5568" stroke-width="3" fill="none"/>
+
+  <rect x="650" y="430" width="130" height="80" rx="8" fill="#fff4d6" stroke="#b7791f" stroke-width="2"/>
+  <text x="715" y="456" text-anchor="middle" font-weight="bold">Buck</text>
+  <text x="715" y="474" text-anchor="middle" font-weight="bold">converter</text>
+  <text x="715" y="496" text-anchor="middle" font-size="12" fill="#555">to +12V and GND</text>
+  <path d="M 715 430 L 715 386" stroke="#b7791f" stroke-width="3" fill="none"/>
+
+  <rect x="810" y="430" width="130" height="80" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="875" y="456" text-anchor="middle" font-weight="bold">Electro-</text>
+  <text x="875" y="474" text-anchor="middle" font-weight="bold">magnet</text>
+  <text x="875" y="496" text-anchor="middle" font-size="12" fill="#555">OUT1 and OUT2</text>
+  <path d="M 875 430 L 875 386" stroke="#4a5568" stroke-width="3" fill="none"/>
+
+  <rect x="650" y="550" width="230" height="70" rx="8" fill="#ffffff" stroke="#b7791f" stroke-width="2"/>
+  <text x="765" y="576" text-anchor="middle" font-weight="bold">Its power supply</text>
+  <text x="765" y="598" text-anchor="middle" font-size="13" fill="#555">on smart plug 2, REAL ARM</text>
+  <path d="M 715 550 L 715 510" stroke="#b7791f" stroke-width="3" fill="none"/>
+
+  <!-- USB to the arm -->
+  <path d="M 480 470 L 480 540" stroke="#2f855a" stroke-width="4" fill="none"/>
+  <rect x="330" y="540" width="300" height="80" rx="8" fill="#e8f5ec" stroke="#2f855a" stroke-width="2"/>
+  <text x="480" y="566" text-anchor="middle" font-weight="bold">The arm's USB strip</text>
+  <text x="480" y="586" text-anchor="middle" font-size="13" fill="#555">any socket. Its power, and the</text>
+  <text x="480" y="603" text-anchor="middle" font-size="13" fill="#555">station's messages through the arm</text>
+
+  <!-- key -->
+  <text x="20" y="490" font-weight="bold" font-size="14">Key</text>
+  <path d="M 20 512 L 60 512" stroke="#4a5568" stroke-width="3"/>
+  <text x="68" y="517" font-size="14">wires, pins named at the board</text>
+  <path d="M 20 540 L 60 540" stroke="#b7791f" stroke-width="3"/>
+  <text x="68" y="545" font-size="14">the magnet's power</text>
+  <path d="M 20 568 L 60 568" stroke="#2f855a" stroke-width="4"/>
+  <text x="68" y="573" font-size="14">USB cable</text>
+  <rect x="20" y="588" width="40" height="20" rx="4" fill="#ffffff" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="68" y="603" font-size="14">not yet confirmed</text>
+</svg>

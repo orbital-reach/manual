@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 780" width="960" height="780" font-family="Helvetica, Arial, sans-serif" font-size="15">
+  <title>The control panel: its computer, the boards that read the controls, and the boards that light the lights and displays</title>
+  <rect x="0" y="0" width="960" height="780" fill="#ffffff"/>
+
+  <!-- the Pi -->
+  <rect x="350" y="140" width="260" height="470" rx="10" fill="#fde8e8" stroke="#c53030" stroke-width="3"/>
+  <text x="480" y="168" text-anchor="middle" font-weight="bold" font-size="17">Raspberry Pi 3 B+</text>
+  <text x="480" y="188" text-anchor="middle" font-size="13" fill="#555">the panel's own computer</text>
+  <g font-size="13" font-weight="bold">
+    <text x="360" y="205">GPIO 23 (pin 16): load</text>
+    <text x="360" y="227">GPIO 25 (pin 22): clock</text>
+    <text x="360" y="249">GPIO 24 (pin 18): data</text>
+    <text x="600" y="285" text-anchor="end">data: GPIO 17 (pin 11)</text>
+    <text x="600" y="307" text-anchor="end">clock: GPIO 27 (pin 13)</text>
+    <text x="600" y="329" text-anchor="end">latch: GPIO 22 (pin 15)</text>
+    <text x="600" y="351" text-anchor="end" fill="#b7791f">enable: GPIO 18 (pin 12)</text>
+    <text x="360" y="395">GPIO 21 (pin 40): SDA</text>
+    <text x="360" y="417">GPIO 20 (pin 38): SCL</text>
+    <text x="600" y="455" text-anchor="end">data: GPIO 10 (pin 19)</text>
+    <text x="600" y="477" text-anchor="end">clock: GPIO 11 (pin 23)</text>
+    <text x="600" y="499" text-anchor="end">load: GPIO 8 (pin 24)</text>
+    <text x="360" y="545">GPIO 3 (pin 5)</text>
+  </g>
+  <text x="480" y="575" text-anchor="middle" font-size="13">pin 1: 3.3 V out, to both boards</text>
+  <text x="480" y="597" text-anchor="middle" font-size="13">network: to the station computer</text>
+
+  <!-- controls and input board -->
+  <rect x="20" y="20" width="290" height="92" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="165" y="44" text-anchor="middle" font-weight="bold">The controls: 33 inputs</text>
+  <text x="165" y="64" text-anchor="middle" font-size="13">buttons 7-16, switches 2-6,</text>
+  <text x="165" y="81" text-anchor="middle" font-size="13">knobs 17-19, sticks 20-22. Each:</text>
+  <text x="165" y="98" text-anchor="middle" font-size="13">10 kΩ up to 3.3 V, the control to ground</text>
+  <path d="M 165 112 L 165 150" stroke="#4a5568" stroke-width="3"/>
+
+  <rect x="20" y="150" width="290" height="116" rx="8" fill="#e8f0fb" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="165" y="176" text-anchor="middle" font-weight="bold">Input board</text>
+  <text x="165" y="198" text-anchor="middle" font-size="13">5 chips, 74HC165: IR1 to IR5,</text>
+  <text x="165" y="216" text-anchor="middle" font-size="13">8 inputs each, chained:</text>
+  <text x="165" y="234" text-anchor="middle" font-size="13">IR1, IR2, IR3, IR4, IR5, then the Pi</text>
+  <text x="165" y="254" text-anchor="middle" font-size="12" fill="#555">(a chip's inputs are A to H)</text>
+  <path d="M 310 200 L 350 200" stroke="#2b6cb0" stroke-width="3"/>
+  <path d="M 310 222 L 350 222" stroke="#2b6cb0" stroke-width="3"/>
+  <path d="M 310 244 L 350 244" stroke="#2b6cb0" stroke-width="3"/>
+
+  <!-- sliders and ADC -->
+  <rect x="20" y="296" width="290" height="56" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="165" y="320" text-anchor="middle" font-weight="bold">Sliders 23, 24, 25</text>
+  <text x="165" y="340" text-anchor="middle" font-size="13">each across 3.3 V and ground</text>
+  <path d="M 165 352 L 165 372" stroke="#4a5568" stroke-width="3"/>
+  <rect x="20" y="372" width="290" height="66" rx="8" fill="#e8f0fb" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="165" y="396" text-anchor="middle" font-weight="bold">ADC: ADS1115</text>
+  <text x="165" y="418" text-anchor="middle" font-size="13">A2 AUDIO, A0 SPEED, A1 LIGHTS</text>
+  <path d="M 310 390 L 350 390" stroke="#2b6cb0" stroke-width="3"/>
+  <path d="M 310 412 L 350 412" stroke="#2b6cb0" stroke-width="3"/>
+
+  <!-- switch 1 -->
+  <rect x="20" y="500" width="290" height="70" rx="8" fill="#eef1f6" stroke="#4a5568" stroke-width="2"/>
+  <text x="165" y="526" text-anchor="middle" font-weight="bold">Switch 1, OFF / ON</text>
+  <text x="165" y="546" text-anchor="middle" font-size="13">the other side to ground; it also</text>
+  <text x="165" y="562" text-anchor="middle" font-size="13">wakes the Pi from a halt</text>
+  <path d="M 310 540 L 350 540" stroke="#4a5568" stroke-width="3"/>
+
+  <!-- lights and output board -->
+  <rect x="650" y="20" width="290" height="92" rx="8" fill="#fffbea" stroke="#b7791f" stroke-width="2"/>
+  <text x="795" y="44" text-anchor="middle" font-weight="bold">20 lights</text>
+  <text x="795" y="64" text-anchor="middle" font-size="13">A-J, and the lights in buttons</text>
+  <text x="795" y="81" text-anchor="middle" font-size="13">7-14 and knobs 17, 18. Each:</text>
+  <text x="795" y="98" text-anchor="middle" font-size="13">+ to 12 V, - to a ULN2803 output</text>
+  <path d="M 795 112 L 795 256" stroke="#b7791f" stroke-width="3"/>
+
+  <rect x="650" y="256" width="290" height="110" rx="8" fill="#fff4d6" stroke="#b7791f" stroke-width="2"/>
+  <text x="795" y="282" text-anchor="middle" font-weight="bold">Output board</text>
+  <text x="795" y="304" text-anchor="middle" font-size="13">3 chips, 74HC595: OR1 to OR3,</text>
+  <text x="795" y="322" text-anchor="middle" font-size="13">8 outputs each (QA to QH), chained</text>
+  <text x="795" y="340" text-anchor="middle" font-size="13">from the Pi; each into a ULN2803,</text>
+  <text x="795" y="358" text-anchor="middle" font-size="13">which connects a light's - to ground</text>
+  <path d="M 610 280 L 650 280" stroke="#b7791f" stroke-width="3"/>
+  <path d="M 610 302 L 650 302" stroke="#b7791f" stroke-width="3"/>
+  <path d="M 610 324 L 650 324" stroke="#b7791f" stroke-width="3"/>
+  <path d="M 610 346 L 650 346" stroke="#b7791f" stroke-width="3" stroke-dasharray="6 4"/>
+
+  <!-- displays -->
+  <rect x="650" y="430" width="290" height="80" rx="8" fill="#fff4d6" stroke="#b7791f" stroke-width="2"/>
+  <text x="795" y="456" text-anchor="middle" font-weight="bold">74HCT125</text>
+  <text x="795" y="476" text-anchor="middle" font-size="13">turns the Pi's 3.3 V signals</text>
+  <text x="795" y="494" text-anchor="middle" font-size="13">into 5 V ones for the displays</text>
+  <path d="M 610 450 L 650 450" stroke="#b7791f" stroke-width="3"/>
+  <path d="M 610 472 L 650 472" stroke="#b7791f" stroke-width="3"/>
+  <path d="M 610 494 L 650 494" stroke="#b7791f" stroke-width="3"/>
+  <path d="M 795 510 L 795 540" stroke="#b7791f" stroke-width="3"/>
+  <rect x="650" y="540" width="290" height="100" rx="8" fill="#fff4d6" stroke="#b7791f" stroke-width="2"/>
+  <text x="795" y="564" text-anchor="middle" font-weight="bold">3 MAX7219 chips, chained</text>
+  <text x="795" y="586" text-anchor="middle" font-size="13">MAX1: SPEED (M)</text>
+  <text x="795" y="604" text-anchor="middle" font-size="13">MAX2: PERIOD IN MISSION (L)</text>
+  <text x="795" y="622" text-anchor="middle" font-size="13">MAX3: CURRENT TIME (K)</text>
+
+  <!-- power -->
+  <rect x="20" y="660" width="920" height="104" rx="8" fill="#ffffff" stroke="#c53030" stroke-width="2"/>
+  <text x="40" y="686" font-weight="bold">Power</text>
+  <text x="120" y="686" font-size="14"><tspan font-weight="bold">3.3 V</tspan> for the 74HC165s, the ADC and the 74HC595s: the Pi's pin 1, to both boards</text>
+  <text x="120" y="708" font-size="14"><tspan font-weight="bold">12 V</tspan> for the lights: the panel's power cable, through a glass fuse on the output board</text>
+  <text x="120" y="730" font-size="14"><tspan font-weight="bold">5 V</tspan> for the 74HCT125 and the MAX7219s: the terminal marked "+5.5V" <tspan fill="#b7791f">(fed from where: to check)</tspan></text>
+  <text x="120" y="752" font-size="14"><tspan font-weight="bold">The Pi</tspan>: its own micro-USB socket <tspan fill="#b7791f">(fed from where: to check)</tspan></text>
+</svg>

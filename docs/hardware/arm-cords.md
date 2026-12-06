@@ -71,9 +71,8 @@ each have a name of their own, so they are found in any socket.
     - The socket on top of the arm, with a gripper's cable in it
     - The flashlight board, with every wire on it labelled
 
-The pins each wire goes to on the flashlight board are in the engineering
-notes (`docs/flashlight.md`, sections 2, 10 and 12, and
-`docs/electromagnet.md` section 10). The door switch is wired to the same
+Which pin each wire goes to on the flashlight board is on
+[Flashlight Board Wiring](flashlight-board-wiring.md). The door switch is wired to the same
 board, from the enclosure's door.
 
 ## Cord Slack { #cord-slack }

@@ -6,8 +6,8 @@ are dated: where a part is still being built, it says so.
 
 !!! check "To check"
     - [ ] Where each part is, with a photo of each
-    - [ ] Which wall sockets and power strips feed what, and whether the
-          camera hub's power brick is on one of the smart plugs
+    - [ ] Where the station computer, its screens and the control panel
+          plug in (everything else: [Power and Network](power-and-network.md))
     - [ ] How many of the six cameras are fitted now
     - [ ] After a power cut, whether opening the station switches the
           lights' plug back on, or it has to be switched on by hand
@@ -21,7 +21,7 @@ are dated: where a part is still being built, it says so.
 | **Camera computer** (Raspberry Pi 4B) | Runs the cameras, and sends their pictures to the station computer. |
 | **Cameras** | On a USB hub with its own power brick. The station is set up for six: one on the arm's wrist, one overhead, and one in each of the four corners. |
 | **Router** (TP-Link Archer) | The exhibit's own network. The computers are cabled to it, and the smart plugs join its Wi-Fi. It has no internet. |
-| **Room lights** | LED strips, driven by a small controller board (an ESP32) through a lighting decoder. |
+| **Room lights** | LED strips, driven by a small controller board (an ESP32) through two lighting decoders. |
 | **Smart plugs** (three) | Let the station switch the arm, the camera computer and the room lights on and off. |
 | **Game controller** (Logitech F310) | One way for students to control the arm: see [Arm Controls](../operate/control-the-arm.md#the-game-controller). |
 | **Control panel** | A panel of sticks, buttons and switches, with its own small computer. **Still being built.** |
@@ -33,6 +33,19 @@ are dated: where a part is still being built, it says so.
   the flashlight and the tools, how it goes together, and its parts to
   print.
 - [Arm Replacement](../maintain/replace-the-arm.md): when the arm wears out.
+
+### Wiring Diagrams
+
+- [Power and Network](power-and-network.md): what each smart plug powers,
+  what the emergency stop cuts, and what is cabled to what.
+- [Control Panel Wiring](control-panel-wiring.md): the panel's computer
+  and its two boards, which part and light is on which pin, and the
+  builders' drawing of the panel.
+- [Room Lights Wiring](room-lights-wiring.md): the lights board, the two
+  lighting decoders and the LED strips, and a test for one strip.
+- [Flashlight Board Wiring](flashlight-board-wiring.md): the small board
+  on the arm, with the flashlight, the door switch, the motion and
+  vibration sensors, and the magnet.
 
 ### Arm Tools
 
@@ -49,7 +62,8 @@ The **flashlight** is a small light on the arm, beside its camera. The
 [Arm Controls](../operate/control-the-arm.md#manual-mode)). It is
 wired to a small controller board (an ESP32), which is plugged into the
 arm's own computer, so the station can reach it only while the arm is on.
-The magnet is switched by the same board.
+The magnet is switched by the same board. Which wire goes where:
+[Flashlight Board Wiring](flashlight-board-wiring.md).
 
 The **door switch** is a magnetic switch on the enclosure's door, wired to
 the same board. When the door opens or shuts, the MISSION LOG says **THE
@@ -75,9 +89,13 @@ them from the **Power Switches** icon while the station is closed (see
 
 | Smart plug | Powers | After a power cut |
 |---|---|---|
-| Plug 1 | the camera computer | comes back **on** by itself |
-| Plug 2 | the robot arm (one cord for its computer and its motors) | stays **off** |
-| Plug 3 | the room lights (the lighting decoder and its controller board) | stays **off** |
+| Plug 1 | the camera computer, and the cameras' USB hub | comes back **on** by itself |
+| Plug 2 | the robot arm (one cord for its computer and its motors), the arm's USB strip, and the magnet's power supply | stays **off** |
+| Plug 3 | the room lights (the decoders' 24 V supply, and the lights board), and the enclosure's two cooling fans | stays **off** |
+
+The emergency stop cuts all three plugs and the router; it does not cut
+the station computer or the control panel. Drawn, with everything on each
+plug: [Power and Network](power-and-network.md).
 
 After a power cut, opening the station switches the arm back on, as at the
 start of every day. So does **RESTART EVERYTHING**, when the station shows
@@ -102,7 +120,9 @@ comes first, because every computer gets its network address from it.
 ## Network
 
 The station computer, the camera computer and the arm are cabled to the
-exhibit's own router, and the smart plugs join its Wi-Fi. The router
+exhibit's own router, and the smart plugs and the lights board join its
+Wi-Fi. The control panel's computer is cabled straight to the station
+computer (see [Power and Network](power-and-network.md#network)). The router
 has no internet, and the station does not need any.
 
 Addresses, passwords and Wi-Fi names are deliberately **not** on this
@@ -116,6 +136,5 @@ public website. They are in the project's engineering notes.
 
 - **Mechanical:** assembly instructions, the parts list (BOM) with
   suppliers, and the enclosure
-- **Electrical:** wiring diagrams and pinouts
 - **The control panel**, once it is finished
 - **Spare parts:** what to keep on hand, and where to buy it

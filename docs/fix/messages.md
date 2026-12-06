@@ -65,7 +65,7 @@ lines come back by themselves once the device answers again.
 | **CAMERA COMPUTER CONNECTED** | the station can reach the camera computer | nothing |
 | **NO CONTACT: CAMERA COMPUTER** | the camera computer is off, unplugged, or cut off | press **RESTART CAMERAS** (or **TURN CAMERAS ON**); see [No Camera Picture](no-camera-picture.md) |
 | **LIGHTS CONNECTED** | the station can reach the room lights | nothing |
-| **NO CONTACT WITH THE LIGHTS** | the lights' power or network cable may be out | check them; they come back by themselves |
+| **NO CONTACT WITH THE LIGHTS** | the lights board has no power, or has dropped off the exhibit's Wi-Fi | check the lights' plug (smart plug 3); they come back by themselves once they answer |
 | **THE POWER WAS CUT** | the arm, the cameras and the lights stopped answering at once: the emergency stop was pressed, or the enclosure lost its power | when it is safe, release the emergency stop, then press **RESTART EVERYTHING**: see [Station Restart](../maintain/restart-the-station.md#emergency-stop) |
 | **THE POWER IS BACK** | everything that lost its power answers again | nothing |
 

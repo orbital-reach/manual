@@ -343,3 +343,6 @@ If it works on the screen but not from the panel, the panel's part or its
 wiring may be faulty. Carry on with the screen or the game controller, and
 tell whoever looks after the station which part it is, by its number on
 this page.
+
+Which pin each part is on, and the programs that check them all:
+[Control Panel Wiring](../hardware/control-panel-wiring.md).
