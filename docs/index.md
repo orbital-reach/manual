@@ -91,8 +91,8 @@ teach with it, and how to make new parts yourself.
 
 !!! tip "No internet at the exhibit?"
     This manual works without it. The station computer has its own copy,
-    and you can download one for your own computer:
-    [Offline Copy](read-offline.md). The
+    and you can download one for your own computer, or the whole manual
+    as one PDF file to save or print: [Offline Copy](read-offline.md). The
     [Running the Exhibit](operate/index.md), [Troubleshooting](fix/index.md)
     and [Maintenance](maintain/index.md) sections are also printed in the binder kept with the exhibit.
 

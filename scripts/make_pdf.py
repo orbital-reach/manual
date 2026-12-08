@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Make the whole manual into one PDF file, with a contents list.
 
-The PDF button at the top of every page (docs/javascripts/pdf-button.js)
+The Open the PDF button on the Offline Copy page (docs/read-offline.md)
 opens the file this writes, site/orbital-reach-manual.pdf. GitHub makes it
 each time it rebuilds the website (.github/workflows/docs.yml), straight
 after the build. To make it on this computer (HOW-TO-EDIT.md section 12):

@@ -19,10 +19,12 @@ own copy. Double-click **Manual** on its desktop. Or choose **Open the
 teachers' manual...** in the station's **Options** menu, at the top right
 of the mission list.
 
-**As one PDF file, to save or print:** the **PDF** button at the top of
-every page opens the whole manual as one PDF, with a contents list:
+**As one PDF file, to save or print:** the whole manual, with a contents
+list:
 [orbital-reach-manual.pdf](https://orbital-reach.github.io/manual/orbital-reach-manual.pdf)
-(about 13 MB and 260 pages in December 2026).
+(about 13 MB and 260 pages in December 2026). The manual's
+[Offline Copy](https://orbital-reach.github.io/manual/read-offline.html)
+page has it too.
 
 **On your own computer, without internet:** download the whole manual
 once, and read it from a folder after that.

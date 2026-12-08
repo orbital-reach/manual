@@ -48,8 +48,8 @@ env -u PYTHONPATH "$ROOT/.venv/bin/zensical" build --clean
 [ -f "$SITE/index.html" ] || die "the build did not write $SITE/index.html"
 echo "built $SITE"
 
-# 3. The whole manual as one PDF, which the PDF button at the top of every
-# page opens. GitHub makes it when it rebuilds the website
+# 3. The whole manual as one PDF, which the Open the PDF button on the
+# Offline Copy page opens. GitHub makes it when it rebuilds the website
 # (scripts/make_pdf.py, which needs a browser this computer does without),
 # so it is fetched from there: the website's newest, which matches this
 # copy after a `git pull`. A copy is kept in .cache/, for a build without
@@ -73,7 +73,7 @@ then
 elif [ -f "$ROOT/.cache/$PDF" ]; then
   echo "could not fetch the PDF (no internet, or the website has none): using the one fetched before"
 else
-  echo "could not fetch the PDF (no internet, or the website has none): the PDF button will open nothing in this copy until this fetches it"
+  echo "could not fetch the PDF (no internet, or the website has none): Open the PDF, on the Offline Copy page, will open nothing in this copy until this fetches it"
 fi
 if [ -f "$ROOT/.cache/$PDF" ]; then
   cp "$ROOT/.cache/$PDF" "$SITE/$PDF"
