@@ -16,8 +16,8 @@ are dated: where a part is still being built, it says so.
 |---|---|
 | **Station computer** (Dell OptiPlex 5060) | Runs the station: its two windows, the 3D view of the arm, and the software that moves the arm. The game controller plugs into it. |
 | **The robot arm** (myCobot 280 JN, by Elephant Robotics) | The arm itself. It has its own small computer inside, which takes about two minutes to start after its power comes on. |
-| **Camera computer** (Raspberry Pi 4B) | Runs the cameras, and sends their pictures to the station computer. |
-| **Cameras** | On a USB hub with its own power brick. The station is set up for six: one on the arm's wrist, one overhead, and one in each of the four corners. |
+| **Camera computer** (Raspberry Pi 4B) | Runs the four corner cameras, and sends their pictures to the station computer. Replacing it: [Camera Computer Replacement](../maintain/replace-the-camera-computer.md). |
+| **Cameras** | Six: one in each of the four corners, on a USB hub with its own power brick, cabled to the camera computer; and one on the arm's wrist and one overhead, on the arm's USB strip. |
 | **Router** (TP-Link Archer) | The exhibit's own network. The computers are cabled to it, and the smart plugs join its Wi-Fi. It has no internet. |
 | **Room lights** | LED strips, driven by a small controller board (an ESP32) through two lighting decoders. |
 | **Smart plugs** (three) | Let the station switch the arm, the camera computer and the room lights on and off. |
@@ -109,7 +109,8 @@ start of every day. So does **RESTART EVERYTHING**, when the station shows
 ### Manual Power-On Order
 
 If everything is off at the wall, switch on in this order. The router
-comes first, because every computer gets its network address from it.
+comes first, because the station computer, the camera computer and the
+arm talk to each other through it.
 
 1. The router
 2. The station computer

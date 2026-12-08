@@ -39,6 +39,8 @@ controls move the arm on the screen, the window shows SIMULATION.
    says **TURN CAMERAS ON** instead.
 3. If the line under the button says *The camera computer did not come
    back on* or *their power switch is not answering*, call for help.
+4. If the camera computer has failed for good, it can be replaced:
+   [Camera Computer Replacement](../maintain/replace-the-camera-computer.md).
 
 ## One Camera on STANDBY
 

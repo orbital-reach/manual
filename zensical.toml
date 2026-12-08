@@ -66,6 +66,7 @@ nav = [
       { "Power Switches Icon" = "maintain/power-switches.md" },
       { "Terminal Commands" = "maintain/type-a-command.md" },
       { "Arm Replacement" = "maintain/replace-the-arm.md" },
+      { "Camera Computer Replacement" = "maintain/replace-the-camera-computer.md" },
   ] },
   { "Mission Guides" = [
       "teach/index.md",

@@ -97,8 +97,9 @@ this computer's own.
     ~/arm_ws/scripts/run_station.sh --install-launcher
     ```
 
-The camera computer has its own steps, in the engineering notes'
-camera runbook.
+The camera computer has its own steps: see
+[Camera Computer Replacement](../maintain/replace-the-camera-computer.md),
+and the engineering notes' camera runbook.
 
 ## From Controls to Arm
 
