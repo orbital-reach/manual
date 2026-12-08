@@ -98,10 +98,8 @@ arm_manual/
     ├── stylesheets/extra.css  the manual's own looks: the photo and check
     │                          boxes, the frame around pictures, and the
     │                          sections' arrows and numbers
-    ├── javascripts/sections.js  numbers each page's sections and makes
-    │                          them fold (section 3)
-    └── javascripts/pdf-button.js  the PDF button at the top of every
-                               page (section 12)
+    └── javascripts/sections.js  numbers each page's sections and makes
+                               them fold (section 3)
 ```
 
 Three things to remember:
@@ -712,9 +710,10 @@ on the station computer.
    the build. When it turns green, the change is on
    <https://orbital-reach.github.io/manual/>. If it turns red, click it to
    read why. The same build remakes the zip that teachers download to read
-   without internet (`docs/read-offline.md`), and the PDF that the **PDF**
-   button at the top of every page opens (`scripts/make_pdf.py`): every
-   page in `nav`, in its order. A page not in `nav` is not in the PDF.
+   without internet, and the PDF that the **Open the PDF** button opens
+   (`scripts/make_pdf.py`): every page in `nav`, in its order. A page not
+   in `nav` is not in the PDF. Both are on the Offline Copy page
+   (`docs/read-offline.md`).
 
 **The station computer's copy** (it needs internet for the `git pull`):
 
@@ -773,7 +772,7 @@ see:
 | The build is red at `python scripts/make_pdf.py` | The PDF could not be made, so the website was not updated | Click the step to read why. If a download failed, press **Run workflow** on the Actions tab to try again |
 | A `WARNING:` line in the build's PDF step | Something in the PDF did not come out right; the line says what | Fix it on the page the line names |
 | A page is missing from the PDF | It is not in `nav` | Section 10, step 3 |
-| The **PDF** button opens nothing in your own preview | Only GitHub's build makes the PDF | Ignore it, or make one: section 12, "The PDF on your own computer" |
+| **Open the PDF** opens nothing in your own preview | Only GitHub's build makes the PDF | Ignore it, or make one: section 12, "The PDF on your own computer" |
 
 For anything not covered here, Zensical's own documentation is at
 <https://zensical.org/docs/>.

@@ -13,21 +13,20 @@ list.
 
 ## As One PDF File
 
-The **PDF** button at the top of every page, to the left of **Search**,
-opens the whole manual as one PDF file: every page in the menu, in the menu's
+The whole manual as one PDF file: every page in the menu, in the menu's
 order, with a contents list at the front. Save it to read without
 internet, or print it.
 
-- **To save it:** press **PDF**, then the download button of the PDF that
-  opens, or **Ctrl+S**.
-- **To print it:** press **PDF**, then the print button of the PDF that
-  opens, or **Ctrl+P**. It is about 260 pages, US Letter size. To print
-  one part, find its page numbers in the contents list, and type them in
-  the print window's **Pages** box, for example `21-33`.
+[Open the PDF](orbital-reach-manual.pdf){ .md-button .md-button--primary }
 
-Or download it from here:
-[orbital-reach-manual.pdf](orbital-reach-manual.pdf), about 13 MB in
-December 2026.
+It is about 260 pages, US Letter size, and about 13 MB, in December 2026.
+
+- **To save it:** press **Open the PDF**, then the download button of the
+  PDF that opens, or **Ctrl+S**.
+- **To print it:** press **Open the PDF**, then the print button of the
+  PDF that opens, or **Ctrl+P**. To print one part, find its page numbers
+  in the contents list, and type them in the print window's **Pages** box,
+  for example `21-33`.
 
 The contents list has the same numbers as the menu (3a1 Daily Startup).
 A PDF reader's side panel lists the same entries as bookmarks. A link to
@@ -79,8 +78,8 @@ download and unzip it again.
     back: 256 pages, every link inside it landing on a page, and its
     contents list and bookmarks numbered as the menu is. Still to try:
 
-    - [ ] The **PDF** button on the website (the PDF is made from the
+    - [ ] **Open the PDF**, on the website (the PDF is made from the
           first rebuild after this section)
     - [ ] The PDF opened and printed on Windows, on a Mac and on a phone
-    - [ ] The station computer's **PDF** button, after its copy is
+    - [ ] **Open the PDF** in the station computer's copy, after it is
           updated

@@ -33,10 +33,10 @@ jobs:
       # The browser that prints the PDF below, and the libraries it needs.
       - run: python -m playwright install --with-deps --only-shell chromium
       - run: zensical build --clean
-      # The whole manual as one PDF, which the PDF button at the top of every
-      # page opens: site/orbital-reach-manual.pdf (scripts/make_pdf.py). Made
+      # The whole manual as one PDF, which the Offline Copy page's button
+      # opens: site/orbital-reach-manual.pdf (scripts/make_pdf.py). Made
       # before the zip, so the button works in the downloaded copy too. If
-      # this step fails, the website is not updated: the PDF button would
+      # this step fails, the website is not updated: the button would
       # otherwise open nothing.
       - run: python scripts/make_pdf.py
       # The copy to download and read without internet
