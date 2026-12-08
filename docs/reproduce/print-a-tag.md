@@ -16,11 +16,7 @@ computer has no printer, so you carry the tag over on a **USB stick**.
     skip step 1: choose the part in **Objects and tags...**, and start at
     step 2.
 
-!!! check "To check: draft written by Claude from the station's code"
-    Nobody has yet followed these steps on the real station. Before teachers
-    use this page:
-
-    - [ ] Follow it once, start to finish, and fix anything that differs
+!!! check "To do"
     - [ ] Replace each "Photo needed" box with a picture
 
 ## Adding the Object to the Station

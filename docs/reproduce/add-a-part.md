@@ -118,9 +118,7 @@ computer:
 Anyone with a free GitHub account can offer a part. GitHub turns it into a
 request, and someone on the team checks it before it goes on the website.
 
-!!! check "To check: not yet followed by anyone"
-    - [ ] Follow these steps once, start to finish, and fix anything that
-          differs
+!!! check "To do"
     - [ ] Add screenshots of the GitHub pages
 
 1. Name a folder on your computer after the part, in small letters and

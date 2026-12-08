@@ -4,11 +4,6 @@ For whoever looks after the station computer, or works on the code next.
 The station runs on **ROS 2 Jazzy**, on **Ubuntu 24.04**, and is written
 mostly in Python.
 
-!!! check "To check: draft written by Claude from the project's code"
-    - [ ] Set up a spare computer from scratch with
-          [the steps below](#set-up-a-computer-from-scratch), and correct
-          anything that differs
-
 ## Computers and Their Roles
 
 | Computer | Runs |
