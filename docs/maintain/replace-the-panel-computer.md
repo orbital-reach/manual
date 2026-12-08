@@ -14,21 +14,11 @@ underneath it. Either the board or the card can fail:
 If you cannot tell which failed, try the old card in a new board first.
 The panel's card has moved to a new board before, and worked as it was.
 
-!!! check "To check: drafted by Claude from the station's code and notes"
-    Nobody has replaced the panel's computer with this page, and its
-    set-up program has only been tested against a pretend one. Before a
-    teacher relies on this page:
-
-    - [ ] Run the program's check with the panel there now (the
-          [Check-Only Run](#check-only-run)): it should end READY
-    - [ ] How the panel opens, and where its computer sits (photos)
-    - [ ] How the panel's wires reach the Pi: by one ribbon cable to the
-          red breakout board, or wire by wire (photo)
-    - [ ] Which system Raspberry Pi Imager should write (below), whether
-          it has the two Python parts the panel's program needs, and
-          whether Imager's settings screen matches the table below
-    - [ ] Where the team keeps the panel computer's password
-    - [ ] Follow the page once, start to finish, and fix what differs
+!!! warning "Not yet tried on a real panel"
+    Nobody has replaced the panel's computer with this page yet, and its
+    set-up program has only been tried against a pretend one. If
+    anything differs from this page, stop and ask the team: see
+    [Getting Help](../fix/index.md#when-to-call-for-help).
 
 !!! danger "Buy the same model"
     **Raspberry Pi 3 Model B+**. The panel's wiring is made for its 40-pin
@@ -134,8 +124,10 @@ switch, and switch 1).
    what to fix. Fix those (the table below says how), then run it again:
    it skips what is already done.
 
-!!! check "To fill in"
-    - [ ] Where the panel computer's password is kept (its user is `pi`)
+**The panel computer's password** is the password of its user `pi`. On a
+new card, it is the one you set in Imager. For the old card, ask the
+team: see [Getting Help](../fix/index.md#when-to-call-for-help). It is not on this public
+website.
 
 Every line it prints starts with a mark: **[ OK ]** as it should be,
 **[FAIL]** must be fixed, **[WARN]** the panel works but tell the team,

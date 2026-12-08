@@ -23,24 +23,12 @@ station computer, that carries its settings, missions and keys. See
 still be set up, but the smart plugs must be paired again and the missions
 teachers made are lost: call for help.
 
-!!! check "To check: drafted by Claude from the station's code and notes"
+!!! warning "Not yet tried on a real station computer"
     Nobody has replaced the station computer yet, and both programs on
-    this page have only been tested against a pretend station computer.
-    Before a teacher relies on this page:
-
-    - [ ] Run the program's check on the station computer there now (the
-          [Check-Only Run](#check-only-run)). If it names the router's
-          port, run it once without `--check`
-    - [ ] Make the first [Station Kit](#station-kit), keep it, and fill in
-          where it is kept and where its passphrase is
-    - [ ] The [setup screen settings](#setup-screen-settings) on the
-          station computer there now, and whether switch 1 wakes it
-    - [ ] Where its disk is and how it comes out (photo)
-    - [ ] Where the team keeps the control panel computer's password
-    - [ ] Whether Raspberry Pi Imager and Ubuntu's installer ask what
-          [New Disk](#new-disk) says
-    - [ ] The times on this page: they are guesses
-    - [ ] Follow the page once, start to finish, and fix what differs
+    this page have only been tried against a pretend one. The times
+    on this page are estimates. If anything differs from this page,
+    stop and ask the team: see
+    [Getting Help](../fix/index.md#when-to-call-for-help).
 
 !!! danger "Buy a computer like it"
     Best: another **Dell OptiPlex 5060** (refurbished ones are sold).
@@ -113,10 +101,10 @@ You need:
 - the new disk, fitted in the station computer (or a new computer)
 - a USB stick of 8 GB or more, for Ubuntu's installer: it is wiped
 - a computer with internet, to make the installer stick
-- the [station's kit](#station-kit) and its passphrase, from where the
-  team keeps them
-- the station computer's password (the team keeps it with the others),
-  or a new one, written down there
+- the [station's kit](#station-kit) and its passphrase: ask the team,
+  see [Getting Help](../fix/index.md#when-to-call-for-help)
+- the station computer's password (ask the team), or a new one: write it
+  down, and give it to the team
 - the keyboard, mouse and a monitor on the station computer, and internet
   for it: its Wi-Fi, or a network cable from a router with internet
 
@@ -151,7 +139,7 @@ You need:
     | your name | anything, for example *Orbital Reach* |
     | the computer's name | **orbitalreach-station** |
     | the username | **orbitalreach**, exactly: the kit is for this name |
-    | the password | the station computer's password. Write it down where the team keeps passwords |
+    | the password | the station computer's password. Write it down |
 
 3. When it says it is finished, take the stick out and restart. Log in
    with the password.
@@ -217,9 +205,9 @@ times. Then:
 
 Then **Apply**, and **Exit**.
 
-!!! check "To check"
-    - [ ] These settings on the station computer there now: nobody has
-          read them, and nobody has seen switch 1 wake it from off
+These settings have not been read on the station computer there now, and
+nobody has seen switch 1 wake it from off. If switch 1 does not start it,
+press the computer's own power button.
 
 ## Set-Up Program { #run-the-set-up-program }
 
@@ -247,9 +235,9 @@ DOWN**, then switch the control panel's **switch 1** back on if it is off.
    what to fix. Fix those (the table below says how), then run it again:
    it skips what is already done.
 
-!!! check "To fill in"
-    - [ ] Where the control panel computer's password is kept (its user is
-          `pi`)
+**The control panel computer's password** is the password of its user
+`pi`. Ask the team: see [Getting Help](../fix/index.md#when-to-call-for-help). It is not on this
+public website.
 
 Every line it prints starts with a mark:
 
@@ -329,8 +317,9 @@ passphrase.
 
 !!! danger "The kit is a key"
     Whoever has the kit and its passphrase can switch the exhibit's smart
-    plugs and log in to its arm. Keep both where the team keeps its
-    passwords. Never put the kit on this website, or send it by email.
+    plugs and log in to its arm. Give both only to the team, and keep
+    them as they ask. Never put the kit on this website, or send it by
+    email.
 
 **When to make one:** once, as soon as the station works; and again after
 changes worth keeping, such as new missions. Each new kit replaces the
@@ -348,16 +337,12 @@ last.
 
 4. It asks for a passphrase. Type the **same passphrase as the last
    kit**, twice. For the first kit, just press **Enter**: it makes one and
-   shows it. Write it down where the passwords are kept, exactly.
+   shows it. Write it down exactly, and give it to the team.
 5. When it says **READY**, eject the stick with the arrow beside it in the
    Files window.
 6. On a computer with internet, copy the kit file from the stick to where
-   the team keeps it, replacing the older kit. Then delete it from the
-   stick.
-
-!!! check "To fill in"
-    - [ ] Where the kit is kept (a private shared folder, not this website)
-    - [ ] Where its passphrase is kept
+   the team keeps it (ask them where: [Getting Help](../fix/index.md#when-to-call-for-help)),
+   replacing the older kit. Then delete it from the stick.
 
 ## Engineering Notes
 
