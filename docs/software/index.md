@@ -70,11 +70,10 @@ this computer's own.
 3. Get the code into `~/arm_ws`:
 
     ```bash
-    git clone https://github.gatech.edu/bdavis382/mr_roboto-capstone-fall26.git ~/arm_ws
+    git clone https://github.com/orbital-reach/code.git ~/arm_ws
     ```
 
-    If it asks for a username, ask the team for access: see
-    [Getting Help](../fix/index.md#when-to-call-for-help).
+    It needs no GitHub account: the code is public.
 
 4. Install everything the station needs, and build it:
 
@@ -155,7 +154,8 @@ The code is one ROS 2 workspace, `~/arm_ws`, in ten packages:
 ## Code Repository { #code-repository }
 
 The code, and the engineering notes below, are in one repository:
-<https://github.gatech.edu/bdavis382/mr_roboto-capstone-fall26>. Step 3 of
+<https://github.com/orbital-reach/code>, in the
+[GitHub Organization](#github-organization) below. Step 3 of
 [Fresh Computer Setup](#set-up-a-computer-from-scratch) fetches it.
 
 ## Engineering Notes
