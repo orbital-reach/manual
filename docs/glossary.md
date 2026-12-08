@@ -152,7 +152,9 @@ they appear on the station's screens. If you are new to the exhibit, read
 
 **Router**
 :   The box that makes the exhibit's own network, under the enclosure's
-    floor. It has no internet.
+    floor. It has no internet. The emergency stop cuts its power too, and
+    it takes about a minute to start again: see
+    [Router Starting Up](fix/messages.md#router-starting-up).
 
 **Simulation**
 :   See **arm on the screen**. **SIMULATION** in the cameras window shows

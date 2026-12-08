@@ -63,6 +63,19 @@ lines come back by themselves once the device answers again.
 | **THE POWER WAS CUT** | the arm, the cameras and the lights stopped answering at once: the emergency stop was pressed, or the enclosure lost its power | when it is safe, release the emergency stop and check the enclosure's surge protector is switched on, then press **RESTART EVERYTHING**: see [Station Restart](../maintain/restart-the-station.md#emergency-stop) |
 | **THE POWER IS BACK** | everything that lost its power answers again | nothing |
 
+### Router Starting Up { #router-starting-up }
+
+The **router** makes the exhibit's own network, and the emergency stop
+cuts its power with everything else in the enclosure. When the power
+comes back, after the emergency stop is released or after a power cut,
+the router takes **about a minute** to start. Until it has, nothing can
+connect: the arm, the camera computer, the lights and the smart plugs
+all fail to answer, and the NO CONTACT lines above are expected.
+
+Wait for it. They come back by themselves once the router is up. If
+something has still not connected a few minutes later, restart the
+station: see [Station Restart](../maintain/restart-the-station.md).
+
 ## Cameras
 
 | Message | What it means | What to do |
