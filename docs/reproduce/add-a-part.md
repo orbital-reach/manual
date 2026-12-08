@@ -145,8 +145,6 @@ Fill in its page, and publish again with the same command.
 
 ## Without a GitHub Account
 
-Send the files to the team, and say what the part is and how you use it.
-We will add it.
-
-!!! check "To check"
-    - [ ] Who teachers send part files to, and how
+Keep the part's files yourself: without an account they are not added to
+this website. A free GitHub account is all that
+[Using a Web Browser](#using-a-web-browser) needs.

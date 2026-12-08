@@ -8,18 +8,6 @@ have its own music and room lighting.
 **You need:** the station PIN, and any pictures or songs you want to use,
 on a USB stick or already on the station computer.
 
-!!! check "To check: draft written by Claude from the station's code"
-    The pictures on this page are the station's own screens, drawn by the
-    station's code, but nobody has yet followed these steps on the station.
-    Before teachers use this page:
-
-    - [ ] Make a mission start to finish, with a picture from a USB stick
-          and a song, then run it
-    - [ ] Change a ready-made mission, and check the change shows when it
-          runs
-    - [ ] Steps along the path: type a tag's name (`tag_12`) for a mission
-          you made, and check assisted mode's PATH offers it
-
 ## Opening the Mission Form
 
 - **To make a new mission:** in the mission list, press **Options**, then

@@ -6,11 +6,6 @@ closes the station. Then switch the station computer off with
 **switch 1** on the control panel. About **3 minutes**. You need the
 station [PIN](the-pin.md).
 
-!!! check "To check: draft written by Claude from the station's code"
-    - [ ] Watch SHUT DOWN and switch 1 once on the station, and correct
-          anything that differs
-    - [ ] Anything else to switch off or lock before leaving
-
 ## Resting the Arm
 
 If the real arm is being controlled, open **ARM POSES** at the top of the
@@ -56,6 +51,22 @@ switches off (see [Control Panel](control-panel.md#power)).
 
 **Without the control panel:** click the top right corner of the screen,
 then the power symbol, then **Power Off...**, and **Power Off** again.
+
+## Power Off at the Wall { #power-off-at-the-wall }
+
+Not needed, but recommended at the end of the day. Once the station
+computer is off and the control panel has gone dark:
+
+1. **Switch surge protector A off**, under the control station. It
+   powers the control panel, and surge protector B, which powers the
+   station computer, its screens and the speaker.
+2. **Press the emergency stop** on the enclosure. It cuts the power to
+   everything inside the enclosure.
+
+Where each one is, and what it powers:
+[Power and Network](../hardware/power-and-network.md). The next
+morning, [Daily Startup](start-the-day.md#power-on-at-the-wall)
+switches them back on first.
 
 ## Still-Busy Warning
 

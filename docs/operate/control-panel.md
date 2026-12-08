@@ -27,9 +27,6 @@ picture each part also has a number or a letter: look it up in the
           the screen's Local move, and SMALL MOVE, the right-hand one, its
           Global move, as the station was set up on 2026-12-05.
     - [ ] Where the **master switch** sits: it is not in the picture.
-    - [ ] Try every control in each mode, and correct anything described
-          wrongly. Assisted mode has not yet been tried from the panel.
-    - [ ] **The displays (K, L, M)** have not yet been seen working.
 
 ## Panel Basics
 

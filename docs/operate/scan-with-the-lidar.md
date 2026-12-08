@@ -10,14 +10,7 @@ the station builds a 3D picture of the room out of dots, in the ARM VIEW.
 scans come from a lidar in the simulation; on the real arm, from the real
 one. Nothing else needs setting.
 
-!!! check "To check: draft written by Claude from the station's code"
-    Before teachers use this page:
-
-    - [ ] **SCAN THE ROOM has never been run on the real arm.** Before it
-          is, check the lidar's cable leaves room for the wrist to turn a
-          third of a turn each way, and watch the first run
-    - [ ] Record a scan in each of the three ways, on the screen arm and
-          on the real arm
+!!! check "To do"
     - [ ] Replace the "Photo needed" box with a picture
 
 ## Scan Display
@@ -64,6 +57,11 @@ With **Automatic scan** chosen, **SCAN THE ROOM** shows beside SCAN
 OPTIONS. Press it, and the arm stands up and turns its wrist round,
 stopping to scan as it goes. It records while it scans, even if the scan
 was paused. Keep hands clear.
+
+!!! warning "Check the lidar's cable first"
+    Before SCAN THE ROOM on the real arm, check that the lidar's cable
+    leaves room for the wrist to turn a third of a turn each way, and
+    watch the arm while it scans, ready to press **STOP**.
 
 - The button reads **STOP SCAN** and how far it has got, for example
   **STOP SCAN 40%**. Press it to stop the scan.

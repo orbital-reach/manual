@@ -8,9 +8,10 @@ it.
     This manual is public. Keep the PIN with the exhibit's paperwork, not
     here.
 
-!!! check "To do"
-    - [ ] Decide where teachers get the PIN, and say so here (without the
-          PIN itself)
+**Getting the PIN:** ask the team (see
+[Getting Help](../fix/index.md#when-to-call-for-help)). **Write it
+down**, and keep it with the exhibit's paperwork, out of the students'
+sight. A PIN is 4 letters or numbers; capitals do not matter.
 
 ## PIN-Protected Buttons
 
@@ -26,4 +27,26 @@ it.
 ## Changing the PIN
 
 In the mission list, open **Options** and choose **Change the station
-PIN...**.
+PIN...**. Write the new PIN down.
+
+## Lost PIN { #lost-pin }
+
+The station keeps the PIN in a form nobody can read back, so a lost PIN
+cannot be looked up. Clear it instead, and choose a new one:
+
+1. On the station computer, open a terminal: press **Ctrl+Alt+T** (see
+   [Terminal Commands](../maintain/type-a-command.md)).
+2. Paste this, and press **Enter**. It deletes the stored PIN, and
+   prints nothing:
+
+    ```bash
+    rm ~/.config/arm_station/pin
+    ```
+
+3. Press any button that asks for the PIN. The station now says
+   **CHOOSE A STATION PIN**: type a new PIN in **New PIN** and in **New
+   PIN again**, and press **OK**.
+4. Write the new PIN down.
+
+The PIN keeps students away from these buttons. It is not a lock
+against anyone who can use the station computer's keyboard.

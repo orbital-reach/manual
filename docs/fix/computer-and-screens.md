@@ -12,8 +12,6 @@ not, each step can be done by hand.
           and the two surge protectors under the control station
     - [ ] Whether the surge protectors have their own on/off switches, and
           what their lights show when on
-    - [ ] Where the station's terminal window is while its windows are
-          up (for [Station Restart](../maintain/restart-the-station.md#station-frozen))
 
 ## Computer Stays Off { #computer-stays-off }
 

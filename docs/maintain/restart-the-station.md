@@ -22,8 +22,12 @@ About **5 minutes**.
    Station**, and follow [Daily Startup](../operate/start-the-day.md).
 
 !!! danger "If the arm will not move to rest"
-    SHUT DOWN switches the arm off where it is, and if it is standing up it
-    may fall and damage itself. Ask for help before you shut down.
+    SHUT DOWN switches the arm off where it is, and a standing arm goes
+    limp and falls. That is not good for it, but it has been done before.
+    Shut down anyway (choose **FORCE SHUT DOWN** if the station says
+    something is still busy), then go straight to the arm and hold it
+    up: there is time to reach it before it falls. Lower it gently once
+    it goes limp.
 
 ## Frozen Station: Ctrl+C { #station-frozen }
 
@@ -73,11 +77,3 @@ surge protector of its own, in the bottom of the enclosure, between the
 emergency stop and the smart plugs. Check that it is plugged in and
 switched on. See
 [Power Distribution](../hardware/power-and-network.md#power-distribution).
-
-!!! check "To check: drafted by Claude from the station's code and notes"
-    - [ ] Run the emergency stop steps once: THE POWER WAS CUT and
-          RESTART EVERYTHING have never been through a real power cut
-    - [ ] How long the enclosure's network takes to come back ("about a
-          minute" was not timed)
-    - [ ] Where the station's terminal window is, and a photo of it
-    - [ ] What a teacher can safely do when the arm cannot be rested

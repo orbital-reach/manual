@@ -2,17 +2,21 @@
 
 About **5 minutes**, most of it waiting. Do this before the students arrive.
 
-!!! check "To check: draft written by Claude from the station's code"
-    The steps and the on-screen messages below were taken from the station's
-    software and the project's notes, not watched on the real screen. The
-    order of the MISSION LOG lines was checked against the station's code
-    on 2026-12-08. Before teachers use this page:
-
-    - [ ] Turn switch 1 on, then switch 2, and check the screens say
-          **STANDBY**, then **PLEASE WAIT**, as below. Both switches
-          started the station on 2026-12-01, before these two loading
-          screens were added.
+!!! check "To do"
     - [ ] Replace each "Photo needed" box with a picture.
+
+## Power On at the Wall { #power-on-at-the-wall }
+
+Only if the power was switched off at the wall the evening before (see
+[Daily Shutdown](end-the-day.md#power-off-at-the-wall)). Otherwise go
+straight to [Switching On](#switching-on).
+
+1. **Release the emergency stop** on the enclosure. The enclosure's
+   network comes back, and the camera computer starts by itself.
+2. **Switch surge protector A on**, under the control station.
+3. Go on with [Switching On](#switching-on). If switch 1 does not start
+   the station computer, press the computer's own power button: see
+   [Computer Stays Off](../fix/computer-and-screens.md#computer-stays-off).
 
 ## Switching On { #switching-on }
 

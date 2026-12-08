@@ -5,18 +5,8 @@ then tell the station which one it is, with **TOOL** in the ARM VIEW.
 
 **You need:** the station PIN, and the tool you are fitting.
 
-!!! check "To check: draft written by Claude from the station's code"
-    Nobody has yet followed these steps on the station. A **TOOL** chosen
-    while the real arm is off is the one **TURN ARM ON** then starts the
-    arm with: checked in the station's code on 2026-12-08. Before teachers
-    use this page:
-
-    - [ ] Change to each tool once, following the steps, and photograph
-          how it fits and where its cable plugs in
-    - [ ] The magnet's push (Magnet on pressed twice): it has not yet
-          been tried on the real magnet
-    - [ ] Set a home and a rest pose for one tool, and check GO HOME and
-          GO TO REST POSE go there
+!!! check "To do"
+    - [ ] Photograph each tool on the arm, and where its cable plugs in
 
 ## Available Tools
 

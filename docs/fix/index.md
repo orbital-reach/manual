@@ -63,8 +63,13 @@ replacing the arm, are in [Maintenance](../maintain/index.md).
 
 ## Getting Help { #when-to-call-for-help }
 
-If a page's steps did not fix it, stop there and contact:
+If a page's steps did not fix it, stop there and contact the team:
 
-!!! check "To fill in"
-    - [ ] Who to call or email, and how
-    - [ ] What to tell them: which page you followed, and what the screen says
+- **Email:** [davis420ben@gmail.com](mailto:davis420ben@gmail.com)
+- **Text:** 770.688.5304
+
+Tell them:
+
+- which page of this manual you followed, and the step where it went wrong
+- what the screen says: a photo of the screen is best
+- what the arm is doing: still, floppy, or moving

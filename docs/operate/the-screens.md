@@ -12,7 +12,6 @@ says, for example, "open ARM POSES and press GO HOME", you know where
 to look. To open the station, see [Daily Startup](start-the-day.md).
 
 !!! check "To check"
-    - [ ] Which monitor shows which window at the student desk
     - [ ] Replace the drawings below with photos of the real screens, with
           the arm and the camera pictures showing
 

@@ -12,22 +12,13 @@ there stops the whole arm from answering.
     Switching the arm off and on again, however many times, does not help
     while a wire is loose. Check the cable first.
 
-!!! check "To check: draft written by Claude from the engineering notes"
-    Taken from the one time this happened (20 October 2026). Before teachers
-    use this page:
-
-    - [ ] Step 1: is it safe for a teacher to test the arm by hand while it
-          is switched on?
-    - [ ] Step 2: SHUT DOWN switching a floppy arm off has not been seen
-          (it was worked out from the station's code, 2026-12-08)
-    - [ ] Step 6: what should a teacher do if the arm is stiff without the
-          gripper? (Can classes go on without it?)
-
 ## Gripper Cable Check
 
-1. **Check that it really is floppy.** Gently try to move the arm's tip
-   by hand. If it holds firm, this is not your problem: go back to
-   [Troubleshooting](index.md).
+1. **Check that it really is floppy.** First press **STOP** on the
+   screen (or **HELP** on the control panel), so that nothing moves the
+   arm while your hand is on it. Then gently try to move the arm's tip
+   by hand. Do not force it. If it holds firm, this is not your problem:
+   go back to [Troubleshooting](index.md).
 
 2. **Switch the arm off with SHUT DOWN.** After a start that failed, the
    station's arm power button offers **TURN ARM ON** again, not TURN ARM
@@ -60,6 +51,11 @@ there stops the whole arm from answering.
    stiff now, the gripper
    or its cable is the problem: leave it unplugged and
    [call for help](index.md#when-to-call-for-help).
+
+    **Classes can go on without the gripper.** Take it off the arm, and
+    choose **Nothing** for **TOOL**, as in
+    [Arm Tools](../operate/change-the-tool.md). The arm still flies, but
+    cannot pick anything up.
 
 ??? info "Why one loose wire stops everything (for the curious)"
     The arm's motors and the gripper's motor all hang on one shared line,

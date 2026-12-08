@@ -10,16 +10,11 @@ It needs no internet: it talks to the arm over the exhibit's own network.
 the new arm's password (below), a roll of masking tape and a pen, and
 whatever opens the arm's base bolts and the plate's screws.
 
-!!! check "To check: drafted by Claude from the station's code and notes"
-    Nobody has replaced the arm yet, and the set-up program has only been
-    tested against a pretend arm. Before a teacher relies on this page:
-
-    - [ ] Run the program's check on the arm there now (step 5's
-          `--check`), with the station closed: every line should say OK
-    - [ ] What holds the arm's base down, and what tool opens it
-    - [ ] Where the team keeps the new arm's password (not on this
-          public website)
-    - [ ] Follow the page once, start to finish, and fix what differs
+!!! warning "Not yet tried on a real arm"
+    Nobody has replaced the arm yet, and the set-up program has only
+    been tried against a pretend arm. If anything differs from this
+    page, stop and ask the team: see
+    [Getting Help](../fix/index.md#when-to-call-for-help).
 
 !!! danger "Buy the same model"
     **myCobot 280 JN**, by Elephant Robotics: the one with the Jetson Nano
@@ -111,10 +106,9 @@ The station must be **closed** (it is, after SHUT DOWN).
    to fix. Fix those (the table below says how), then run it again: it
    skips what is already done.
 
-!!! check "To fill in"
-    - [ ] Where the new arm's password is kept. It is the password of the
-          arm's user `er`, from Elephant Robotics' instructions that come
-          with the arm
+**The new arm's password** is the password of its user `er`, in Elephant
+Robotics' instructions that come with the arm. If you cannot find it, ask
+the team: see [Getting Help](../fix/index.md#when-to-call-for-help).
 
 Every line it prints starts with a mark:
 

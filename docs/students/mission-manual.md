@@ -8,10 +8,6 @@ first.
     Print this page for students once it is checked. Before it is:
 
     - [ ] Read it with a student, and change any word they trip on
-    - [ ] Try every control in the tables on the station, and fix any that
-          is described wrong
-    - [ ] The control panel's section was rewritten on 2026-12-05 from the
-          station's map of the panel: try every row on the panel
     - [ ] The control panel's names come from a picture of its top. The
           knobs' small words (LOOK DOWN, FREE, LOOK FORWARD; DIRECT, HAND,
           ASSEMBLY) are not confirmed: read them off the panel

@@ -5,8 +5,8 @@ step, following the instructions on the main window. The station comes
 with the thirteen below. Each mission's page shows what the students
 read at each step, and what the mission teaches.
 
-The missions are grouped in a good order to teach them: steering the arm
-first, then picking up one thing, then stacking and sorting several.
+The missions are grouped by kind: steering the arm, picking up one
+thing, and stacking and sorting several.
 Every student should fly **First Flight** before any other.
 
 The pages describe the missions as the station came with them. If
@@ -78,10 +78,5 @@ are listed under **Simulation missions** in the mission list.
 - In all but Sound Hunt, a glowing ring shows round the finished job.
 - Where a step says **Go home**, that is **GO HOME** in **ARM POSES**, or
   **BACK** on the game controller.
-
-!!! check "To check"
-    - [ ] Open a simulation mission with the real arm in use, then press
-          SWITCH TO SIMULATION: does the scene then show?
-    - [ ] The suggested order, and the levels, against how classes get on
 
 *Coming: lesson ideas.*

@@ -4,15 +4,6 @@
 mission and is waiting for you. Students land a spacecraft gently on a
 glowing pad. It does not move the arm.
 
-!!! check "To check: draft written by Claude from the station's code"
-    Nobody has played it on the station yet. Before teachers use this page:
-
-    - [ ] Tick it for a mission, finish the mission, and play a game
-    - [ ] Check the on-screen buttons work with a finger on the touch
-          screen
-    - [ ] Check the pictures match the station's screen: they were made
-          from the station's own code, not taken on it
-
 ## Turning On the Game
 
 The game is offered only on missions you choose. Each mission starts with

@@ -17,8 +17,6 @@ screen: see [Real Arm and Simulation](real-arm-and-screen-arm.md).
     below instead.
 
 !!! check "To check"
-    - [ ] Try every control in the tables below on the station, and correct
-          any direction that is described wrongly
     - [ ] A photo of the game controller, with its buttons labelled
 
 ## STOP Button
@@ -104,10 +102,6 @@ choose the waypoint, and **Going to** shows which one is next.
 **No steps yet**, and the arm has nothing to move to. To give it one,
 right-click the thing in a camera view and choose **Go to**, or pick it in
 the list at the bottom of **PATH** and press **ADD**.
-
-!!! check "To check"
-    - [ ] Fly one mission with a path in Assisted mode, and add what a
-          teacher needs to know
 
 ## Single Joint Mode
 

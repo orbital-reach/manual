@@ -8,8 +8,6 @@ mostly in Python.
     - [ ] Set up a spare computer from scratch with
           [the steps below](#set-up-a-computer-from-scratch), and correct
           anything that differs
-    - [ ] Decide where someone new finds the code and the engineering
-          notes, and who gives them access
 
 ## Computers and Their Roles
 
@@ -69,8 +67,15 @@ this computer's own.
     sudo apt update && sudo apt install -y git
     ```
 
-3. Get the code into `~/arm_ws`. The team gives you access to it, and the
-   command that fetches it (the box at the top of this page).
+3. Get the code into `~/arm_ws`:
+
+    ```bash
+    git clone https://github.gatech.edu/bdavis382/mr_roboto-capstone-fall26.git ~/arm_ws
+    ```
+
+    If it asks for a username, ask the team for access: see
+    [Getting Help](../fix/index.md#when-to-call-for-help).
+
 4. Install everything the station needs, and build it:
 
     ```bash
@@ -146,6 +151,12 @@ The code is one ROS 2 workspace, `~/arm_ws`, in ten packages:
 - Nothing the station writes goes under `install/`: a rebuild erases it.
 - The windows can run with no screen at all, so nearly everything can be
   tested on its own.
+
+## Code Repository { #code-repository }
+
+The code, and the engineering notes below, are in one repository:
+<https://github.gatech.edu/bdavis382/mr_roboto-capstone-fall26>. Step 3 of
+[Fresh Computer Setup](#set-up-a-computer-from-scratch) fetches it.
 
 ## Engineering Notes
 

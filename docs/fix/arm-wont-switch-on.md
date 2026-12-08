@@ -6,8 +6,6 @@ inside it, which takes about two minutes to start.
 
 !!! check "To check"
     - [ ] Where the arm's smart plug is, and what its light shows (photo)
-    - [ ] What a teacher should do for each message below, beyond calling
-          for help
 
 ## Power Messages
 
@@ -16,7 +14,7 @@ These show in the CONTROLS line (open CONTROLS with **▲** to see it), and as
 
 | It says | What to do |
 |---|---|
-| *Could not switch the arm: its power switch is not answering.* | The smart plug did not answer. Check it is plugged in at the wall, then try again. |
+| *Could not switch the arm: its power switch is not answering.* | The smart plug did not answer. Check that the emergency stop is released, the plug is plugged in, and the enclosure's surge protector is switched on (see [Power Distribution](../hardware/power-and-network.md#power-distribution)), then try again. |
 | *The arm did not start up. Ask a grown-up.* | First check whether the arm is floppy: see [Floppy Arm](arm-is-floppy.md). Otherwise [restart the station](../maintain/restart-the-station.md). |
 | *The arm is on, but the station could not connect to it. Ask a grown-up.* | [Station Restart](../maintain/restart-the-station.md). |
 | *Could not switch the arm off: its computer is not answering. It may still be starting.* | Wait two minutes, then try again. Nothing was switched off. |
