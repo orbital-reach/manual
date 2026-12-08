@@ -100,6 +100,7 @@ The station is now ready for a mission. :material-check-circle:{ style="color: #
 | Switch 1 is on, but the station computer stays off | [Computer Stays Off](../fix/computer-and-screens.md#computer-stays-off) |
 | The station computer is on, but its screens stay dark | [Dark Screens](../fix/computer-and-screens.md#dark-screens) |
 | The screens stay on **STANDBY**, and the station does not open | [Station Not Opening](../fix/computer-and-screens.md#station-not-opening) |
+| Nothing in the enclosure comes on: the arm, the camera computer and the room lights all stay off | [Emergency Stop](../maintain/restart-the-station.md#emergency-stop): the emergency stop may still be pressed in; release it |
 | Some cameras come on later than others | [Cameras After Startup](../fix/no-camera-picture.md#cameras-after-startup): normal |
 | **ARM POWER DID NOT WORK** in the MISSION LOG | [Arm Power Problems](../fix/arm-wont-switch-on.md) |
 | SWITCH TO REAL ARM stays grey | [Arm Power Problems](../fix/arm-wont-switch-on.md) |

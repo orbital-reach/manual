@@ -21,7 +21,7 @@ replacing the arm, are in [Maintenance](../maintain/index.md).
 | The students are told to "restart the station", or several things stop working at once | [Station Restart](../maintain/restart-the-station.md) |
 | The station does not respond, and SHUT DOWN does nothing | [Frozen Station](../maintain/restart-the-station.md#station-frozen) |
 | **THE POWER WAS CUT** across the top of the screens | [Emergency Stop](../maintain/restart-the-station.md#emergency-stop) |
-| Nothing in the enclosure has power: the arm, the camera computer and the room lights all off | [Emergency Stop](../maintain/restart-the-station.md#emergency-stop): check the emergency stop is released, and the enclosure's surge protector is switched on |
+| Nothing in the enclosure comes on: the arm, the camera computer and the room lights all stay off | [Emergency Stop](../maintain/restart-the-station.md#emergency-stop): first check that the emergency stop is not pressed in, and release it; then that the enclosure's surge protector is switched on |
 
 ### Arm
 
@@ -55,7 +55,7 @@ replacing the arm, are in [Maintenance](../maintain/index.md).
 
 | What you see | Page |
 |---|---|
-| No music, or no sound at all | [Music and Sound](../operate/music-and-sound.md#how-loud) |
+| No music, or no sound at all | [No Sound](../operate/music-and-sound.md#no-sound): check **Volume** on the screen and **AUDIO** on the control panel, then the computer's own volume, at the top right corner of the screen |
 | The sound changes a moment after **Volume** moves | [Volume](../operate/music-and-sound.md#how-loud): normal |
 | The room lights do not come on, or do not change | [Room Lighting](../operate/room-lighting.md#lights-not-changing) |
 | The lidar's dots do not stay | [Lidar Scanning](../operate/scan-with-the-lidar.md#starting-and-pausing): press **Record scan** |

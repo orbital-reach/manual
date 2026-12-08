@@ -13,9 +13,8 @@ pages aloud, and make a sound for tagged objects.
 - The sound changes **a moment after** the slider moves, from the screen
   or the control panel. That is normal: give it a moment before moving it
   further.
-- If the station is too quiet with **Volume** at the top, turn the
-  computer's own volume up: put **Volume** at the top, play a song, and
-  set the computer's volume with that.
+- No sound, or too quiet with **Volume** at the top: see
+  [No Sound](#no-sound).
 
 ## Muting the Music { #turn-the-music-off-for-a-while }
 
@@ -119,3 +118,23 @@ can have a sound of its own, from the same kinds of file as the songs.
 
 To silence every object at once, tick **Mute the objects' sounds** in
 **Options**.
+
+## No Sound { #no-sound }
+
+Nothing is heard from the station, or it is too quiet with **Volume** at
+the top. Check each of these:
+
+- **Volume on the screen**, the sky-blue slider in CONTROLS: it may be at
+  **OFF**, or low. Drag it to the right. If CONTROLS is folded to one
+  line, press **▲** at its right end to open it.
+- **AUDIO on the control panel** (slider 23): moving it moves **Volume**
+  on the screen too, so it may have been slid down to SOFT. Slide it up
+  toward LOUD. See [Control Panel](control-panel.md#mission).
+- **The computer's own volume**, which is separate from the station's:
+  click the top right corner of the screen, and drag the slider beside the
+  speaker symbol all the way to the right. If the sound is muted, click
+  the speaker symbol to unmute it.
+- **Only the music, or only the objects, is silent:** in **Options**,
+  **Mute the background music** or **Mute the objects' sounds** may be
+  ticked ([above](#turn-the-music-off-for-a-while)). A mission with no
+  song of its own is silent while it is open, which is normal.
