@@ -20,7 +20,7 @@ computer, the card has failed too: make a new card for the new board.
     teacher relies on this page:
 
     - [ ] Run the program's check on the camera computer there now (the
-          [Check-Only Run](#check-only-run)): every line should say OK but
+          [Check-Only Run](#check-only-run)): it should end READY, with
           one WARN, about the router. Then run it once without `--check`,
           so the card keeps its network address itself
     - [ ] Where the camera computer sits, whether it is in a case, and

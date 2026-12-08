@@ -20,7 +20,7 @@ are dated: where a part is still being built, it says so.
 | **Room lights** | LED strips, driven by a small controller board (an ESP32) through two lighting decoders. |
 | **Smart plugs** (three) | Let the station switch the arm, the camera computer and the room lights on and off. |
 | **Game controller** (Logitech F310) | One way for students to control the arm: see [Arm Controls](../operate/control-the-arm.md#the-game-controller). |
-| **Control panel** | A panel of sticks, buttons and switches, with its own small computer. **Still being built.** |
+| **Control panel** | A panel of sticks, buttons and switches, with its own small computer. **Still being built.** Replacing its computer: [Control Panel Computer Replacement](../maintain/replace-the-panel-computer.md). |
 
 ### Arm Cords and End Plate
 
