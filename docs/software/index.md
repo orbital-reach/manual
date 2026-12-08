@@ -54,6 +54,11 @@ On a new computer, check `~/.config/arm_station/ros.env` afterwards (step
 
 ## Fresh Computer Setup { #set-up-a-computer-from-scratch }
 
+To replace the station computer itself, with its settings, missions and
+keys, follow [Station Computer Replacement](../maintain/replace-the-station-computer.md)
+instead: its kit and programs do all of this. The steps below set up a
+spare computer as a station of its own.
+
 Paste each command into a terminal (**Ctrl+Alt+T**, then
 **Ctrl+Shift+V**, then **Enter**:
 [Terminal Commands](../maintain/type-a-command.md)), and wait for

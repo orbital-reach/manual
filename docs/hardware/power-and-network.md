@@ -75,8 +75,9 @@ The pages after this one go down to each wire:
     - the **keyboard, mouse and game controller**, and the USB
       **Bluetooth and Wi-Fi adapters**, into its USB sockets;
     - the **speaker**, by an audio (aux) cable into its audio socket;
-    - two **network cables**: one to the router, and one straight to the
-      control panel's computer.
+    - two **network cables**: one to the router, through a **USB network
+      adapter** in a blue USB socket, and one straight to the control
+      panel's computer, in the station computer's own network socket.
 
 ## Network
 
