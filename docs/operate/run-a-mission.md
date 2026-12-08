@@ -7,7 +7,9 @@ can [make your own](#make-change-or-hide-a-mission).
 !!! check "To check"
     - [ ] Run one mission start to finish on the station, and correct
           anything that differs
-    - [ ] Does LISTEN (reading the page aloud) work on the station computer?
+
+    LISTEN, reading the page aloud, was heard working on the station
+    computer on 2026-10-13.
 
 ## Choosing a Mission
 
@@ -84,13 +86,16 @@ of its items ask for the [PIN](the-pin.md).
 | Mute the background music | silence every song, until it is unticked: see [Music and Sound](music-and-sound.md#turn-the-music-off-for-a-while) |
 | Mute the objects' sounds | silence the sounds tagged objects make |
 | Don't stop the arm when it hits hard | **leave this off**: see [Arm Stopped](../fix/arm-stopped.md) |
+| Don't stop the arm when the door is open | **leave this off**, unless the door's switch is broken: see [THE ARM WAITS FOR THE DOOR](../fix/arm-stopped.md#the-arm-waits-for-the-door) |
 | Let block code say typed words | until the station closes |
 | Change the station PIN... | |
 
-The picture and the list are in the menu's own order, drawn from the
-station's code on 2026-11-22. An item with a small switch beside it turns
-something on or off; one ending in **...** opens a window.
+The list is in the menu's own order, checked against the station's code
+on 2026-12-08: every item is always shown. An item with a small switch
+beside it turns something on or off; one ending in **...** opens a
+window.
 
 !!! check "To check"
-    - [ ] Open Options on the station and check this list against it
-    - [ ] Retake the picture: it does not show **Open the teachers' manual...**, added 2026-12-01
+    - [ ] Retake the picture: it was drawn on 2026-11-22, and does not
+          show **Open the teachers' manual...** (added 2026-12-01) or
+          **Don't stop the arm when the door is open**

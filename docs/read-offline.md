@@ -65,21 +65,24 @@ download and unzip it again.
 !!! check "To check: drafted by Claude"
     On 2026-12-05 a copy built the same way, unzipped on Windows with
     Windows' own unzipping, opened from its folder in Edge with every
-    picture and the menu. Still to try:
+    picture and the menu. On 2026-12-08 the zip was downloaded from the
+    website (89 MB): **index.html** is at its top, not in a folder, beside
+    the PDF and the search index, so Extract All's folder,
+    **orbital-reach-manual**, has **index.html** straight inside it.
+    Still to try:
 
-    - [ ] Download the zip from the website (it is made each time the
-          website is rebuilt, from the first rebuild after this page)
-    - [ ] Windows: Extract All makes a folder called
-          **orbital-reach-manual**, with **index.html** straight inside it
     - [ ] Mac: double-click the zip, and open **index.html**
     - [ ] Search, in the downloaded copy
 
     On 2026-12-07 the PDF was made on a development computer and read
     back: 256 pages, every link inside it landing on a page, and its
-    contents list and bookmarks numbered as the menu is. Still to try:
+    contents list and bookmarks numbered as the menu is. On 2026-12-08
+    the website had the PDF, 256 pages, but still showed the PDF button
+    in the top bar: the **Open the PDF** button above was not yet on the
+    website. Still to try:
 
-    - [ ] **Open the PDF**, on the website (the PDF is made from the
-          first rebuild after this section)
+    - [ ] **Open the PDF**, on the website, once the change that moved the
+          button here is on it
     - [ ] The PDF opened and printed on Windows, on a Mac and on a phone
     - [ ] **Open the PDF** in the station computer's copy, after it is
           updated

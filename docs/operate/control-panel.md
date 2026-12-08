@@ -29,8 +29,6 @@ picture each part also has a number or a letter: look it up in the
     - [ ] Where the **master switch** sits: it is not in the picture.
     - [ ] Try every control in each mode, and correct anything described
           wrongly. Assisted mode has not yet been tried from the panel.
-    - [ ] With the magnet or the lidar on the arm: do **OPEN GRIPPER** and
-          **CLOSE GRIPPER** do what the on-screen buttons do then?
     - [ ] **The displays (K, L, M)** have not yet been seen working.
 
 ## Panel Basics
@@ -227,6 +225,12 @@ to right:
 | 9 | **FORWARD** | the gripper towards what it points at, while held | nothing | along the path, then straight forward | nothing |
 | 10 | **BACK** | the gripper away from what it points at, while held | nothing | back along the path | nothing |
 | 21 | **SMALL MOVE** stick | **Global move**: LEFT and RIGHT turn the whole arm on its base, FORWARD and BACK tip the wrist | FORWARD and BACK move the chosen joint | nothing | moves the pointer |
+
+**With the magnet or the lidar on the arm**, OPEN GRIPPER and CLOSE
+GRIPPER do what the screen's two buttons do then: CLOSE GRIPPER is
+**Magnet on** and OPEN GRIPPER **Magnet off**; with the lidar, CLOSE
+GRIPPER is **Record scan** and OPEN GRIPPER **Pause scan**. See
+[Arm Tools](change-the-tool.md).
 
 !!! note "FORWARD and BACK on the sticks"
     The FORWARD and BACK printed on the BIG MOVE and SMALL MOVE sticks

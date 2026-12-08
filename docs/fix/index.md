@@ -15,12 +15,13 @@ replacing the arm, are in [Maintenance](../maintain/index.md).
 
 | What you see | Page |
 |---|---|
-| The station computer does not come on | [Station Computer and Screens](computer-and-screens.md#computer-stays-off) |
+| The station computer does not come on | [Computer Stays Off](computer-and-screens.md#computer-stays-off): check its surge protectors are switched on |
 | A monitor stays dark | [Dark Screens](computer-and-screens.md#dark-screens) |
 | The screens stay on **STANDBY**, and the station does not open | [Station Not Opening](computer-and-screens.md#station-not-opening) |
 | The students are told to "restart the station", or several things stop working at once | [Station Restart](../maintain/restart-the-station.md) |
 | The station does not respond, and SHUT DOWN does nothing | [Frozen Station](../maintain/restart-the-station.md#station-frozen) |
 | **THE POWER WAS CUT** across the top of the screens | [Emergency Stop](../maintain/restart-the-station.md#emergency-stop) |
+| Nothing in the enclosure has power: the arm, the camera computer and the room lights all off | [Emergency Stop](../maintain/restart-the-station.md#emergency-stop): check the emergency stop is released, and the enclosure's surge protector is switched on |
 
 ### Arm
 
