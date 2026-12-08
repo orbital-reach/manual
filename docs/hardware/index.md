@@ -14,7 +14,7 @@ are dated: where a part is still being built, it says so.
 
 | Part | What it does |
 |---|---|
-| **Station computer** (Dell OptiPlex 5060) | Runs the station: its two windows, the 3D view of the arm, and the software that moves the arm. The game controller plugs into it. |
+| **Station computer** (Dell OptiPlex 5060) | Runs the station: its two windows, the 3D view of the arm, and the software that moves the arm. The game controller plugs into it. Replacing it: [Station Computer Replacement](../maintain/replace-the-station-computer.md). |
 | **The robot arm** (myCobot 280 JN, by Elephant Robotics) | The arm itself. It has its own small computer inside, which takes about two minutes to start after its power comes on. |
 | **Camera computer** (Raspberry Pi 4B) | Runs the four corner cameras, and sends their pictures to the station computer. Replacing it: [Camera Computer Replacement](../maintain/replace-the-camera-computer.md). |
 | **Cameras** | Six: one in each of the four corners, on a USB hub with its own power brick, cabled to the camera computer; and one on the arm's wrist and one overhead, on the arm's USB strip. |

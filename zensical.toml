@@ -61,11 +61,16 @@ nav = [
   ] },
   { "Maintenance" = [
       "maintain/index.md",
-      { "Station Restart" = "maintain/restart-the-station.md" },
-      { "Power Switches Icon" = "maintain/power-switches.md" },
-      { "Terminal Commands" = "maintain/type-a-command.md" },
-      { "Arm Replacement" = "maintain/replace-the-arm.md" },
-      { "Camera Computer Replacement" = "maintain/replace-the-camera-computer.md" },
+      { "Restarts, Power and Commands" = [
+          { "Station Restart" = "maintain/restart-the-station.md" },
+          { "Power Switches Icon" = "maintain/power-switches.md" },
+          { "Terminal Commands" = "maintain/type-a-command.md" },
+      ] },
+      { "Part Replacement" = [
+          { "Arm Replacement" = "maintain/replace-the-arm.md" },
+          { "Camera Computer Replacement" = "maintain/replace-the-camera-computer.md" },
+          { "Station Computer Replacement" = "maintain/replace-the-station-computer.md" },
+      ] },
   ] },
   { "Mission Guides" = [
       "teach/index.md",

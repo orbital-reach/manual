@@ -2,24 +2,36 @@
 
 Jobs that keep the exhibit running: restarting the station, switching its
 power from the desktop, running a command in the terminal, and swapping in
-a new arm or camera computer when the old one fails. For something that
-has gone wrong, start at [Troubleshooting](../fix/index.md): its pages send
-you here when one of these jobs is the fix.
+a new arm, camera computer or station computer when the old one fails. For
+something that has gone wrong, start at [Troubleshooting](../fix/index.md):
+its pages send you here when one of these jobs is the fix.
+
+## Restarts, Power and Commands
 
 | Page | What it tells you | How long |
 |---|---|---|
 | [Station Restart](restart-the-station.md) | When the MISSION LOG says to restart the station, or several things stop working at once: three ways to restart it, from SHUT DOWN to the emergency stop, each to try only if the one before did not work. | about 5 minutes, the first way |
 | [Power Switches Icon](power-switches.md) | Switching the arm, the camera computer or the room lights on or off from the desktop, while the station is closed or will not respond. | |
 | [Terminal Commands](type-a-command.md) | How to run a command a page gives you: opening the terminal, pasting the command, and reading what it says back. | |
+
+## Part Replacement
+
+Each page says what plugs in where, how to take the old part out and fit
+the new one, and how to set it up with one program on the station
+computer.
+
+| Page | What it tells you | How long |
+|---|---|---|
 | [Arm Replacement](replace-the-arm.md) | When the arm wears out: taking the old one out, fitting the new one, setting up its software, and its first test flight. | about 2 hours |
 | [Camera Computer Replacement](replace-the-camera-computer.md) | When the camera computer or its memory card fails: what plugs in where, moving the old card into a new board, or preparing a new card somewhere with internet, then setting it up from the station computer. | about half an hour with the old card; about an hour more for a new card |
+| [Station Computer Replacement](replace-the-station-computer.md) | When the station computer or its disk fails: what plugs in where, moving the old disk into a new computer, or installing Ubuntu on a new disk and restoring the station from its kit, then setting it up. Also how to make the kit, which a new disk needs. | about an hour with the old disk; two to three hours more for a new disk |
 
 ## Regular Care
 
 | How often | What | Page |
 |---|---|---|
 | *Every week* | *coming* | |
-| *Every term* | *coming* | |
+| Every term, if missions or settings changed (suggested) | Make a new station kit, so a failed disk loses none of them | [Station Kit](replace-the-station-computer.md#station-kit) |
 
 ## Getting Help
 

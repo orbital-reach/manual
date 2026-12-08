@@ -27,6 +27,9 @@ dark.
 A computer started by its own button is safe from the panel: the panel
 switches it off only when someone turns switch 1 off.
 
+If its own button does not start it either, the computer or its disk may
+have failed: see [Station Computer Replacement](../maintain/replace-the-station-computer.md).
+
 ## Dark Screens { #dark-screens }
 
 The computer is on, but a monitor stays dark. This can happen when the
