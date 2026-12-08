@@ -8,9 +8,10 @@ then **switch 2**, MONITORS, opens the station program (see
 not, each step can be done by hand.
 
 !!! check "To check: drafted by Claude from the project's notes"
-    - [ ] Photos: the station computer's power button, and each monitor's
-    - [ ] Started by its own button, does the computer show STANDBY, or
-          the plain desktop?
+    - [ ] Photos: the station computer's power button, each monitor's,
+          and the two surge protectors under the control station
+    - [ ] Whether the surge protectors have their own on/off switches, and
+          what their lights show when on
     - [ ] Where the station's terminal window is while its windows are
           up (for [Station Restart](../maintain/restart-the-station.md#station-frozen))
 
@@ -19,10 +20,22 @@ not, each step can be done by hand.
 Switch 1 is on, but the computer does not start, and the screens stay
 dark.
 
-1. Press the station computer's own **power button**. It starts as it
-   would from switch 1.
-2. If its screens stay dark, see [Dark Screens](#dark-screens).
-3. Open the station: see [Station Not Opening](#station-not-opening).
+1. **Check the power under the control station.** Two surge protectors
+   there power it: **surge protector A**, plugged into the wall socket,
+   and **surge protector B**, plugged into A. The station computer, its
+   monitors and the speaker are on B; the control panel is on A. Check
+   that each is plugged in and switched on. See
+   [Control Station](../hardware/power-and-network.md#control-station).
+2. **Check the control panel's master switch**, on the side of the
+   panel. Without it the panel has no power, and switch 1 cannot wake the
+   computer.
+3. **Press the station computer's own power button.** It starts, and
+   logs in by itself. With switch 1 on and the panel working, its screens
+   then show **STANDBY**, as when switch 1 starts it. If they show the
+   plain desktop instead, double-click **Arm Station** to open the
+   station.
+4. If its screens stay dark, see [Dark Screens](#dark-screens).
+5. If they stay on STANDBY, see [Station Not Opening](#station-not-opening).
 
 A computer started by its own button is safe from the panel: the panel
 switches it off only when someone turns switch 1 off.

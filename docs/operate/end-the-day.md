@@ -2,14 +2,13 @@
 
 After the last group: lower the arm, then press **SHUT DOWN**, which
 switches the arm, the camera computer and the room lights off and
-closes the station. About **3 minutes**. You need the station
-[PIN](the-pin.md).
+closes the station. Then switch the station computer off with
+**switch 1** on the control panel. About **3 minutes**. You need the
+station [PIN](the-pin.md).
 
 !!! check "To check: draft written by Claude from the station's code"
-    - [ ] Watch SHUT DOWN once on the station, and correct anything that
-          differs
-    - [ ] After SHUT DOWN, is the station computer switched off too, or
-          left on? Add how.
+    - [ ] Watch SHUT DOWN and switch 1 once on the station, and correct
+          anything that differs
     - [ ] Anything else to switch off or lock before leaving
 
 ## Resting the Arm
@@ -40,6 +39,23 @@ then **GOODBYE**, and the station closes. It takes a minute or two.
 
 Next time, opening the station switches the arm and the cameras back on by
 itself.
+
+## Switching the Computer Off { #switching-the-computer-off }
+
+SHUT DOWN closes the station, but leaves the station computer on. To
+switch it off, turn **switch 1** (OFF / ON), at the top left of the
+control panel, off. The screens go dark, and the computer switches itself
+off.
+
+Switch 1 off also does SHUT DOWN's job if the station is still open: it
+shuts the station down first, then switches the computer off. Rest the
+arm first, as above: if it is standing, the screen asks before anything
+switches off (see [Control Panel](control-panel.md#power)).
+
+[Daily Startup](start-the-day.md#switching-on) switches it back on.
+
+**Without the control panel:** click the top right corner of the screen,
+then the power symbol, then **Power Off...**, and **Power Off** again.
 
 ## Still-Busy Warning
 

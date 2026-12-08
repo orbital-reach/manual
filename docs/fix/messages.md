@@ -17,12 +17,6 @@ This page has every message, and what **you** do about it. The students'
 explanations often end "ask a grown-up": that is you, and this is what to
 do.
 
-!!! check "To check"
-    - [ ] "The arm's cable": which cable a teacher should check, and where
-          it is (a photo)
-    - [ ] Whether **CONTROLS UNPLUGGED** can happen at the station, and what
-          fixes it
-
 ## Arm
 
 | Message | What it means | What to do |
@@ -32,14 +26,14 @@ do.
 | **WAKING UP THE ARM** | its controls are still starting | wait a few seconds |
 | **THE ARM DID NOT WAKE UP** | part of the arm's controls did not start | [restart the station](../maintain/restart-the-station.md) |
 | **THE ARM IS NOT RESPONDING** | the arm stopped listening to the controls | [restart the station](../maintain/restart-the-station.md) |
-| **LOST TRACK OF THE ARM** | the station cannot tell where the arm is, so it will not move it | check the arm's cables are plugged in, then [restart the station](../maintain/restart-the-station.md) |
+| **LOST TRACK OF THE ARM** | the station cannot tell where the arm is, so it will not move it | check the arm's power cord and its network cable to the router are pushed in (see [Arm Cords](../hardware/arm-cords.md#base-connections)), then [restart the station](../maintain/restart-the-station.md) |
 | **EMERGENCY STOP IS ON** | someone pressed STOP | press **STOP** again to let the arm move |
 | **ARM AT THE INVISIBLE WALL** | it is as far as it may go that way | steer it back the other way |
 | **THE ARM IS PUSHING ON SOMETHING** | the arm feels something in its way | fine while picking something up; otherwise steer it back the way it came |
 | **ARM IS PUSHING HARD ON SOMETHING** | it pushed hard | let go of the controls, then steer it gently back |
 | **ARM HIT SOMETHING AND STOPPED** | it pushed hard and stopped itself | see [Arm Stopped](arm-stopped.md) |
 | **CONTROLS CONNECTED** | the controls reach the arm | nothing |
-| **CONTROLS UNPLUGGED** | the station cannot hear the controls | [restart the station](../maintain/restart-the-station.md) |
+| **CONTROLS UNPLUGGED** | the station is not hearing its own controls. It is not about the control panel's cable: the on-screen controls send all the time, so an unplugged panel does not show this | if it stays, [restart the station](../maintain/restart-the-station.md) |
 
 ## Real Arm Power
 
@@ -61,12 +55,12 @@ lines come back by themselves once the device answers again.
 | Message | What it means | What to do |
 |---|---|---|
 | **ARM CONNECTED** | the station can reach the arm | nothing |
-| **NO CONTACT WITH THE ARM** | the arm is off, unplugged, or cut off from the network | check the arm's power and cable |
+| **NO CONTACT WITH THE ARM** | the arm is off, unplugged, or cut off from the network | check the arm's power cord and its network cable to the router (see [Arm Cords](../hardware/arm-cords.md#base-connections)) |
 | **CAMERA COMPUTER CONNECTED** | the station can reach the camera computer | nothing |
 | **NO CONTACT: CAMERA COMPUTER** | the camera computer is off, unplugged, or cut off | press **RESTART CAMERAS** (or **TURN CAMERAS ON**); see [No Camera Picture](no-camera-picture.md) |
 | **LIGHTS CONNECTED** | the station can reach the room lights | nothing |
 | **NO CONTACT WITH THE LIGHTS** | the lights board has no power, or has dropped off the exhibit's Wi-Fi | check the lights' plug (smart plug 3); they come back by themselves once they answer |
-| **THE POWER WAS CUT** | the arm, the cameras and the lights stopped answering at once: the emergency stop was pressed, or the enclosure lost its power | when it is safe, release the emergency stop, then press **RESTART EVERYTHING**: see [Station Restart](../maintain/restart-the-station.md#emergency-stop) |
+| **THE POWER WAS CUT** | the arm, the cameras and the lights stopped answering at once: the emergency stop was pressed, or the enclosure lost its power | when it is safe, release the emergency stop and check the enclosure's surge protector is switched on, then press **RESTART EVERYTHING**: see [Station Restart](../maintain/restart-the-station.md#emergency-stop) |
 | **THE POWER IS BACK** | everything that lost its power answers again | nothing |
 
 ## Cameras

@@ -68,6 +68,12 @@ The MISSION LOG says **THE POWER IS BACK** once everything answers
 again. If THE POWER WAS CUT never shows, restart the station with SHUT
 DOWN (above): opening it switches the arm and the lights back on too.
 
+**Nothing in the enclosure comes back?** Its power also goes through a
+surge protector of its own, in the bottom of the enclosure, between the
+emergency stop and the smart plugs. Check that it is plugged in and
+switched on. See
+[Power Distribution](../hardware/power-and-network.md#power-distribution).
+
 !!! check "To check: drafted by Claude from the station's code and notes"
     - [ ] Run the emergency stop steps once: THE POWER WAS CUT and
           RESTART EVERYTHING have never been through a real power cut

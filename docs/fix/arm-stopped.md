@@ -8,6 +8,12 @@ usually says why.
 Someone pressed **STOP**, and it is lit. Press **STOP** again to let the
 arm move (**B** on the game controller).
 
+**STOP pressed while the arm was going home or to its rest pose** stops it
+where it is, and the mode list still says **Going home** or **Parking**.
+Press STOP again, and the arm carries on to where it was going, by
+itself. To call the move off instead, press **GO HOME** (or **GO TO REST
+POSE**) again first, then STOP: the arm then stays where it is.
+
 ## THE ARM WAITS FOR THE DOOR { #the-arm-waits-for-the-door }
 
 The enclosure's door is open, or not fully shut, so the real arm stays
@@ -83,7 +89,5 @@ controls and steer it back the way it came.
 | Still nothing | [Station Restart](../maintain/restart-the-station.md) |
 
 !!! check "To check"
-    - [ ] Whether pressing STOP during GO HOME stops the arm there, and how
-          it carries on
     - [ ] Watch the door hold the real arm once: open the door while
           flying, then shut it, and check both messages

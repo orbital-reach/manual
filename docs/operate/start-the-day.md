@@ -4,24 +4,46 @@ About **5 minutes**, most of it waiting. Do this before the students arrive.
 
 !!! check "To check: draft written by Claude from the station's code"
     The steps and the on-screen messages below were taken from the station's
-    software, not watched on the real screen. Before teachers use this page:
+    software and the project's notes, not watched on the real screen. The
+    order of the MISSION LOG lines was checked against the station's code
+    on 2026-12-08. Before teachers use this page:
 
-    - [ ] Is the station computer ever switched off? If so, add how to turn
-          it on and log in, as step 1.
-    - [ ] Do the MISSION LOG lines appear in this order when the icon
-          switches the arm on?
-    - [ ] How long SWITCH TO REAL ARM takes to connect
+    - [ ] Turn switch 1 on, then switch 2, and check the screens say
+          **STANDBY**, then **PLEASE WAIT**, as below. Both switches
+          started the station on 2026-12-01, before these two loading
+          screens were added.
     - [ ] Replace each "Photo needed" box with a picture.
-    - [ ] Once the control panel's startup switches are wired, this page
-          changes: switch 1 wakes the computer and switch 2 opens the
-          station.
 
-## Opening the Station
+## Switching On { #switching-on }
 
-Double-click **Arm Station** on the desktop.
+The station computer is switched off at the end of each day (see
+[Daily Shutdown](end-the-day.md#switching-the-computer-off)). The control
+panel switches it back on.
+
+1. **Turn switch 1 (OFF / ON) on.** It is at the top left of the control
+   panel. The station computer starts, and logs in by itself: there is no
+   password to type. Once it is up, its screens show a loading screen that
+   says **STANDBY** (*Waiting for program start*).
+2. **Turn switch 2 (MONITORS) on.** It is in the **SYSTEMS** region, on
+   the left of the panel. The loading screen says **PLEASE WAIT**
+   (*Loading Program...*), then the station opens.
+
+If both switches were left on, the station opens by itself once the
+computer is up. What every switch on the panel does:
+[Control Panel](control-panel.md#power).
+
+### Without the Control Panel { #opening-the-station }
+
+If the control panel is not working:
+
+1. Press the station computer's own **power button**. It starts, and
+   logs in by itself. With switch 1 off, it shows its plain desktop.
+2. Double-click **Arm Station** on the desktop.
 
 !!! photo "Photo needed: the desktop, with the Arm Station icon circled"
     Take a screenshot of the station computer's desktop, and circle the icon.
+
+### The Station's Windows
 
 Two windows open: the **main window** with the missions and controls, and
 the **cameras window**. [Screen Layout](the-screens.md)
@@ -50,6 +72,10 @@ you like. See [Real Arm and Simulation](real-arm-and-screen-arm.md).
     The arm does not move. The MISSION LOG says **REAL ARM ON**, and the
     cameras window changes from the simulation's views to the real cameras.
 
+On the control panel, turning **switch 5**, CONTROL ARM, on does the same.
+If switch 5 was left on, the station connects the real arm by itself as
+soon as the arm is ready.
+
 ![The top of the ARM VIEW: SWITCH TO REAL ARM, and ARM POSES, for GO HOME later](images/switch-to-real-arm.png){ .framed width="620" }
 
 ## Sending the Arm Home
@@ -67,7 +93,8 @@ The station is now ready for a mission. :material-check-circle:{ style="color: #
 
 | You see | Go to |
 |---|---|
-| The station computer stays off, or its screens stay dark | [Station Computer and Screens](../fix/computer-and-screens.md) |
+| Switch 1 is on, but the station computer stays off | [Computer Stays Off](../fix/computer-and-screens.md#computer-stays-off) |
+| The station computer is on, but its screens stay dark | [Dark Screens](../fix/computer-and-screens.md#dark-screens) |
 | The screens stay on **STANDBY**, and the station does not open | [Station Not Opening](../fix/computer-and-screens.md#station-not-opening) |
 | Some cameras come on later than others | [Cameras After Startup](../fix/no-camera-picture.md#cameras-after-startup): normal |
 | **ARM POWER DID NOT WORK** in the MISSION LOG | [Arm Power Problems](../fix/arm-wont-switch-on.md) |

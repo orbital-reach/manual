@@ -7,8 +7,6 @@ are dated: where a part is still being built, it says so.
 !!! check "To check"
     - [ ] Where each part is, with a photo of each
     - [ ] How many of the six cameras are fitted now
-    - [ ] After a power cut, whether opening the station switches the
-          lights' plug back on, or it has to be switched on by hand
 
 ## Components
 
@@ -89,16 +87,17 @@ them from the **Power Switches** icon while the station is closed (see
 | Smart plug | Powers | After a power cut |
 |---|---|---|
 | Plug 1 | the camera computer, and the cameras' USB hub | comes back **on** by itself |
-| Plug 2 | the robot arm (one cord for its computer and its motors), the arm's USB strip, and the magnet's power supply | stays **off** |
-| Plug 3 | the room lights (the decoders' 24 V supply, and the lights board), and the enclosure's two cooling fans | stays **off** |
+| Plug 2 | the robot arm (one cord for its computer and its motors), the arm's USB strip, and the magnet's power supply | stays **off** until the station opens |
+| Plug 3 | the room lights (the decoders' 24 V supply, and the lights board), and the enclosure's two cooling fans | stays **off** until the station opens |
 
 The emergency stop cuts all three plugs and the router; it does not cut
 the station computer or the control panel, which are on two surge
 protectors of their own under the control station. Drawn, with everything
 on each plug: [Power and Network](power-and-network.md).
 
-After a power cut, opening the station switches the arm back on, as at the
-start of every day. So does **RESTART EVERYTHING**, when the station shows
+After a power cut, opening the station switches the arm and the room
+lights back on, as at the start of every day: their plugs need no
+switching by hand. So does **RESTART EVERYTHING**, when the station shows
 **THE POWER WAS CUT**: see
 [Station Restart](../maintain/restart-the-station.md#emergency-stop).
 

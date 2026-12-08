@@ -18,8 +18,8 @@ there stops the whole arm from answering.
 
     - [ ] Step 1: is it safe for a teacher to test the arm by hand while it
           is switched on?
-    - [ ] Step 2: in this state, does TURN ARM OFF work, or is the **Power
-          Switches** icon the way to cut the arm's power?
+    - [ ] Step 2: SHUT DOWN switching a floppy arm off has not been seen
+          (it was worked out from the station's code, 2026-12-08)
     - [ ] Step 6: what should a teacher do if the arm is stiff without the
           gripper? (Can classes go on without it?)
 
@@ -29,8 +29,14 @@ there stops the whole arm from answering.
    by hand. If it holds firm, this is not your problem: go back to
    [Troubleshooting](index.md).
 
-2. **Switch the arm off.** Press **TURN ARM OFF** on the station. It asks
-   for the station PIN, then asks you to confirm.
+2. **Switch the arm off with SHUT DOWN.** After a start that failed, the
+   station's arm power button offers **TURN ARM ON** again, not TURN ARM
+   OFF. Press **SHUT DOWN** at the top right of the main window, type the
+   PIN, and press **Yes**: it switches the arm off, with the camera
+   computer and the room lights, and closes the station (see
+   [Daily Shutdown](../operate/end-the-day.md#shut-down)). If it says
+   **COULD NOT SHUT DOWN**, choose **CLOSE ANYWAY**, then switch the arm's
+   plug off with the [Power Switches Icon](../maintain/power-switches.md).
 
 3. **With the power off, check the gripper's cable.** Push every wire fully
    into its socket, at both ends.
@@ -43,12 +49,15 @@ there stops the whole arm from answering.
 
 4. **Check the arm's power cord** is pushed firmly in.
 
-5. **Switch the arm back on.** Press **TURN ARM ON**. It takes about two
-   minutes, and then the arm moves to its home position **by itself**. Keep
-   hands clear.
+5. **Switch the arm back on** by opening the station again: turn switch
+   2 off and on again, or double-click **Arm Station** (see
+   [Daily Startup](../operate/start-the-day.md)). The station switches the
+   arm on by itself, which takes about two minutes. Keep hands clear,
+   then check it is stiff.
 
-6. **Still floppy?** Switch the arm off again, unplug the gripper's cable
-   completely, and switch the arm on. If the arm is stiff now, the gripper
+6. **Still floppy?** Switch the arm off again as in step 2, unplug the
+   gripper's cable completely, and open the station again. If the arm is
+   stiff now, the gripper
    or its cable is the problem: leave it unplugged and
    [call for help](index.md#when-to-call-for-help).
 

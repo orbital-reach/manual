@@ -1,11 +1,15 @@
 # No Camera Picture
 
-The cameras are run by a small **camera computer**, separate from the
-station computer. The station switches it on when it opens.
+The four corner cameras are run by a small **camera computer**, separate
+from the station computer. The station switches it on when it opens. The
+**Wrist** and **Overhead** cameras are not on it: they plug into the
+arm's USB strip, and the station reads them through the arm's own
+computer (see [Arm Cords](../hardware/arm-cords.md)).
 
 !!! check "To check"
     - [ ] Where the camera computer and the cameras' cables are (photos)
-    - [ ] What to do when one camera stays STANDBY while the others work
+    - [ ] That the Wrist and Overhead cameras come back by themselves after
+          the arm is switched off and on again (not yet seen)
     - [ ] How long the slowest camera can take after startup
 
 ## Cameras After Startup { #cameras-after-startup }
@@ -45,7 +49,15 @@ controls move the arm on the screen, the window shows SIMULATION.
 ## One Camera on STANDBY
 
 It may come back by itself (the MISSION LOG then says **(name) CAMERA
-ON**). If it does not, try **RESTART CAMERAS** once.
+ON**). If it does not:
+
+- **The Wrist or Overhead camera:** these two work only while the real
+  arm is on, and **RESTART CAMERAS** does not restart them. Check that
+  the arm is on. If it is, check that the camera's cord is in its own
+  socket on the arm's USB strip, with the arm's plug off: see
+  [Arm Cords](../hardware/arm-cords.md#base-connections).
+- **A corner camera:** try **RESTART CAMERAS** once. If it is still on
+  STANDBY afterwards, [call for help](index.md#when-to-call-for-help).
 
 ## Colour Tint { #colour-tint }
 

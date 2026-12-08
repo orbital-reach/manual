@@ -6,11 +6,10 @@ station computer without the internet. A block program only ever moves
 the **arm on the screen**, never the real arm.
 
 !!! check "To check: draft written by Claude from the station's code"
-    Nobody has yet followed this page on the station computer. Before
-    teachers use it:
+    Nobody has yet followed this page on the station computer. TurboWarp
+    1.17.0 was installed there on 2026-10-28, where the station looks for
+    it (`/opt/TurboWarp`). Before teachers use it:
 
-    - [ ] Check TurboWarp is installed on the station computer (pressing
-          **BLOCK CODE** opens it; if it is missing, the station says so)
     - [ ] Press **BLOCK CODE**, run the starter program with the green
           flag, and stop it with the red stop sign
     - [ ] Press **BLOCK CODE** while the real arm is in use, and check it
