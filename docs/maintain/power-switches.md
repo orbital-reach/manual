@@ -45,5 +45,4 @@ station is open, use its own buttons instead: Power Switches says so.
 | *Parts of the station are still running without its window...* | The station did not close properly, and those parts are not told what you switch. Call whoever looks after the station. |
 
 !!! check "To check: steps drafted by Claude from the Power Switches code"
-    - [ ] Follow them once on the station computer, with the station closed
     - [ ] Add a screenshot of the window

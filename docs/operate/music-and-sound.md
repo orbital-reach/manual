@@ -4,22 +4,6 @@ The station can play a song while no mission is open, a song for each
 mission, and a song for a mission's finished page. It can also read mission
 pages aloud, and make a sound for tagged objects.
 
-!!! check "To check: draft written by Claude from the station's code"
-    The station's sound has been tested silently, but most of it has never
-    been heard on the station computer's speakers. Before teachers use this page:
-
-    - [ ] Add a song from a USB stick with **Add a song from a file...**,
-          and hear it play
-    - [ ] Give a mission a song, open the mission, and hear it take over
-    - [ ] Fly a mission with a finished-page song to the end, and hear that
-          song start at MISSION ACCOMPLISHED
-    - [ ] Tick **Mute the background music**: the songs stop, LISTEN still
-          reads
-    - [ ] Plug headphones into the station computer: the sound moves to
-          them, and comes back to the speaker when they are unplugged
-    - [ ] The command under [Song Folder](#where-the-songs-are-kept)
-          opens the music folder in the file manager
-
 ## Volume { #how-loud }
 
 - **Volume**, the sky-blue slider in CONTROLS (see

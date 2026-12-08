@@ -87,7 +87,3 @@ controls and steer it back the way it came.
 | Is the arm floppy? | See [Floppy Arm](arm-is-floppy.md) |
 | Does one control on the control panel do nothing? | Try the same control on the screen: see [Unresponsive Panel Parts](../operate/control-panel.md#unresponsive-parts) |
 | Still nothing | [Station Restart](../maintain/restart-the-station.md) |
-
-!!! check "To check"
-    - [ ] Watch the door hold the real arm once: open the door while
-          flying, then shut it, and check both messages

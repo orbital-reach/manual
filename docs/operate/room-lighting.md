@@ -6,25 +6,6 @@ while no mission is open, and a lighting for each mission that has one
 of its own. They switch off with the rest of the exhibit at the end of
 the day.
 
-!!! check "To check: draft written by Claude from the station's code"
-    The station's lighting has been tested in its code, but these steps
-    have not been followed on the room's lights. Before teachers use this
-    page:
-
-    - [ ] Choose a lighting in **Options**, **Lighting between missions...**,
-          press **SAVE**, and see the room change
-    - [ ] Press **TEST LIGHTS** in that window, then **CANCEL**: the room
-          goes back to what it was
-    - [ ] Give a mission its own lighting, open the mission, and see the
-          room change; go back to the mission list, and see the lighting
-          between missions come back
-    - [ ] Press **TEST LIGHTS** on a mission's page: what shows, and when
-          do the lights go back?
-    - [ ] Switch 4 off: the room goes dark; on: the lighting comes back
-    - [ ] Each colour square looks like its name on the strips
-    - [ ] **Blink** and **Smooth fade** look as this page says
-    - [ ] The picture below matches the window on the station computer
-
 ## Switching the Lights Off { #lights-off }
 
 - **Switch 4, LIGHTS**, on the control panel: off puts the room dark,

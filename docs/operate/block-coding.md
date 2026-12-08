@@ -5,21 +5,6 @@ works. The blocks are in **TurboWarp**, a Scratch editor that runs on the
 station computer without the internet. A block program only ever moves
 the **arm on the screen**, never the real arm.
 
-!!! check "To check: draft written by Claude from the station's code"
-    Nobody has yet followed this page on the station computer. TurboWarp
-    1.17.0 was installed there on 2026-10-28, where the station looks for
-    it (`/opt/TurboWarp`). Before teachers use it:
-
-    - [ ] Press **BLOCK CODE**, run the starter program with the green
-          flag, and stop it with the red stop sign
-    - [ ] Press **BLOCK CODE** while the real arm is in use, and check it
-          switches to the simulation after the PIN
-    - [ ] Check the pictures match the station's screen: they were made
-          from the station's own code, not taken on it, and TurboWarp's
-          from version 1.17.1 (the station had 1.17.0 when last checked)
-    - [ ] Check TurboWarp's **File** menu on the station says **Save
-          as...**, as in the picture under Saving Student Programs
-
 ## Starting Block Code
 
 1. Press **BLOCK CODE**, at the top of the main window's right-hand side,

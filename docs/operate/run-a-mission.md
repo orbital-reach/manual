@@ -4,13 +4,6 @@ A **mission** is a short task for students, in steps, each with a picture
 and a few lines to read. The station comes with a set of missions, and you
 can [make your own](#make-change-or-hide-a-mission).
 
-!!! check "To check"
-    - [ ] Run one mission start to finish on the station, and correct
-          anything that differs
-
-    LISTEN, reading the page aloud, was heard working on the station
-    computer on 2026-10-13.
-
 ## Choosing a Mission
 
 On the WELCOME page, press **CHOOSE A MISSION**.

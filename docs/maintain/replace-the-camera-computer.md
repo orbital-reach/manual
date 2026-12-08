@@ -14,24 +14,12 @@ If you cannot tell which failed, try the old card in a new board first: it
 needs no internet. If the set-up program still cannot find the camera
 computer, the card has failed too: make a new card for the new board.
 
-!!! check "To check: drafted by Claude from the station's code and notes"
-    Nobody has replaced the camera computer yet, and both programs on this
-    page have only been tested against a pretend camera computer. Before a
-    teacher relies on this page:
-
-    - [ ] Run the program's check on the camera computer there now (the
-          [Check-Only Run](#check-only-run)): it should end READY, with
-          one WARN, about the router. Then run it once without `--check`,
-          so the card keeps its network address itself
-    - [ ] Where the camera computer sits, whether it is in a case, and
-          how the case opens (photos)
-    - [ ] Which of its USB sockets the cameras' hub goes into (photo)
-    - [ ] Where the team keeps the camera computer's password (not on
-          this public website)
-    - [ ] Whether Raspberry Pi Imager's and Ubuntu's first-start screens
-          ask what [New Card](#new-card) says they ask
-    - [ ] The times on this page: they are guesses
-    - [ ] Follow the page once, start to finish, and fix what differs
+!!! warning "Not yet tried on a real camera computer"
+    Nobody has replaced the camera computer yet, and both programs on
+    this page have only been tried against a pretend one. The times
+    on this page are estimates. If anything differs from this page,
+    stop and ask the team: see
+    [Getting Help](../fix/index.md#when-to-call-for-help).
 
 !!! danger "Buy the same model"
     **Raspberry Pi 4 Model B**, with 4 GB of memory or more (the one there
@@ -236,10 +224,11 @@ The station must be **closed** (it is, after SHUT DOWN).
    what to fix. Fix those (the table below says how), then run it again:
    it skips what is already done.
 
-!!! check "To fill in"
-    - [ ] Where the camera computer's password is kept. It is the password
-          of its user `orbitalreach`: on a new card, the one chosen at its
-          first start
+**The camera computer's password** is the password of its user
+`orbitalreach`. On a new card, it is the one you chose at its first
+start. For the old card, ask the team: see
+[Getting Help](../fix/index.md#when-to-call-for-help). It is not on this
+public website.
 
 Every line it prints starts with a mark:
 

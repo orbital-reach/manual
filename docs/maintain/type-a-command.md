@@ -5,11 +5,6 @@ A few jobs in this manual are done with a command in a window called the
 the manual and paste it in. These steps are for the station computer, and
 any other computer running Ubuntu.
 
-!!! check "To check: drafted by Claude"
-    - [ ] On the station computer, open the Manual icon and check that a
-          copy button shows at the top right of a grey command box, and
-          that what it copies pastes into the terminal whole
-
 ## Running a Command
 
 1. **Open a terminal:** press **Ctrl+Alt+T**. A window opens, with a line

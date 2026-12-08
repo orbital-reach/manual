@@ -76,7 +76,6 @@ DOOR IS OPEN** or **THE DOOR IS SHUT**.
 
 !!! check "To check"
     - [ ] Photos of the flashlight, the board, and the door switch
-    - [ ] Whether the door's messages appear on the station computer
 
 ## Power and Smart Plugs
 
@@ -126,11 +125,8 @@ computer (see [Power and Network](power-and-network.md#network)). The router
 has no internet, and the station does not need any.
 
 Addresses, passwords and Wi-Fi names are deliberately **not** on this
-public website. They are in the project's engineering notes.
-
-!!! check "To do"
-    - [ ] Decide where teachers can find the network details if they need
-          them (not on this website)
+public website. If you need them, ask the team: see
+[Getting Help](../fix/index.md#when-to-call-for-help).
 
 ## Planned Pages
 

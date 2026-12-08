@@ -8,9 +8,6 @@ computer (see [Arm Cords](../hardware/arm-cords.md)).
 
 !!! check "To check"
     - [ ] Where the camera computer and the cameras' cables are (photos)
-    - [ ] That the Wrist and Overhead cameras come back by themselves after
-          the arm is switched off and on again (not yet seen)
-    - [ ] How long the slowest camera can take after startup
 
 ## Cameras After Startup { #cameras-after-startup }
 

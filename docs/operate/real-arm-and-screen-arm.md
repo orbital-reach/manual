@@ -49,7 +49,3 @@ title row.
     arm on the screen, that means SWITCH TO REAL ARM, then GO TO REST POSE.
 
 While the arm is switching, the button says **PLEASE WAIT...**.
-
-!!! check "To check"
-    - [ ] Watch each of these once on the station, and correct anything
-          that differs
