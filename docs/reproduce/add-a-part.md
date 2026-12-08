@@ -116,7 +116,8 @@ computer:
 ## Using a Web Browser
 
 Anyone with a free GitHub account can offer a part. GitHub turns it into a
-request, and someone on the team checks it before it goes on the website.
+request, and one of the manual's owners checks it before it goes on the
+website: [GitHub Organization](../software/index.md#github-organization).
 
 !!! check "To do"
     - [ ] Add screenshots of the GitHub pages
@@ -131,8 +132,8 @@ request, and someone on the team checks it before it goes on the website.
    page. GitHub takes files of up to 25 MB this way.
 4. Press **Propose changes**, then **Create pull request**.
 
-**For the team:** check the files, and merge the request on GitHub. Then,
-on the team's computer, paste this into a terminal and press **Enter**. It
+**For the manual's owners:** check the files, and merge the request on
+GitHub. Then, on a computer set up as in [Using the Terminal](#using-the-terminal), paste this into a terminal and press **Enter**. It
 writes the new part's page and adds it to the list:
 
 ```bash

@@ -8,7 +8,7 @@ page says how.
 
 !!! warning "Not yet tried"
     The steps on this page have not been followed with the real exhibit.
-    If anything differs from this page, stop and ask the team: see
+    If anything differs from this page, stop there, and see
     [Getting Help](index.md#when-to-call-for-help).
 
 ## Each Password

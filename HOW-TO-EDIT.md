@@ -706,6 +706,11 @@ on the station computer.
    cd ~/arm_manual && git add docs zensical.toml && git commit -m "Fix: a page for when the arm is noisy" && git push
    ```
 
+   The first time, `git push` needs this computer signed in to GitHub:
+   the README's
+   [Set it up on your computer, once](README.md#set-it-up-on-your-computer-once-ubuntu)
+   says how.
+
 3. GitHub rebuilds the website by itself. The repo's **Actions** tab shows
    the build. When it turns green, the change is on
    <https://orbital-reach.github.io/manual/>. If it turns red, click it to

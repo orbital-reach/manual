@@ -1,7 +1,7 @@
 # Orbital Reach Robot Arm: manual
 
 The teachers' manual for the Orbital Reach robot arm exhibit. This page
-says how to read it and, for the team, how to change it.
+says how to read it, and how to change it.
 
 ## Read the manual
 
@@ -47,7 +47,7 @@ says the same.
 any page on the website. It opens the page in GitHub's editor, and needs a
 free GitHub account. [HOW-TO-EDIT.md](HOW-TO-EDIT.md) shows what to type.
 
-## For the team: change the manual on your own computer
+## Change the manual on your own computer
 
 Pages are Markdown files in `docs/`; `zensical.toml` puts them together.
 **To edit them:** [HOW-TO-EDIT.md](HOW-TO-EDIT.md) shows what to type for
@@ -91,6 +91,27 @@ git clone https://github.com/orbital-reach/manual.git ~/arm_manual && ~/arm_manu
 
 On the station computer, use [Put it on the station computer](#put-it-on-the-station-computer-ubuntu)
 instead: it adds the desktop icon too.
+
+**To send changes to GitHub from a terminal** (`git push`, and
+`scripts/parts.py publish`), sign this computer in to GitHub once.
+GitHub does not take your password there. This installs GitHub's own
+program, `gh`, and signs in with it: it shows a one-time code, opens
+GitHub in the browser, and asks for the code there. Press **Enter** at
+each question it asks:
+
+```bash
+sudo apt install -y gh && gh auth login --hostname github.com --git-protocol https --web && gh auth setup-git
+```
+
+Sign in with an account that may change the manual: a member of
+`orbital-reach`
+([GitHub Organization](https://orbital-reach.github.io/manual/software/index.html#github-organization)).
+VS Code's **Sync Changes** button signs in by itself, and needs none of
+this.
+
+> **Not yet tried.** Nobody has signed in this way for this manual yet.
+> If what it shows differs from the above, GitHub's own page for it is
+> [gh auth login](https://cli.github.com/manual/gh_auth_login).
 
 ### See it while you write (Ubuntu)
 

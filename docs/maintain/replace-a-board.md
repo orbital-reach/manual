@@ -19,7 +19,7 @@ board's wires (a small screwdriver for screw terminals).
 !!! warning "Not yet tried with a real board"
     Nobody has replaced a board with this page yet, and its program has
     only been tried against a pretend one. The times on this page are
-    estimates. If anything differs from this page, stop and ask the team: see
+    estimates. If anything differs from this page, stop there, and see
     [Getting Help](../fix/index.md#when-to-call-for-help).
 
 !!! danger "Buy the same model"

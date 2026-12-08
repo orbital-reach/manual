@@ -47,7 +47,7 @@ shows while you type it**, not even dots: that is normal.
 | It says | What happened | Do this |
 |---|---|---|
 | **No such file or directory** | Part of the command is missing, or that folder is not on this computer | Copy the command again with the copy button, and paste it into a new terminal |
-| **command not found** | The first word is mistyped, or the program is not installed | Copy it again. If it says the same, ask the team |
-| **Permission denied** | The program is not allowed to run | Ask the team |
+| **command not found** | The first word is mistyped, or the program is not installed | Copy it again. If it says the same, see [Getting Help](../fix/index.md#when-to-call-for-help) |
+| **Permission denied** | The program is not allowed to run | See [Getting Help](../fix/index.md#when-to-call-for-help) |
 | A line starting with **>** and nothing happens | Part of the command did not paste, often a closing quote mark | Press **Ctrl+C**, then copy and paste it again |
-| Nothing new for a long time | Some commands take minutes; the page says how long | Wait. If it is much longer than the page says, press **Ctrl+C** and ask the team |
+| Nothing new for a long time | Some commands take minutes; the page says how long | Wait. If it is much longer than the page says, press **Ctrl+C** and see [Getting Help](../fix/index.md#when-to-call-for-help) |

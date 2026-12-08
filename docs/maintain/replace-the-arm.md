@@ -13,7 +13,7 @@ whatever opens the arm's base bolts and the plate's screws.
 !!! warning "Not yet tried on a real arm"
     Nobody has replaced the arm yet, and the set-up program has only
     been tried against a pretend arm. If anything differs from this
-    page, stop and ask the team: see
+    page, stop there, and see
     [Getting Help](../fix/index.md#when-to-call-for-help).
 
 !!! danger "Buy the same model"
@@ -115,7 +115,7 @@ Every line it prints starts with a mark:
 |---|---|
 | **[ OK ]** | as it should be |
 | **[FAIL]** | must be fixed before the station can use the arm |
-| **[WARN]** | the arm can be used; tell the team, for example that the new arm's software is a different version from the old one's |
+| **[WARN]** | the arm can be used, but something is worth looking into, for example that the new arm's software is a different version from the old one's: [Getting Help](../fix/index.md#when-to-call-for-help) |
 | **[ -- ]** | worth knowing; nothing to do |
 
 It keeps a record of each run. Its last line says where, in a folder called

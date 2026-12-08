@@ -183,3 +183,30 @@ This manual is its own small repository, in Markdown:
 it up on a computer, preview it, and publish it, and its
 [HOW-TO-EDIT](https://github.com/orbital-reach/manual/blob/main/HOW-TO-EDIT.md)
 shows how to change a page.
+
+## GitHub Organization { #github-organization }
+
+Both repositories, the code and this manual, belong to one GitHub
+organization, **orbital-reach**: <https://github.com/orbital-reach>.
+Anyone can read and download them, with no account.
+
+**Anyone with a free GitHub account** can suggest a change: a fix to a
+page ([Sharing a Fix](../fix/index.md#sharing-a-fix)), or a part's files
+([Adding a Part](../reproduce/add-a-part.md#using-a-web-browser)). GitHub
+turns each into a **pull request**, which waits for an owner.
+
+**The organization's owners** look after it:
+
+- **Suggestions:** on the repository's page, **Pull requests**, then the
+  request. **Files changed** shows what it changes, and **Merge pull
+  request** accepts it. In this manual's repository, that puts it on the
+  website.
+- **People who may change things directly:** an owner invites them as
+  members, with GitHub's own steps:
+  [Inviting users to join your organization](https://docs.github.com/en/organizations/managing-membership-in-your-organization/inviting-users-to-join-your-organization).
+- **Handing it on:** make the new person an owner, with GitHub's own
+  steps:
+  [Maintaining ownership continuity for your organization](https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/maintaining-ownership-continuity-for-your-organization).
+  The repositories stay where they are, and their addresses do not
+  change. Keep at least two owners, so that one lost account does not
+  lock everyone out.

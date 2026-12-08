@@ -13,8 +13,8 @@ and the station computer.
 
 !!! warning "Not yet tried"
     Nobody has replaced the router with this page yet, and the times on
-    it are estimates. If anything differs from this page, stop and ask the
-    team: see
+    it are estimates. If anything differs from this page, stop there, and
+    see
     [Getting Help](../fix/index.md#when-to-call-for-help).
 
 !!! danger "Buy the same kind"

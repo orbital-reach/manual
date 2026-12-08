@@ -17,7 +17,7 @@ The panel's card has moved to a new board before, and worked as it was.
 !!! warning "Not yet tried on a real panel"
     Nobody has replaced the panel's computer with this page yet, and its
     set-up program has only been tried against a pretend one. If
-    anything differs from this page, stop and ask the team: see
+    anything differs from this page, stop there, and see
     [Getting Help](../fix/index.md#when-to-call-for-help).
 
 !!! danger "Buy the same model"
@@ -130,7 +130,8 @@ password sheet. For the old card, it is on the exhibit's password sheet ([Lost P
 is not on this public website.
 
 Every line it prints starts with a mark: **[ OK ]** as it should be,
-**[FAIL]** must be fixed, **[WARN]** the panel works but tell the team,
+**[FAIL]** must be fixed, **[WARN]** the panel works, but something is
+worth looking into ([Getting Help](../fix/index.md#when-to-call-for-help)),
 **[ -- ]** worth knowing. It keeps a record of each run in a folder called
 `new_panel_pi_setup`; its last line says where.
 

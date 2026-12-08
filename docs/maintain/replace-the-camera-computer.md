@@ -18,7 +18,7 @@ computer, the card has failed too: make a new card for the new board.
     Nobody has replaced the camera computer yet, and both programs on
     this page have only been tried against a pretend one. The times
     on this page are estimates. If anything differs from this page,
-    stop and ask the team: see
+    stop there, and see
     [Getting Help](../fix/index.md#when-to-call-for-help).
 
 !!! danger "Buy the same model"
@@ -235,7 +235,7 @@ Every line it prints starts with a mark:
 |---|---|
 | **[ OK ]** | as it should be |
 | **[FAIL]** | must be fixed before the station can use the camera computer |
-| **[WARN]** | the cameras can be used; tell the team, for example that the camera computer was short of power |
+| **[WARN]** | the cameras can be used, but something is worth looking into, for example that the camera computer was short of power: [Getting Help](../fix/index.md#when-to-call-for-help) |
 | **[ -- ]** | worth knowing; nothing to do |
 
 It keeps a record of each run. Its last line says where, in a folder called

@@ -27,7 +27,7 @@ teachers made are lost: call for help.
     Nobody has replaced the station computer yet, and both programs on
     this page have only been tried against a pretend one. The times
     on this page are estimates. If anything differs from this page,
-    stop and ask the team: see
+    stop there, and see
     [Getting Help](../fix/index.md#when-to-call-for-help).
 
 !!! danger "Buy a computer like it"
@@ -245,7 +245,7 @@ Every line it prints starts with a mark:
 |---|---|
 | **[ OK ]** | as it should be |
 | **[FAIL]** | must be fixed before the station can run on this computer |
-| **[WARN]** | the station can run; tell the team |
+| **[WARN]** | the station can run, but something is worth looking into: [Getting Help](../fix/index.md#when-to-call-for-help) |
 | **[ -- ]** | worth knowing; nothing to do |
 
 It keeps a record of each run. Its last line says where, in a folder called

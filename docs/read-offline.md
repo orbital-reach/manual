@@ -58,7 +58,7 @@ the menu and search.
 Open it from the unzipped folder, not from inside the zip. To read it
 again later, open the same folder and double-click **index.html** again.
 
-**It does not update itself.** The website changes whenever the team
+**It does not update itself.** The website changes whenever someone
 changes the manual. To get the newest copy, delete the old folder, then
 download and unzip it again.
 

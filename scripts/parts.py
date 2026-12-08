@@ -626,8 +626,9 @@ def cmd_publish(args):
     if push.returncode != 0:
         raise Stop('Not sent: GitHub refused the push.\n'
                    f'{push.stderr or push.stdout}\n'
-                   'Your commit is saved here. Once this computer can push '
-                   'to GitHub, paste this and press Enter:\n'
+                   'Your commit is saved here. To sign this computer in to '
+                   'GitHub: README.md, "Set it up on your computer, once". '
+                   'Then paste this and press Enter:\n'
                    f'  {here("scripts/parts.py publish")}')
     site, repo = site_urls()
     print(f'\nSent. The website updates in a minute or two:\n'
