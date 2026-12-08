@@ -2,9 +2,10 @@
 
 The exhibit's passwords, its station kit's passphrase, and its router's
 settings are in the **exhibit's password list**: a private page on GitHub,
-<https://github.com/orbital-reach/passwords>. It opens only for people the owners of the
-[GitHub Organization](../software/index.md#github-organization) have let
-in, signed in to GitHub. None of it is on this public website. To change a
+<https://github.com/orbital-reach/passwords>. The station kit itself is
+kept beside it, under its **Releases**. It opens only for the people given
+it, signed in to GitHub ([GitHub Access](../maintain/github-access.md)).
+None of it is on this public website. To change a
 line: open the list, press the **pencil** button above it, change the
 line, and press **Commit changes**.
 
@@ -25,7 +26,7 @@ replaced by someone at the exhibit. This page says how.
 | **The Wi-Fi's name and password** | a new router; pairing a smart plug | the station computer keeps them: [Wi-Fi Password](#wi-fi-password), below |
 | **The router's admin password** | changing the router's settings | hold its reset button, then set it up again: [Router Replacement](../maintain/replace-the-router.md) |
 | **The station kit's passphrase** | opening the kit, only on a new disk | make a new kit at once, with a new passphrase: [Station Kit](../maintain/replace-the-station-computer.md#station-kit) |
-| **Where the station kit is kept** | the same | the same: make a new kit |
+| **The station kit** (under the list's **Releases**) | the same | the same: make a new kit |
 | **The camera computer's password** | its set-up program | a new card, with a new password: [Camera Computer Replacement](../maintain/replace-the-camera-computer.md#new-card) |
 | **The control panel computer's password** | its set-up program | a new card, with a new password: [Control Panel Computer Replacement](../maintain/replace-the-panel-computer.md#new-card) |
 | **The arm's password** | Arm Replacement | Elephant Robotics' instructions, in the arm's box |

@@ -76,6 +76,7 @@ nav = [
           { "Lights and Flashlight Board Replacement" = "maintain/replace-a-board.md" },
           { "Router Replacement" = "maintain/replace-the-router.md" },
       ] },
+      { "GitHub Access" = "maintain/github-access.md" },
   ] },
   { "Mission Guides" = [
       "teach/index.md",

@@ -101,8 +101,11 @@ You need:
 - the new disk, fitted in the station computer (or a new computer)
 - a USB stick of 8 GB or more, for Ubuntu's installer: it is wiped
 - a computer with internet, to make the installer stick
-- the [station's kit](#station-kit) and its passphrase: where it is
-  kept, and the passphrase, are in the exhibit's password list ([Lost Passwords](../fix/lost-passwords.md) if it is lost)
+- the [station's kit](#station-kit) and its passphrase: the kit is under
+  the exhibit's password list's **Releases**, and the passphrase is in
+  the list ([Lost Passwords](../fix/lost-passwords.md) if it is lost)
+- a GitHub account that has been given the password list
+  ([GitHub Access](github-access.md#password-list))
 - the station computer's password, from the same list, or a new one:
   write it in the list
 - the keyboard, mouse and a monitor on the station computer, and internet
@@ -148,8 +151,11 @@ You need:
 
 1. Connect to the internet (the Wi-Fi menu at the top right of the
    screen), if it did not stay connected.
-2. Download the station's kit, a file named like
-   `station-kit-2026-12-08-1530.gpg`, into the **Downloads** folder.
+2. Download the station's kit: in the web browser, sign in to GitHub,
+   open <https://github.com/orbital-reach/passwords/releases>, and under
+   the newest release's **Assets**, press the file named like
+   `station-kit-2026-12-08-1530.gpg`. It goes into the **Downloads**
+   folder.
 3. Press **Ctrl+Alt+T**. A terminal window opens.
 4. Paste this command with **Ctrl+Shift+V** and press **Enter**. To copy
    it from here, open this page on the station computer, in its web
@@ -317,8 +323,8 @@ passphrase.
 
 !!! danger "The kit is a key"
     Whoever has the kit and its passphrase can switch the exhibit's smart
-    plugs and log in to its arm. Keep the kit only where the exhibit's
-    password list says, and its passphrase only in the list. Never put
+    plugs and log in to its arm. Keep the kit only in the exhibit's
+    password list's **Releases**, and its passphrase only in the list. Never put
     the kit on this website, or send it by email.
 
 **When to make one:** once, as soon as the station works; and again after
@@ -341,9 +347,21 @@ last.
    one and shows it. Write it in the list, exactly.
 5. When it says **READY**, eject the stick with the arrow beside it in the
    Files window.
-6. On a computer with internet, copy the kit file from the stick to where
-   the password list says the kit is kept, replacing the older kit. Then
-   delete it from the stick.
+6. On a computer with internet, add the kit to the password list's
+   **Releases**. It needs **Write** on the passwords repository
+   ([GitHub Access](github-access.md#password-list)).
+    1. Open <https://github.com/orbital-reach/passwords/releases>, signed
+       in, and press **Draft a new release** (for the first kit, **Create
+       a new release**).
+    2. Press **Choose a tag**, type the kit's name without `.gpg`, such as
+       `station-kit-2026-12-08-1530`, and press **Create new tag**. Type
+       the same name under **Release title**.
+    3. Drag the kit file from the stick into the box for files, under the
+       description, and wait until it has finished uploading.
+    4. Press **Publish release**.
+    5. Back on the Releases page, beside the older kit, press the bin
+       button (**Delete**), then **Delete this release**.
+7. Delete the kit from the stick.
 
 ## Engineering Notes
 

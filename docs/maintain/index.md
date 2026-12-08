@@ -1,9 +1,9 @@
 # Maintenance
 
 Jobs that keep the exhibit running: restarting the station, switching its
-power from the desktop, running a command in the terminal, and swapping in
+power from the desktop, running a command in the terminal, swapping in
 a new arm, computer, smart plug, small board or router when the old one
-fails. For something that has gone wrong, start at
+fails, and letting people into the exhibit's files on GitHub. For something that has gone wrong, start at
 [Troubleshooting](../fix/index.md): its pages send you here when one of
 these jobs is the fix.
 
@@ -31,12 +31,19 @@ computer.
 | [Lights and Flashlight Board Replacement](replace-a-board.md) | When the lights board or the flashlight board fails: writing the station's program onto a new board from the station computer, then moving the old board's wires across. | about an hour |
 | [Router Replacement](replace-the-router.md) | When the exhibit's router fails, or its settings are lost: what plugs in where, setting up a new one from the password list, and checking everything reconnected. | about an hour |
 
+## GitHub Access
+
+| Page | What it tells you | How long |
+|---|---|---|
+| [GitHub Access](github-access.md) | Who can open the code, this manual, the password list and the station kit; giving someone the password list; handing the whole organization on to a new owner; taking access away. | |
+
 ## Regular Care
 
 | How often | What | Page |
 |---|---|---|
 | *Every week* | *coming* | |
 | Every term, if missions or settings changed (suggested) | Make a new station kit, so a failed disk loses none of them | [Station Kit](replace-the-station-computer.md#station-kit) |
+| Every term (suggested) | Check that at least two people who look after the exhibit can open the password list | [GitHub Access](github-access.md#password-list) |
 
 ## Getting Help
 

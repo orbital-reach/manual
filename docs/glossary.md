@@ -78,6 +78,11 @@ they appear on the station's screens. If you are new to the exhibit, read
     station computer. It starts switched off: press the **Logitech**
     button in its middle. See [Arm Controls](operate/control-the-arm.md#the-game-controller).
 
+**GitHub**
+:   The website where the exhibit's code, this manual, its password list
+    and its station kit are kept, in the organization **orbital-reach**.
+    See [GitHub Access](maintain/github-access.md).
+
 **Gripper**
 :   The tool most often on the end of the arm: a pair of jaws that open
     and close to pick things up. There are two kinds, the **flexible
@@ -133,6 +138,10 @@ they appear on the station's screens. If you are new to the exhibit, read
 :   How the controls move the arm: **Manual mode**, **Assisted mode** or
     **Single joint mode**, chosen from a list in CONTROLS.
 
+**Password list**
+:   The exhibit's passwords, kept on a private page on GitHub that opens
+    only for the people given it. See [Lost Passwords](fix/lost-passwords.md).
+
 **Payload**
 :   A 3D printed object the arm picks up in a mission: a moon rock, a
     satellite, a piece of cargo. See [3D Printed Parts](reproduce/parts/index.md).
@@ -175,6 +184,12 @@ they appear on the station's screens. If you are new to the exhibit, read
 **Station computer**
 :   The desktop computer on the students' desk, with two monitors. It runs
     the station.
+
+**Station kit**
+:   One locked file holding what a new disk for the station computer
+    cannot download: its settings, the missions teachers have made, and
+    the smart plugs' pairing. Kept beside the password list. See
+    [Station Kit](maintain/replace-the-station-computer.md#station-kit).
 
 **STOP**
 :   The big red button in CONTROLS. It holds the arm still until it is

@@ -190,8 +190,9 @@ The code and this manual belong to one GitHub organization,
 **orbital-reach**: <https://github.com/orbital-reach>. Anyone can read and
 download both, with no account. Its third repository, **passwords**, is
 private: it is the exhibit's password list
-([Lost Passwords](../fix/lost-passwords.md)), and it opens only for the
-people its owners give it to.
+([Lost Passwords](../fix/lost-passwords.md)), with the station kit under
+its **Releases**, and it opens only for the people its owners give it to
+([GitHub Access](../maintain/github-access.md)).
 
 **Anyone with a free GitHub account** can suggest a change: a fix to a
 page ([Sharing a Fix](../fix/index.md#sharing-a-fix)), or a part's files
@@ -204,17 +205,6 @@ turns each into a **pull request**, which waits for an owner.
   request. **Files changed** shows what it changes, and **Merge pull
   request** accepts it. In this manual's repository, that puts it on the
   website.
-- **People who may change things directly:** an owner invites them as
-  members, with GitHub's own steps:
-  [Inviting users to join your organization](https://docs.github.com/en/organizations/managing-membership-in-your-organization/inviting-users-to-join-your-organization).
-- **The password list:** give it to whoever looks after the exhibit, in
-  the passwords repository's **Settings**, **Collaborators and teams**,
-  and keep at least two people on it. Members of the organization who are
-  not given it may still see it unless the organization's **Settings**,
-  **Member privileges**, **Base permissions** says **No permission**.
-- **Handing it on:** make the new person an owner, with GitHub's own
-  steps:
-  [Maintaining ownership continuity for your organization](https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/maintaining-ownership-continuity-for-your-organization).
-  The repositories stay where they are, and their addresses do not
-  change. Keep at least two owners, so that one lost account does not
-  lock everyone out.
+- **Access:** who may open the password list and the station kit, who
+  may change the code and this manual directly, and handing the
+  organization on to a new owner: [GitHub Access](../maintain/github-access.md).
