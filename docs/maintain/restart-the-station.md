@@ -57,9 +57,12 @@ panel are not behind it, and stay on.
 
 1. **Rest the arm**, if you can.
 2. **Press the emergency stop.** Everything in the enclosure goes off.
-3. **Release it.** The enclosure's network takes about a minute to come
-   back, and the camera computer switches itself back on. The arm and
-   the room lights stay off.
+3. **Release it.** The router, which makes the enclosure's network,
+   takes about a minute to start again, and nothing in the enclosure can
+   connect until it has (see
+   [Router Starting Up](../fix/messages.md#router-starting-up)). The
+   camera computer switches itself back on. The arm and the room lights
+   stay off.
 4. **Press RESTART EVERYTHING.** The station shows **THE POWER WAS CUT**
    across the top of both windows, and may show it only once the network
    is back. Press **RESTART EVERYTHING** in it, then **Yes**: the station

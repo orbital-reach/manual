@@ -14,7 +14,7 @@ These show in the CONTROLS line (open CONTROLS with **▲** to see it), and as
 
 | It says | What to do |
 |---|---|
-| *Could not switch the arm: its power switch is not answering.* | The smart plug did not answer. Check that the emergency stop is released, the plug is plugged in, and the enclosure's surge protector is switched on (see [Power Distribution](../hardware/power-and-network.md#power-distribution)), then try again. |
+| *Could not switch the arm: its power switch is not answering.* | The smart plug did not answer. Check that the emergency stop is released, the plug is plugged in, and the enclosure's surge protector is switched on (see [Power Distribution](../hardware/power-and-network.md#power-distribution)), then try again. Just after the emergency stop is released, the plug cannot answer until the router has started, about a minute: see [Router Starting Up](messages.md#router-starting-up). |
 | *The arm did not start up. Ask a grown-up.* | First check whether the arm is floppy: see [Floppy Arm](arm-is-floppy.md). Otherwise [restart the station](../maintain/restart-the-station.md). |
 | *The arm is on, but the station could not connect to it. Ask a grown-up.* | [Station Restart](../maintain/restart-the-station.md). |
 | *Could not switch the arm off: its computer is not answering. It may still be starting.* | Wait two minutes, then try again. Nothing was switched off. |

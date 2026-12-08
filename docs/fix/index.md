@@ -22,6 +22,7 @@ replacing the arm, are in [Maintenance](../maintain/index.md).
 | The station does not respond, and SHUT DOWN does nothing | [Frozen Station](../maintain/restart-the-station.md#station-frozen) |
 | **THE POWER WAS CUT** across the top of the screens | [Emergency Stop](../maintain/restart-the-station.md#emergency-stop) |
 | Nothing in the enclosure comes on: the arm, the camera computer and the room lights all stay off | [Emergency Stop](../maintain/restart-the-station.md#emergency-stop): first check that the emergency stop is not pressed in, and release it; then that the enclosure's surge protector is switched on |
+| Just after the emergency stop is released, or the power comes back, nothing in the enclosure connects | [Router Starting Up](messages.md#router-starting-up): the router takes about a minute to start, and nothing can connect until it has |
 
 ### Arm
 

@@ -11,8 +11,10 @@ Only if the power was switched off at the wall the evening before (see
 [Daily Shutdown](end-the-day.md#power-off-at-the-wall)). Otherwise go
 straight to [Switching On](#switching-on).
 
-1. **Release the emergency stop** on the enclosure. The enclosure's
-   network comes back, and the camera computer starts by itself.
+1. **Release the emergency stop** on the enclosure. The router, which
+   makes the enclosure's network, takes about a minute to start, and
+   nothing in the enclosure can connect until it has. The camera computer
+   starts by itself.
 2. **Switch surge protector A on**, under the control station.
 3. Go on with [Switching On](#switching-on). If switch 1 does not start
    the station computer, press the computer's own power button: see
@@ -101,6 +103,7 @@ The station is now ready for a mission. :material-check-circle:{ style="color: #
 | The station computer is on, but its screens stay dark | [Dark Screens](../fix/computer-and-screens.md#dark-screens) |
 | The screens stay on **STANDBY**, and the station does not open | [Station Not Opening](../fix/computer-and-screens.md#station-not-opening) |
 | Nothing in the enclosure comes on: the arm, the camera computer and the room lights all stay off | [Emergency Stop](../maintain/restart-the-station.md#emergency-stop): the emergency stop may still be pressed in; release it |
+| Just after the emergency stop is released, nothing connects: the MISSION LOG says NO CONTACT | [Router Starting Up](../fix/messages.md#router-starting-up): wait about a minute |
 | Some cameras come on later than others | [Cameras After Startup](../fix/no-camera-picture.md#cameras-after-startup): normal |
 | **ARM POWER DID NOT WORK** in the MISSION LOG | [Arm Power Problems](../fix/arm-wont-switch-on.md) |
 | SWITCH TO REAL ARM stays grey | [Arm Power Problems](../fix/arm-wont-switch-on.md) |
