@@ -8,8 +8,8 @@ it.
     This manual is public. Keep the PIN with the exhibit's paperwork, not
     here.
 
-**Getting the PIN:** it is on the exhibit's password sheet, which the
-team gave the school. Keep it with the exhibit's paperwork, out of the
+**Getting the PIN:** it is in the exhibit's password list, a private page
+on GitHub ([Lost Passwords](../fix/lost-passwords.md)). Keep it out of the
 students' sight; if it is lost, see [Lost PIN](#lost-pin). A PIN is 4 letters or numbers; capitals do not matter.
 
 ## PIN-Protected Buttons

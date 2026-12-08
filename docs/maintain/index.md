@@ -29,7 +29,7 @@ computer.
 | [Control Panel Computer Replacement](replace-the-panel-computer.md) | When the control panel's own computer or its memory card fails: what plugs in where, moving the old card into a new board, or writing a new card, then setting it up from the station computer. | about half an hour |
 | [Smart Plug Replacement](replace-a-smart-plug.md) | When one of the three smart plugs fails: which plug switches what, and pairing a new one in its place from the station computer. | about 15 minutes |
 | [Lights and Flashlight Board Replacement](replace-a-board.md) | When the lights board or the flashlight board fails: writing the station's program onto a new board from the station computer, then moving the old board's wires across. | about an hour |
-| [Router Replacement](replace-the-router.md) | When the exhibit's router fails, or its settings are lost: what plugs in where, setting up a new one from the password sheet, and checking everything reconnected. | about an hour |
+| [Router Replacement](replace-the-router.md) | When the exhibit's router fails, or its settings are lost: what plugs in where, setting up a new one from the password list, and checking everything reconnected. | about an hour |
 
 ## Regular Care
 

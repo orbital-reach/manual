@@ -125,9 +125,8 @@ computer (see [Power and Network](power-and-network.md#network)). The router
 has no internet, and the station does not need any.
 
 Addresses, passwords and Wi-Fi names are deliberately **not** on this
-public website. They are on the exhibit's password sheet, which the team
-gave the school ([Lost Passwords](../fix/lost-passwords.md) if it is
-lost).
+public website. They are in the exhibit's password list, a private page on
+GitHub ([Lost Passwords](../fix/lost-passwords.md)).
 
 ## Planned Pages
 

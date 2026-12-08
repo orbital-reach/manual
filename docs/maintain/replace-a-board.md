@@ -74,7 +74,7 @@ Write the program before wiring the new board: a bare board is safest.
    is plugged in.
 5. It may ask for the **station computer's password** (*[sudo] password
    for orbitalreach:*), once, to let it use the USB port. It is on the
-   exhibit's password sheet. Nothing shows while you type.
+   exhibit's password list. Nothing shows while you type.
 6. Writing the program takes a few minutes. At the end it says **READY**
    or **NOT READY**, with a list of what to fix (the table below says how).
    - For the **lights board**, it also finds the board's address on the

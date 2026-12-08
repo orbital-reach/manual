@@ -1,10 +1,15 @@
 # Lost Passwords
 
 The exhibit's passwords, its station kit's passphrase, and its router's
-settings are on the **exhibit's password sheet**, which the team gave the
-school. They are not on this public website. If the sheet is lost, every
-one of them can be got back or replaced by someone at the exhibit. This
-page says how.
+settings are in the **exhibit's password list**: a private page on GitHub,
+<https://github.com/orbital-reach/passwords>. It opens only for people the owners of the
+[GitHub Organization](../software/index.md#github-organization) have let
+in, signed in to GitHub. None of it is on this public website. To change a
+line: open the list, press the **pencil** button above it, change the
+line, and press **Commit changes**.
+
+If the list cannot be opened, every one of them can be got back or
+replaced by someone at the exhibit. This page says how.
 
 !!! warning "Not yet tried"
     The steps on this page have not been followed with the real exhibit.
@@ -26,7 +31,7 @@ page says how.
 | **The arm's password** | Arm Replacement | Elephant Robotics' instructions, in the arm's box |
 | **A smart plug's pairing code** | pairing it again | printed on the plug and on its box. With neither, the plug can never be paired again: buy a new one ([Smart Plug Replacement](../maintain/replace-a-smart-plug.md)) |
 
-Whatever you get back or change, write it on a new sheet the same day.
+Whatever you get back or change, write it in the password list the same day.
 
 ## Station Computer Password { #station-computer-password }
 
@@ -48,7 +53,7 @@ To set a new one, use Ubuntu's recovery screen:
     reboot
     ```
 
-5. Write the new password on the password sheet.
+5. Write the new password in the password list.
 
 ## Wi-Fi Password { #wi-fi-password }
 

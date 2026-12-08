@@ -37,7 +37,7 @@ The program sets the new plug to do the same after a power cut.
 ## Before You Start
 
 1. **Take a photo of the new plug's pairing code** and QR code, and write
-   the code on the exhibit's password sheet. **Without the code, a plug
+   the code in the exhibit's password list. **Without the code, a plug
    can never be paired again.**
 2. Press **SHUT DOWN** and follow [Daily Shutdown](../operate/end-the-day.md).
 3. Check the small **USB Bluetooth adapter** is in one of the station
@@ -69,7 +69,7 @@ The program sets the new plug to do the same after a power cut.
 
 It asks only these. If the station computer does not have the exhibit's
 Wi-Fi name and password stored (it should), it also asks for them: they are
-on the exhibit's password sheet.
+in the exhibit's password list.
 
 | It says | Do this |
 |---|---|

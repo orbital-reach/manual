@@ -4,12 +4,12 @@ The exhibit has its own **router**. The station computer, the camera
 computer and the arm are cabled to it, and the smart plugs and the lights
 board join its Wi-Fi. It has no internet, and needs none. A new router (or
 the old one, reset with its button) is set up by hand, on its own settings
-page, from the **Router Settings** on the exhibit's password sheet: its
+page, from the **Router Settings** in the exhibit's password list: its
 address, its Wi-Fi's name and password, and the rest are there, not on
 this public website.
 
-**About an hour.** You need: the new router, the exhibit's password sheet,
-and the station computer.
+**About an hour.** You need: the new router, the exhibit's password list
+(open on a phone or a computer with internet), and the station computer.
 
 !!! warning "Not yet tried"
     Nobody has replaced the router with this page yet, and the times on
@@ -18,7 +18,7 @@ and the station computer.
     [Getting Help](../fix/index.md#when-to-call-for-help).
 
 !!! danger "Buy the same kind"
-    A **TP-Link Archer** router; its model is on the password sheet, and
+    A **TP-Link Archer** router; its model is in the password list, and
     on the label underneath the old one. Another router with 2.4 GHz Wi-Fi
     and a settings page can be set up the same way, but its menus differ.
 
@@ -46,13 +46,13 @@ If it says **READY**, go on.
 1. Plug in the new router's power, and the three network cables into its
    numbered sockets. Leave its internet socket empty.
 2. On the station computer, open **Firefox** and type the router's address
-   from the password sheet into the address bar. If the page does not
+   from the password list into the address bar. If the page does not
    open, try `tplinkwifi.net`.
-3. It asks for a **new admin password**. Choose one, and write it on the
-   password sheet.
+3. It asks for a **new admin password**. Choose one, and write it in the
+   password list.
 4. If it offers a quick setup that asks how it connects to the internet,
    skip it: the exhibit has no internet.
-5. Set everything in the **Router Settings** table on the password sheet.
+5. Set everything in the **Router Settings** table in the password list.
    Two matter most:
     - **The Wi-Fi's name and password must be exactly the old ones.** The
       smart plugs and the lights board remember them, and join nothing
@@ -91,5 +91,5 @@ does not answer, check its reservation in the router's settings.
 ## Engineering Notes
 
 What each address and setting is for is in the code's
-`docs/handover-sheet.md`, "Router settings", the template the password
-sheet was made from.
+`docs/password-list.md`, "Router settings", the template the password
+list was made from.

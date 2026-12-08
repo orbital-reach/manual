@@ -109,7 +109,7 @@ The lights board also has a **Test red-green-blue** effect on its own web
 page, which shows one strip red, then green, then blue. If the colours
 come in another order, the strip's wires are in the wrong terminals. Its
 address and password are not on this public website: they are on the
-exhibit's password sheet ([Lost Passwords](../fix/lost-passwords.md) if it
+exhibit's password list ([Lost Passwords](../fix/lost-passwords.md) if it
 is lost).
 
 ## Engineering Notes
