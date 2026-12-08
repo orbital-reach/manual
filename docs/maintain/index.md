@@ -2,8 +2,8 @@
 
 Jobs that keep the exhibit running: restarting the station, switching its
 power from the desktop, running a command in the terminal, and swapping in
-a new arm, camera computer, station computer or control panel computer
-when the old one fails. For something that has gone wrong, start at
+a new arm, computer, smart plug, small board or router when the old one
+fails. For something that has gone wrong, start at
 [Troubleshooting](../fix/index.md): its pages send you here when one of
 these jobs is the fix.
 
@@ -27,6 +27,9 @@ computer.
 | [Camera Computer Replacement](replace-the-camera-computer.md) | When the camera computer or its memory card fails: what plugs in where, moving the old card into a new board, or preparing a new card somewhere with internet, then setting it up from the station computer. | about half an hour with the old card; about an hour more for a new card |
 | [Station Computer Replacement](replace-the-station-computer.md) | When the station computer or its disk fails: what plugs in where, moving the old disk into a new computer, or installing Ubuntu on a new disk and restoring the station from its kit, then setting it up. Also how to make the kit, which a new disk needs. | about an hour with the old disk; two to three hours more for a new disk |
 | [Control Panel Computer Replacement](replace-the-panel-computer.md) | When the control panel's own computer or its memory card fails: what plugs in where, moving the old card into a new board, or writing a new card, then setting it up from the station computer. | about half an hour |
+| [Smart Plug Replacement](replace-a-smart-plug.md) | When one of the three smart plugs fails: which plug switches what, and pairing a new one in its place from the station computer. | about 15 minutes |
+| [Lights and Flashlight Board Replacement](replace-a-board.md) | When the lights board or the flashlight board fails: writing the station's program onto a new board from the station computer, then moving the old board's wires across. | about an hour |
+| [Router Replacement](replace-the-router.md) | When the exhibit's router fails, or its settings are lost: what plugs in where, setting up a new one from the password sheet, and checking everything reconnected. | about an hour |
 
 ## Regular Care
 

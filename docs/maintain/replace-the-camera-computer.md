@@ -138,7 +138,7 @@ You need:
     | your name | anything, for example *Orbital Reach* |
     | the computer's name | **orbitalreach** |
     | the username | **orbitalreach**, exactly: the station logs in with this name |
-    | the password | the camera computer's password (see [Set-Up Program](#run-the-set-up-program)). Write it down where the team keeps passwords |
+    | the password | the camera computer's password (see [Set-Up Program](#run-the-set-up-program)). Write it on the exhibit's password sheet |
 
 4. When the desktop appears, it is ready.
 
@@ -226,9 +226,8 @@ The station must be **closed** (it is, after SHUT DOWN).
 
 **The camera computer's password** is the password of its user
 `orbitalreach`. On a new card, it is the one you chose at its first
-start. For the old card, ask the team: see
-[Getting Help](../fix/index.md#when-to-call-for-help). It is not on this
-public website.
+start: write it on the exhibit's password sheet. For the old card, it is
+on the exhibit's password sheet ([Lost Passwords](../fix/lost-passwords.md) if it is lost). It is not on this public website.
 
 Every line it prints starts with a mark:
 

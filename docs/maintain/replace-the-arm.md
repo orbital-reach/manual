@@ -107,8 +107,7 @@ The station must be **closed** (it is, after SHUT DOWN).
    skips what is already done.
 
 **The new arm's password** is the password of its user `er`, in Elephant
-Robotics' instructions that come with the arm. If you cannot find it, ask
-the team: see [Getting Help](../fix/index.md#when-to-call-for-help).
+Robotics' instructions that come with the arm, and on the exhibit's password sheet ([Lost Passwords](../fix/lost-passwords.md) if it is lost).
 
 Every line it prints starts with a mark:
 

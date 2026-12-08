@@ -8,10 +8,9 @@ it.
     This manual is public. Keep the PIN with the exhibit's paperwork, not
     here.
 
-**Getting the PIN:** ask the team (see
-[Getting Help](../fix/index.md#when-to-call-for-help)). **Write it
-down**, and keep it with the exhibit's paperwork, out of the students'
-sight. A PIN is 4 letters or numbers; capitals do not matter.
+**Getting the PIN:** it is on the exhibit's password sheet, which the
+team gave the school. Keep it with the exhibit's paperwork, out of the
+students' sight; if it is lost, see [Lost PIN](#lost-pin). A PIN is 4 letters or numbers; capitals do not matter.
 
 ## PIN-Protected Buttons
 

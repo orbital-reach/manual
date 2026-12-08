@@ -101,10 +101,10 @@ You need:
 - the new disk, fitted in the station computer (or a new computer)
 - a USB stick of 8 GB or more, for Ubuntu's installer: it is wiped
 - a computer with internet, to make the installer stick
-- the [station's kit](#station-kit) and its passphrase: ask the team,
-  see [Getting Help](../fix/index.md#when-to-call-for-help)
-- the station computer's password (ask the team), or a new one: write it
-  down, and give it to the team
+- the [station's kit](#station-kit) and its passphrase: where it is
+  kept, and the passphrase, are on the exhibit's password sheet ([Lost Passwords](../fix/lost-passwords.md) if it is lost)
+- the station computer's password, from the same sheet, or a new one:
+  write it on the sheet
 - the keyboard, mouse and a monitor on the station computer, and internet
   for it: its Wi-Fi, or a network cable from a router with internet
 
@@ -139,7 +139,7 @@ You need:
     | your name | anything, for example *Orbital Reach* |
     | the computer's name | **orbitalreach-station** |
     | the username | **orbitalreach**, exactly: the kit is for this name |
-    | the password | the station computer's password. Write it down |
+    | the password | the station computer's password. Write it on the exhibit's password sheet |
 
 3. When it says it is finished, take the stick out and restart. Log in
    with the password.
@@ -236,8 +236,8 @@ DOWN**, then switch the control panel's **switch 1** back on if it is off.
    it skips what is already done.
 
 **The control panel computer's password** is the password of its user
-`pi`. Ask the team: see [Getting Help](../fix/index.md#when-to-call-for-help). It is not on this
-public website.
+`pi`. It is on the exhibit's password sheet ([Lost Passwords](../fix/lost-passwords.md) if it is lost). It is not on this public
+website.
 
 Every line it prints starts with a mark:
 
@@ -317,9 +317,9 @@ passphrase.
 
 !!! danger "The kit is a key"
     Whoever has the kit and its passphrase can switch the exhibit's smart
-    plugs and log in to its arm. Give both only to the team, and keep
-    them as they ask. Never put the kit on this website, or send it by
-    email.
+    plugs and log in to its arm. Keep the kit only where the exhibit's
+    password sheet says, and its passphrase only on the sheet. Never put
+    the kit on this website, or send it by email.
 
 **When to make one:** once, as soon as the station works; and again after
 changes worth keeping, such as new missions. Each new kit replaces the
@@ -336,13 +336,14 @@ last.
     ```
 
 4. It asks for a passphrase. Type the **same passphrase as the last
-   kit**, twice. For the first kit, just press **Enter**: it makes one and
-   shows it. Write it down exactly, and give it to the team.
+   kit** (it is on the exhibit's password sheet), twice. For the first
+   kit, or if the sheet is lost, just press **Enter**: it makes one and
+   shows it. Write it on the sheet, exactly.
 5. When it says **READY**, eject the stick with the arrow beside it in the
    Files window.
 6. On a computer with internet, copy the kit file from the stick to where
-   the team keeps it (ask them where: [Getting Help](../fix/index.md#when-to-call-for-help)),
-   replacing the older kit. Then delete it from the stick.
+   the password sheet says the kit is kept, replacing the older kit. Then
+   delete it from the stick.
 
 ## Engineering Notes
 

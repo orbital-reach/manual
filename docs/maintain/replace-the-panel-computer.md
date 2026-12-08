@@ -125,9 +125,9 @@ switch, and switch 1).
    it skips what is already done.
 
 **The panel computer's password** is the password of its user `pi`. On a
-new card, it is the one you set in Imager. For the old card, ask the
-team: see [Getting Help](../fix/index.md#when-to-call-for-help). It is not on this public
-website.
+new card, it is the one you set in Imager: write it on the exhibit's
+password sheet. For the old card, it is on the exhibit's password sheet ([Lost Passwords](../fix/lost-passwords.md) if it is lost). It
+is not on this public website.
 
 Every line it prints starts with a mark: **[ OK ]** as it should be,
 **[FAIL]** must be fixed, **[WARN]** the panel works but tell the team,
