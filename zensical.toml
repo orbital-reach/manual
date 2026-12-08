@@ -14,8 +14,9 @@ repo_name = "orbital-reach/manual"
 edit_uri = "edit/main/docs/"
 
 extra_css = ["stylesheets/extra.css"]
-# Numbers each page's sections and lets them fold (see the file's top).
-extra_javascript = ["javascripts/sections.js"]
+# Numbers each page's sections and lets them fold, and puts the PDF button
+# at the top of every page (see each file's top).
+extra_javascript = ["javascripts/sections.js", "javascripts/pdf-button.js"]
 
 # The menu on the left. Each section's first entry is its landing page.
 nav = [

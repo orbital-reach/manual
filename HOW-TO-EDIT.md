@@ -98,8 +98,10 @@ arm_manual/
     ├── stylesheets/extra.css  the manual's own looks: the photo and check
     │                          boxes, the frame around pictures, and the
     │                          sections' arrows and numbers
-    └── javascripts/sections.js  numbers each page's sections and makes
-                               them fold (section 3)
+    ├── javascripts/sections.js  numbers each page's sections and makes
+    │                          them fold (section 3)
+    └── javascripts/pdf-button.js  the PDF button at the top of every
+                               page (section 12)
 ```
 
 Three things to remember:
@@ -710,13 +712,38 @@ on the station computer.
    the build. When it turns green, the change is on
    <https://orbital-reach.github.io/manual/>. If it turns red, click it to
    read why. The same build remakes the zip that teachers download to read
-   without internet (`docs/read-offline.md`).
+   without internet (`docs/read-offline.md`), and the PDF that the **PDF**
+   button at the top of every page opens (`scripts/make_pdf.py`): every
+   page in `nav`, in its order. A page not in `nav` is not in the PDF.
 
 **The station computer's copy** (it needs internet for the `git pull`):
 
 ```bash
 cd ~/arm_manual && git pull && scripts/install-offline.sh --build
 ```
+
+It fetches the PDF from the website, so run it once the website's build
+has turned green.
+
+**The PDF on your own computer**, to see how a change prints before you
+push it. Once, with internet (it installs a browser for the script to
+print with, which takes about 280 MB):
+
+```bash
+cd ~/arm_manual && env -u PYTHONPATH .venv/bin/pip install playwright==1.65.3 pypdf==7.3.0 && env -u PYTHONPATH .venv/bin/python -m playwright install --only-shell chromium
+```
+
+Then each time:
+
+```bash
+cd ~/arm_manual && env -u PYTHONPATH .venv/bin/zensical build --clean && env -u PYTHONPATH .venv/bin/python scripts/make_pdf.py
+```
+
+It takes about a minute, and ends with a line like `wrote
+/home/you/arm_manual/site/orbital-reach-manual.pdf: 256 pages, 13.0 MB, 0
+warnings`. Open that file. A line starting `WARNING:` says what did not
+come out right, such as a picture that did not load or a link to a heading
+that is not there.
 
 **Small text fix from any browser:** the **pencil** button at the top right
 of a page opens it in GitHub's editor. Committing there rebuilds the website
@@ -743,6 +770,10 @@ see:
 | `No such file or directory` when you start it | The build program is not installed here yet | Section 1, "No such file or directory?" |
 | `Error: Address already in use (os error 98)` | Something else is using the address | Section 1: the command with `localhost:8001` |
 | The website hasn't changed | Not pushed, or the build failed | Push. Look at the Actions tab on GitHub |
+| The build is red at `python scripts/make_pdf.py` | The PDF could not be made, so the website was not updated | Click the step to read why. If a download failed, press **Run workflow** on the Actions tab to try again |
+| A `WARNING:` line in the build's PDF step | Something in the PDF did not come out right; the line says what | Fix it on the page the line names |
+| A page is missing from the PDF | It is not in `nav` | Section 10, step 3 |
+| The **PDF** button opens nothing in your own preview | Only GitHub's build makes the PDF | Ignore it, or make one: section 12, "The PDF on your own computer" |
 
 For anything not covered here, Zensical's own documentation is at
 <https://zensical.org/docs/>.

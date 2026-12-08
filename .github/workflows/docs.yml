@@ -29,8 +29,16 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: 3.x
-      - run: pip install zensical==0.1.2
+      - run: pip install zensical==0.1.2 playwright==1.65.3 pypdf==7.3.0
+      # The browser that prints the PDF below, and the libraries it needs.
+      - run: python -m playwright install --with-deps --only-shell chromium
       - run: zensical build --clean
+      # The whole manual as one PDF, which the PDF button at the top of every
+      # page opens: site/orbital-reach-manual.pdf (scripts/make_pdf.py). Made
+      # before the zip, so the button works in the downloaded copy too. If
+      # this step fails, the website is not updated: the PDF button would
+      # otherwise open nothing.
+      - run: python scripts/make_pdf.py
       # The copy to download and read without internet
       # (docs/read-offline.md), served beside the site as
       # orbital-reach-manual.zip. The site is already built to open from a

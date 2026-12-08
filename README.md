@@ -19,19 +19,24 @@ own copy. Double-click **Manual** on its desktop. Or choose **Open the
 teachers' manual...** in the station's **Options** menu, at the top right
 of the mission list.
 
+**As one PDF file, to save or print:** the **PDF** button at the top of
+every page opens the whole manual as one PDF, with a contents list:
+[orbital-reach-manual.pdf](https://orbital-reach.github.io/manual/orbital-reach-manual.pdf)
+(about 13 MB and 260 pages in December 2026).
+
 **On your own computer, without internet:** download the whole manual
 once, and read it from a folder after that.
 
 1. Download
    [orbital-reach-manual.zip](https://orbital-reach.github.io/manual/orbital-reach-manual.zip)
-   (about 75 MB in December 2026).
+   (about 90 MB in December 2026).
 2. Unzip it, in your **Downloads** folder. **Windows:** right-click it,
    **Extract All...**, then **Extract**. **Mac:** double-click it.
    **Ubuntu:** right-click it, **Extract**.
 3. Open the **orbital-reach-manual** folder that unzipping made, and
    double-click **index.html** in it (Windows may show it as **index**).
 
-It does not update itself: for the newest copy, delete the folder and
+Neither updates itself: for the newest copy, delete the old one and
 download it again. The manual's page
 [Offline Copy](https://orbital-reach.github.io/manual/read-offline.html)
 says the same.
@@ -113,8 +118,9 @@ cd ~/arm_manual && scripts/install-offline.sh --build
 
 That writes `site/`, a folder that opens with no internet: double-click
 `site/index.html` in the `arm_manual` folder. This is the copy for the
-station computer. (The zip to download is made by GitHub, each time it
-rebuilds the website: `.github/workflows/docs.yml`.)
+station computer. (The zip to download and the PDF are made by GitHub,
+each time it rebuilds the website: `.github/workflows/docs.yml`. This
+copy fetches the PDF from the website.)
 
 ### Put it on the station computer (Ubuntu)
 

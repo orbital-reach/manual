@@ -159,3 +159,25 @@
     display: none;
   }
 }
+
+/* The PDF button, at the top of every page, after the manual's or the
+   page's name (javascripts/pdf-button.js). */
+.md-header__button.pdf-button {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0 0.4rem;
+  padding: 0.3rem 0.55rem;
+  border: 1px solid currentcolor;
+  border-radius: 0.3rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+.md-header__button.pdf-button svg {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+}

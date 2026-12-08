@@ -6,7 +6,9 @@
 #   scripts/install-offline.sh            # build, and install the icon
 #   scripts/install-offline.sh --build    # build only
 #
-# Needs internet the first time only, to install the build tool.
+# Needs internet the first time, to install the build tool. Each build also
+# fetches the manual's PDF from the website (step 3), and without internet
+# keeps the one it fetched last.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -46,9 +48,40 @@ env -u PYTHONPATH "$ROOT/.venv/bin/zensical" build --clean
 [ -f "$SITE/index.html" ] || die "the build did not write $SITE/index.html"
 echo "built $SITE"
 
+# 3. The whole manual as one PDF, which the PDF button at the top of every
+# page opens. GitHub makes it when it rebuilds the website
+# (scripts/make_pdf.py, which needs a browser this computer does without),
+# so it is fetched from there: the website's newest, which matches this
+# copy after a `git pull`. A copy is kept in .cache/, for a build without
+# internet, because the build above empties site/.
+PDF=orbital-reach-manual.pdf
+URL="$(sed -n 's/^site_url = "\(.*\)"/\1/p' "$ROOT/zensical.toml")$PDF"
+mkdir -p "$ROOT/.cache"
+if env -u PYTHONPATH "$ROOT/.venv/bin/python" - "$URL" "$ROOT/.cache/$PDF" 2>/dev/null <<'FETCH'
+import os, sys, urllib.request
+url, dest = sys.argv[1], sys.argv[2]
+with urllib.request.urlopen(url, timeout=120) as reply:
+    data = reply.read()
+if not data.startswith(b'%PDF'):
+    sys.exit(1)
+with open(dest + '.part', 'wb') as f:
+    f.write(data)
+os.replace(dest + '.part', dest)
+FETCH
+then
+  echo "fetched the PDF from $URL"
+elif [ -f "$ROOT/.cache/$PDF" ]; then
+  echo "could not fetch the PDF (no internet, or the website has none): using the one fetched before"
+else
+  echo "could not fetch the PDF (no internet, or the website has none): the PDF button will open nothing in this copy until this fetches it"
+fi
+if [ -f "$ROOT/.cache/$PDF" ]; then
+  cp "$ROOT/.cache/$PDF" "$SITE/$PDF"
+fi
+
 [ "${1:-}" = "--build" ] && exit 0
 
-# 3. The icon: in the menu, and on the desktop.
+# 4. The icon: in the menu, and on the desktop.
 APPS="$HOME/.local/share/applications"
 mkdir -p "$APPS"
 LAUNCHER="$APPS/arm-manual.desktop"
