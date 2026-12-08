@@ -186,9 +186,12 @@ shows how to change a page.
 
 ## GitHub Organization { #github-organization }
 
-Both repositories, the code and this manual, belong to one GitHub
-organization, **orbital-reach**: <https://github.com/orbital-reach>.
-Anyone can read and download them, with no account.
+The code and this manual belong to one GitHub organization,
+**orbital-reach**: <https://github.com/orbital-reach>. Anyone can read and
+download both, with no account. Its third repository, **passwords**, is
+private: it is the exhibit's password list
+([Lost Passwords](../fix/lost-passwords.md)), and it opens only for the
+people its owners give it to.
 
 **Anyone with a free GitHub account** can suggest a change: a fix to a
 page ([Sharing a Fix](../fix/index.md#sharing-a-fix)), or a part's files
@@ -204,6 +207,11 @@ turns each into a **pull request**, which waits for an owner.
 - **People who may change things directly:** an owner invites them as
   members, with GitHub's own steps:
   [Inviting users to join your organization](https://docs.github.com/en/organizations/managing-membership-in-your-organization/inviting-users-to-join-your-organization).
+- **The password list:** give it to whoever looks after the exhibit, in
+  the passwords repository's **Settings**, **Collaborators and teams**,
+  and keep at least two people on it. Members of the organization who are
+  not given it may still see it unless the organization's **Settings**,
+  **Member privileges**, **Base permissions** says **No permission**.
 - **Handing it on:** make the new person an owner, with GitHub's own
   steps:
   [Maintaining ownership continuity for your organization](https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/maintaining-ownership-continuity-for-your-organization).
