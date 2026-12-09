@@ -148,7 +148,7 @@ You need:
 3. When it says it is finished, take the stick out and restart. Log in
    with the password.
 
-### Restoring the Station from Its Kit
+### Restoring the Station from Its Kit { #restoring-the-station }
 
 1. Connect to the internet (the Wi-Fi menu at the top right of the
    screen), if it did not stay connected.
@@ -321,6 +321,14 @@ what a new disk needs and cannot download: the station's settings, the
 missions, objects and music teachers have made, the smart plugs' pairing,
 and the keys the other computers know it by. It is locked with a
 passphrase.
+
+**When it is used:** only when the station computer's disk fails, to set
+up a new one: [New Disk](#new-disk), then
+[Restoring the Station from Its Kit](#restoring-the-station). A failed
+computer with a working disk does not need it
+([Old Disk in a New Computer](#old-disk-in-a-new-computer)). Until then
+it just waits under the password list's **Releases**, and making a new one
+from time to time keeps it up to date.
 
 !!! danger "The kit is a key"
     Whoever has the kit and its passphrase can switch the exhibit's smart

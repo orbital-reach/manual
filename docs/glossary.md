@@ -188,7 +188,8 @@ they appear on the station's screens. If you are new to the exhibit, read
 **Station kit**
 :   One locked file holding what a new disk for the station computer
     cannot download: its settings, the missions teachers have made, and
-    the smart plugs' pairing. Kept beside the password list. See
+    the smart plugs' pairing. Kept beside the password list, and used
+    only to set up a new disk when the old one fails. See
     [Station Kit](maintain/replace-the-station-computer.md#station-kit).
 
 **STOP**
