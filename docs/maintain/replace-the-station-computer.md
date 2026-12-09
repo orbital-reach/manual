@@ -104,8 +104,9 @@ You need:
 - the [station's kit](#station-kit) and its passphrase: the kit is under
   the exhibit's password list's **Releases**, and the passphrase is in
   the list ([Lost Passwords](../fix/lost-passwords.md) if it is lost)
-- a GitHub account that has been given the password list
-  ([GitHub Access](github-access.md#password-list))
+- a GitHub account that can open the password list: the organization's
+  own, or one given the list
+  ([GitHub Access](github-access.md#organization-account))
 - the station computer's password, from the same list, or a new one:
   write it in the list
 - the keyboard, mouse and a monitor on the station computer, and internet
@@ -348,8 +349,9 @@ last.
 5. When it says **READY**, eject the stick with the arrow beside it in the
    Files window.
 6. On a computer with internet, add the kit to the password list's
-   **Releases**. It needs **Write** on the passwords repository
-   ([GitHub Access](github-access.md#password-list)).
+   **Releases**, signed in with the organization's own account, or with
+   one given **Write** on the passwords repository
+   ([GitHub Access](github-access.md#organization-account)).
     1. Open <https://github.com/orbital-reach/passwords/releases>, signed
        in, and press **Draft a new release** (for the first kit, **Create
        a new release**).

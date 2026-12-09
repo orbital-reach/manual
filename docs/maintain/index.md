@@ -37,7 +37,7 @@ computer.
 | Page | What it tells you | How long |
 |---|---|---|
 | [Internet Connection](internet-connection.md) | The few jobs that need internet, which the exhibit does not have: joining a phone's hotspot from the station computer, bringing its copy of this manual up to date, and updating its code. | |
-| [GitHub Access](github-access.md) | Who can open the code, this manual, the password list and the station kit; signing in and opening the organization; giving someone the password list; two-factor codes on a phone, with Duo Mobile; handing the whole organization on to a new owner; the organization's own spare account; taking access away. | |
+| [GitHub Access](github-access.md) | Who can open the code, this manual, the password list and the station kit; the organization's own account, which whoever looks after the exhibit uses, and who to email for it; signing in; two-factor codes on a phone, with Duo Mobile; accounts for more people; handing the whole organization on; taking access away. | |
 
 ## Regular Care
 

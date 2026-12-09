@@ -4,9 +4,9 @@ The exhibit's code, this manual, its password list and its station kit
 are kept on **GitHub**, a website that stores files and every change made
 to them. They belong to one GitHub **organization**, **orbital-reach**:
 <https://github.com/orbital-reach>. This page says who can open each one,
-how to let a new person in, how to use the codes GitHub asks for from a
-phone, and how to hand the whole organization on to whoever looks after
-the exhibit next.
+how to sign in with the exhibit's own account, how to use the codes
+GitHub asks for from a phone, how to let more people in, and how to hand
+the whole organization on to whoever looks after the exhibit next.
 
 !!! danger "The password list opens the whole exhibit, and this organization"
     Whoever is given the passwords repository can read every password,
@@ -33,49 +33,105 @@ with its own page on GitHub:
 |---|---|---|
 | The code | <https://github.com/orbital-reach/code> | anyone, with no account |
 | This manual's files | <https://github.com/orbital-reach/manual> | anyone, with no account |
-| The password list | <https://github.com/orbital-reach/passwords> | the organization's **owners**, and the people given the passwords repository |
+| The password list | <https://github.com/orbital-reach/passwords> | the organization's **owners**, its own account among them, and the people given the passwords repository |
 | The station kit | the passwords repository's **Releases**: <https://github.com/orbital-reach/passwords/releases> | the same people as the password list |
 
 Anyone can **suggest** a change to the code or this manual, for an owner
 to accept ([Sharing a Fix](../fix/index.md#sharing-a-fix)). Changing them
 directly takes the steps below.
 
-## A GitHub Account for Each Person
+## The Organization's Own Account { #organization-account }
 
-Everyone given access needs a free GitHub account of their own:
-<https://github.com/signup>. Never share one account between people:
-access is given, and taken away, one account at a time. Ask them for
-their **username**. The one exception is the
-[organization's own account](#organization-account), kept for when no
-owner can sign in.
+The exhibit has its own Gmail address, and its own GitHub account made
+with it. That account is an **owner** of the organization: signed in with
+it, you can open everything here and do everything on this page.
+**Whoever looks after the exhibit can use it, and needs no GitHub account
+of their own.**
 
-GitHub may ask an account to turn on
-[two-factor authentication](#two-factor), below.
+**Getting its sign-in:** its username, password and recovery codes, and
+its Gmail address and password, are in the password list, under **GitHub
+and Email**. If you cannot open the list, email
+[davis420ben@gmail.com](mailto:davis420ben@gmail.com) to ask for access
+to the Orbital Reach email and GitHub account. Anyone who can open the
+list can also give them to you.
+
+**When you take it over**, move its codes and its Gmail's recovery phone
+to your own phone at once, so signing in no longer needs someone else's:
+[Moving Its Codes to Your Phone](#organization-codes) and
+[Its Gmail Account](#organization-gmail), below.
+
+### Moving Its Codes to Your Phone { #organization-codes }
+
+Do this when you take the account over, or when the person whose phone
+gets its codes is leaving the exhibit, while they can still give you a
+code. Sign in with it ([Signing In](#signing-in), below), then follow
+[Moving the Codes to Another Phone](#new-phone), with your phone as the
+new one. Then change the list's **GitHub's two-factor codes go to** line
+to your name.
+
+### Its Gmail Account { #organization-gmail }
+
+GitHub sends this account's password resets to its Gmail address, so the
+Gmail account matters as much. Google may also ask for a phone, on a new
+computer. When you take it over, or the person whose phone the list
+names is leaving:
+
+1. Sign in at <https://myaccount.google.com> with the Gmail address and
+   password from the list.
+2. Press **Security & sign-in**. Under **How you sign in to Google**,
+   press **Recovery phone**, then **Edit** beside the number, and give
+   your own.
+3. If **2-Step Verification** is on there too, open
+   <https://myaccount.google.com/two-step-verification/authenticator>,
+   press **Set up authenticator**, and follow the steps on the screen.
+   Where it shows a QR code, add it to Duo Mobile, as for GitHub
+   ([Two-Factor Codes on a Phone](#two-factor), below).
+4. Change the list's **The email's recovery phone belongs to** line to
+   your name.
+
+Google's own steps:
+[Recovery phone](https://support.google.com/accounts/answer/183723) and
+[2-Step Verification](https://support.google.com/accounts/answer/185839).
+
+### Its Recovery Codes
+
+The list holds its **recovery codes**: each one signs in once, without
+the phone (see [Signing In](#signing-in)). Delete each one from the list
+once it is used. When few are left: signed in with the account,
+**Settings**, **Password and authentication**, **View** beside
+**Recovery codes**, then **Generate new recovery codes**. Put the new ones
+in the list in place of the old ones, which stop working.
 
 ## Signing In and Opening the Organization { #signing-in }
 
-1. Open <https://github.com/login>.
-2. Type your username or email address and your password, and press
-   **Sign in**.
-3. If GitHub asks for a code from your phone, see
-   [Signing In with a Code](#code-sign-in), below. If it says it has
-   sent a code to your email instead, open that email and type the code.
+1. Open <https://github.com/login>. If someone else is signed in on that
+   computer, sign them out first (their picture at the top right, then
+   **Sign out**), or use a private window.
+2. Type the username or email address and the password, and press
+   **Sign in**: the organization's own, from the password list, or your
+   own.
+3. GitHub then asks for a code:
+    - **The organization's own account:** the code the Duo Mobile of the
+      person the list names under **GitHub's two-factor codes go to**
+      shows ([Signing In with a Code](#code-sign-in), below). Without
+      them, use one of the list's recovery codes: under **More options**,
+      press **2FA recovery code**, type it, and press **Verify**. Then
+      delete it from the list.
+    - **Your own account:** the code from your phone, or, if it says it
+      has sent a code to your email, the code in that email.
 4. Open <https://github.com/orbital-reach>. Its list of repositories shows
    the ones you can open. The password list, **passwords**, is there only
    for owners and for the people given it
    ([Giving Someone the Password List and Kit](#password-list)).
-
-Someone given access for the first time accepts the invitation GitHub
-emails them first, signed in.
 
 ## Two-Factor Codes on a Phone { #two-factor }
 
 **Two-factor authentication** means that signing in takes a code from a
 phone as well as the password. GitHub requires it of many accounts,
 owners of an organization with repositories among them, and gives 45 days
-to turn it on once it asks. The steps here use **Duo Mobile**, a phone
-app that shows the codes. Any app that makes six-digit sign-in codes
-works the same way.
+to turn it on once it asks. The organization's own account has it on
+already. The steps here use **Duo Mobile**, a phone app that shows the
+codes. Any app that makes six-digit sign-in codes works the same way.
 
 ### Installing Duo Mobile
 
@@ -83,9 +139,10 @@ On the phone, open the **App Store** (iPhone) or **Google Play**
 (Android), search for **Duo Mobile**, and install the one from **Duo
 Security LLC**. It needs no account of its own.
 
-### Turning On Two-Factor for Your Account
+### Turning On Two-Factor for an Account
 
-On a computer, signed in to GitHub with your own account:
+For an account that does not have it yet, such as a new person's own. On
+a computer, signed in to GitHub with that account:
 
 1. Press your picture at the top right of any GitHub page, then
    **Settings**.
@@ -95,7 +152,7 @@ On a computer, signed in to GitHub with your own account:
    appears.
 4. On the phone, open Duo Mobile, tap **Add**, then **Use QR code**, and
    point the phone's camera at the QR code. If it asks for a name, type
-   **GitHub** and your username, and tap **Save**.
+   **GitHub** and the account's username, and tap **Save**.
 5. In Duo Mobile, tap the new account's row: it shows a code that lasts
    30 seconds. Type it into GitHub's box under **Verify the code from the
    app**.
@@ -119,7 +176,7 @@ code, and press **Verify**. Each recovery code works only once.
 ### Moving the Codes to Another Phone { #new-phone }
 
 For a new phone, or to give the codes to someone else. Signed in to
-GitHub on a computer:
+GitHub on a computer, with the account whose codes are moving:
 
 1. Open **Settings**, then **Password and authentication**, as above.
 2. Under **Two-factor methods**, beside **Authenticator app**, press
@@ -133,6 +190,16 @@ GitHub on a computer:
 GitHub's own steps:
 [Changing your two-factor authentication method](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/changing-two-factor-authentication-delivery-methods-for-your-mobile-device).
 
+## Accounts for More People { #a-github-account-for-each-person }
+
+Whoever looks after the exhibit can use the organization's own account.
+Anyone else who helps, such as a second teacher, gets a free GitHub
+account of their own: <https://github.com/signup>. Never share the
+organization's account with them: access is given, and taken away, one
+account at a time. Ask them for their **username**, then give them the
+password list (below), or make them an owner
+([Handing On the Organization](#handing-on)).
+
 ## Giving Someone the Password List and Kit { #password-list }
 
 An owner of the organization does this, signed in to GitHub:
@@ -145,12 +212,13 @@ An owner of the organization does this, signed in to GitHub:
 4. Under **Choose a role**, choose **Write**, so they can change the list
    and add a new station kit. Then press **Add** *their name* **to
    passwords**.
-5. GitHub sends them an invitation by email. They open it and accept it:
-   until they do, the list will not open for them.
+5. GitHub sends them an invitation by email. They open it and accept it,
+   signed in: until they do, the list will not open for them.
 6. Ask them to open the list, signed in, to check.
 
-**Keep at least two people on it**, so that one lost account does not lose
-the list. Owners can always open it, without these steps.
+**Keep at least two ways in**: the organization's own account, with its
+recovery codes in the list, and at least one more person who can open
+it. Owners can always open it, without these steps.
 
 The organization's **Settings**, **Member privileges**, **Base
 permissions** should say **No permission**. Otherwise every member of the
@@ -158,8 +226,17 @@ organization may be able to open the list, given it or not.
 
 ## Handing On the Organization { #handing-on }
 
-When someone new takes over the exhibit, make them an **owner**. Owners
-can do everything on this page, and open every repository.
+When someone new takes over the exhibit, give them the organization's own
+account: its sign-in from the list (or from
+[davis420ben@gmail.com](mailto:davis420ben@gmail.com)). They then move its
+codes and its Gmail's recovery phone to their own phone
+([The Organization's Own Account](#organization-account)) while the
+person handing over can still give them a code. If the person handing
+over knew its passwords, the new one changes them and puts them in the
+list: GitHub's under **Settings**, **Password and authentication**, and
+the Gmail's on Google's **Security & sign-in** page.
+
+To make someone with an account of their own an owner as well:
 
 1. Signed in as an owner, open <https://github.com/orbital-reach>, and
    press **People**.
@@ -169,75 +246,14 @@ can do everything on this page, and open every repository.
 4. They accept the invitation from their email **within seven days**:
    after that it expires, and has to be sent again.
 5. Ask them to open the password list, signed in, to check.
-6. If the person handing over is the one whose phone gets the
-   organization's own account's codes, move them to the new owner's
-   phone: [Moving Its Codes to Your Phone](#organization-codes).
 
-**Keep at least two owners**, so that one lost account does not lock
-everyone out. Only then should the person handing over leave. The
-repositories stay where they are, and their addresses do not change.
-GitHub's own steps:
+**A second owner besides the organization's own account** means one lost
+phone or forgotten password does not lock everyone out. The repositories
+stay where they are, and their addresses do not change. GitHub's own
+steps:
 [Inviting users to join your organization](https://docs.github.com/en/organizations/managing-membership-in-your-organization/inviting-users-to-join-your-organization)
 and
 [Maintaining ownership continuity for your organization](https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/maintaining-ownership-continuity-for-your-organization).
-
-## The Organization's Own Account { #organization-account }
-
-Besides each person's own account, the organization has an account of its
-own: a GitHub account made with the exhibit's own Gmail address, and an
-owner of the organization. It is a spare key, for when no owner can sign
-in with their own account: sign in with it, and make a new owner
-([Handing On the Organization](#handing-on)). Its username, password and
-recovery codes, its Gmail address and password, and whose phones get its
-codes are in the password list, under **GitHub and Email**.
-
-### Signing In as the Organization
-
-1. Sign out of your own GitHub account first (your picture at the top
-   right, then **Sign out**), or use a private window.
-2. Sign in at <https://github.com/login> with its username and password
-   from the list.
-3. For the code, ask the person the list names under **GitHub's
-   two-factor codes go to** for the code their Duo Mobile shows. Without
-   them, use one of the list's recovery codes (**More options**, **2FA
-   recovery code**), then delete that code from the list the same day: it
-   works only once.
-
-When few recovery codes are left: **Settings**, **Password and
-authentication**, **View** beside **Recovery codes**, then **Generate new
-recovery codes**. Put the new ones in the list in place of the old ones,
-which stop working.
-
-### Moving Its Codes to Your Phone { #organization-codes }
-
-Do this when the person whose phone gets its codes is leaving the
-exhibit, while they can still give you a code. Sign in as the
-organization (above), then follow
-[Moving the Codes to Another Phone](#new-phone), with your phone as the
-new one. Then change the list's **GitHub's two-factor codes go to** line
-to your name.
-
-### Its Gmail Account { #organization-gmail }
-
-GitHub sends this account's password resets to its Gmail address, so the
-Gmail account matters as much. Google may also ask for a phone, on a new
-computer. When the person whose phone the list names is leaving:
-
-1. Sign in at <https://myaccount.google.com> with the Gmail address and
-   password from the list.
-2. Press **Security & sign-in**. Under **How you sign in to Google**,
-   press **Recovery phone**, then **Edit** beside the number, and give
-   your own.
-3. If **2-Step Verification** is on there too, open
-   <https://myaccount.google.com/two-step-verification/authenticator>,
-   press **Set up authenticator**, and follow the steps on the screen.
-   Where it shows a QR code, add it to Duo Mobile as for GitHub.
-4. Change the list's **The email's recovery phone belongs to** line to
-   your name.
-
-Google's own steps:
-[Recovery phone](https://support.google.com/accounts/answer/183723) and
-[2-Step Verification](https://support.google.com/accounts/answer/185839).
 
 ## Letting Someone Change the Code or Manual { #code-and-manual }
 
@@ -247,6 +263,8 @@ repository, <https://github.com/orbital-reach/code>, or this manual's,
 <https://github.com/orbital-reach/manual>, choosing **Write**. How to
 change this manual is in its
 [HOW-TO-EDIT](https://github.com/orbital-reach/manual/blob/main/HOW-TO-EDIT.md).
+Signed in with the organization's own account, you can change them
+already.
 
 ## Taking Access Away
 
