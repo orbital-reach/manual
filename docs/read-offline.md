@@ -9,7 +9,9 @@ internet, there are three other ways to read it.
 The exhibit has no internet, so the station computer keeps its own copy.
 Double-click **Manual** on its desktop. Or choose **Open the teachers'
 manual...** in the station's **Options** menu, at the top right of the mission
-list.
+list. It does not change when the website does:
+[Refreshing the Manual's Copy](maintain/internet-connection.md#refreshing-the-manual)
+brings it up to date, with internet from a phone.
 
 ## As One PDF File
 

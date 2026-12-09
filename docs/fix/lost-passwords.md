@@ -30,6 +30,8 @@ replaced by someone at the exhibit. This page says how.
 | **The camera computer's password** | its set-up program | a new card, with a new password: [Camera Computer Replacement](../maintain/replace-the-camera-computer.md#new-card) |
 | **The control panel computer's password** | its set-up program | a new card, with a new password: [Control Panel Computer Replacement](../maintain/replace-the-panel-computer.md#new-card) |
 | **The arm's password** | Arm Replacement | Elephant Robotics' instructions, in the arm's box |
+| **The organization's own GitHub account's password** | signing in as the organization, when no owner can | **Forgot password?** at <https://github.com/login>, which emails its Gmail address ([The Organization's Own Account](../maintain/github-access.md#organization-account)) |
+| **Its Gmail account's password** | the same, and that account's password resets | **Forgot password?** on Google's sign-in page, which asks for its recovery phone |
 | **A smart plug's pairing code** | pairing it again | printed on the plug and on its box. With neither, the plug can never be paired again: buy a new one ([Smart Plug Replacement](../maintain/replace-a-smart-plug.md)) |
 
 Whatever you get back or change, write it in the password list the same day.
