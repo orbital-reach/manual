@@ -64,7 +64,9 @@ to your own phone at once, so signing in no longer needs someone else's:
 
 Do this when you take the account over, or when the person whose phone
 gets its codes is leaving the exhibit, while they can still give you a
-code. Sign in with it ([Signing In](#signing-in), below), then follow
+code. Install Duo Mobile on your phone
+([Installing Duo Mobile](#install-duo)), sign in with the account
+([Signing In](#signing-in)), then follow
 [Moving the Codes to Another Phone](#new-phone), with your phone as the
 new one. Then change the list's **GitHub's two-factor codes go to** line
 to your name.
@@ -133,13 +135,13 @@ to turn it on once it asks. The organization's own account has it on
 already. The steps here use **Duo Mobile**, a phone app that shows the
 codes. Any app that makes six-digit sign-in codes works the same way.
 
-### Installing Duo Mobile
+### Installing Duo Mobile { #install-duo }
 
 On the phone, open the **App Store** (iPhone) or **Google Play**
 (Android), search for **Duo Mobile**, and install the one from **Duo
 Security LLC**. It needs no account of its own.
 
-### Turning On Two-Factor for an Account
+### Turning On Two-Factor for an Account { #turning-on-two-factor }
 
 For an account that does not have it yet, such as a new person's own. On
 a computer, signed in to GitHub with that account:
@@ -175,17 +177,21 @@ code, and press **Verify**. Each recovery code works only once.
 
 ### Moving the Codes to Another Phone { #new-phone }
 
-For a new phone, or to give the codes to someone else. Signed in to
-GitHub on a computer, with the account whose codes are moving:
+For a new phone, or to give the codes to someone else.
 
-1. Open **Settings**, then **Password and authentication**, as above.
-2. Under **Two-factor methods**, beside **Authenticator app**, press
+1. On the new phone, install Duo Mobile, if it does not have it:
+   [Installing Duo Mobile](#install-duo), above.
+2. On a computer, sign in to GitHub with the account whose codes are
+   moving, and open **Settings**, then **Password and authentication**,
+   as above.
+3. Under **Two-factor methods**, beside **Authenticator app**, press
    **Edit**. If it shows a button of three dots instead, press it, then
    **Edit**.
-3. On the new phone, add the QR code to Duo Mobile, as in step 4 above,
-   and type its code under **Verify the code from the app**.
-4. Press **Save**. The recovery codes stay the same.
-5. Only then delete the GitHub account from Duo Mobile on the old phone.
+4. On the new phone, add the QR code to Duo Mobile, as in step 4 of
+   [Turning On Two-Factor for an Account](#turning-on-two-factor), and
+   type its code under **Verify the code from the app**.
+5. Press **Save**. The recovery codes stay the same.
+6. Only then delete the GitHub account from Duo Mobile on the old phone.
 
 GitHub's own steps:
 [Changing your two-factor authentication method](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/changing-two-factor-authentication-delivery-methods-for-your-mobile-device).
