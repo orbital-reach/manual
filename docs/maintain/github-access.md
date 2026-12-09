@@ -52,6 +52,22 @@ owner can sign in.
 GitHub may ask an account to turn on
 [two-factor authentication](#two-factor), below.
 
+## Signing In and Opening the Organization { #signing-in }
+
+1. Open <https://github.com/login>.
+2. Type your username or email address and your password, and press
+   **Sign in**.
+3. If GitHub asks for a code from your phone, see
+   [Signing In with a Code](#code-sign-in), below. If it says it has
+   sent a code to your email instead, open that email and type the code.
+4. Open <https://github.com/orbital-reach>. Its list of repositories shows
+   the ones you can open. The password list, **passwords**, is there only
+   for owners and for the people given it
+   ([Giving Someone the Password List and Kit](#password-list)).
+
+Someone given access for the first time accepts the invitation GitHub
+emails them first, signed in.
+
 ## Two-Factor Codes on a Phone { #two-factor }
 
 **Two-factor authentication** means that signing in takes a code from a
@@ -93,7 +109,7 @@ GitHub's own steps:
 Duo's:
 [Third-Party Accounts](https://guide.duo.com/third-party-accounts).
 
-### Signing In with a Code
+### Signing In with a Code { #code-sign-in }
 
 After the password, GitHub asks for a code. Open Duo Mobile, tap the
 GitHub account's row, and type the code it shows. Without the phone:
