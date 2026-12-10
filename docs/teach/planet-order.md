@@ -28,7 +28,3 @@ Then 6 steps:
 
 - Before they start, ask the students to say the order out loud.
 - If the green lights do not all come on, a planet is on the wrong spot: the last step says to check the order.
-
-!!! check "To check: draft written by Claude from the station's missions"
-    - [ ] Fly it once on the station, start to finish
-    - [ ] How long a group usually takes

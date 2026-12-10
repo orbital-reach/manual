@@ -42,7 +42,8 @@ says how to set one up. Each command below is pasted into a terminal
 4. Fill in the page it made. Its last lines say where: for
    `Moon rock (small)`, `docs/reproduce/parts/moon-rock-small/index.md`.
    Say what the part is, where it goes, which tool picks it up, and how to
-   print it. Its **To fill in** boxes say what is still missing.
+   print it. A note in the page, between `<!--` and `-->`, lists what
+   each section holds; it does not show on the website.
 5. Look at it:
 
     ```bash
@@ -77,11 +78,6 @@ step 3, ready to paste.
     assembly finds its parts by their file names.
 
 ### STEP and SolidWorks Files
-
-!!! check "Still to come"
-    - [ ] The STEP and SolidWorks files of the parts here. The team's
-          OneDrive folders for them, `.STEP files` and `.SLDPRT files`,
-          downloaded empty on 2026-12-01; asked for again.
 
 They go in the same folder as the part's STL. When a download holds
 files for many parts, let the script sort them, from the team's
@@ -118,9 +114,6 @@ computer:
 Anyone with a free GitHub account can offer a part. GitHub turns it into a
 request, and one of the manual's owners checks it before it goes on the
 website: [GitHub Organization](../software/index.md#github-organization).
-
-!!! check "To do"
-    - [ ] Add screenshots of the GitHub pages
 
 1. Name a folder on your computer after the part, in small letters and
    dashes (`lunar-lander`, not `Lunar Lander`), and put the part's files

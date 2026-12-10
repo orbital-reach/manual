@@ -19,13 +19,6 @@ OSIRIS-REx is NASA's asteroid sample return spacecraft, sent to collect material
 | [`OsirisRex_1-72_v02.STL`](OsirisRex_1-72_v02.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 113 KB |
 <!-- /parts:files -->
 
-## Placement and Use
-
-!!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
-    - [ ] Which missions use it
-
 ## Printing
 
 | | |
@@ -33,11 +26,6 @@ OSIRIS-REx is NASA's asteroid sample return spacecraft, sent to collect material
 | Size | 1:72, one piece. The Canadian Space Agency lists it at 3.9 x 8.2 x 3.6 cm. |
 | Material and infill | PLA, 10% infill (recommended) |
 | Colour | Black |
-
-!!! check "To fill in"
-    - [ ] Layer height, and whether it needs supports
-    - [ ] Its weight, measured on a printed one
-    - [ ] Anything added after printing: a magnet, a steel washer, a tag
 
 ## Station Tag
 

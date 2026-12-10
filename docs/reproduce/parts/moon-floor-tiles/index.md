@@ -64,9 +64,6 @@ Print each tile **flat side down, with no supports**. They fit a 256 mm bed
 (the team printed them on a Bambu P1S, each well under 8 hours; check the
 slicer's time).
 
-!!! check "To check"
-    - [ ] These tiles came from a folder named `moon_tiles_before_deep_crater`. Check that they are the version the enclosure uses
-
 ## Floor Layout
 
 The 4 x 4 grid is 29.5 in square, which leaves 0.25 in at each wall of the

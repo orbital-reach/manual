@@ -376,5 +376,5 @@ last.
 
 The programs are `scripts/new_station_setup.py` (on the station computer)
 and `scripts/station_restore.sh` (inside the kit) in the code. What each
-one carries and changes, and what is still unknown, are in the
-engineering notes, `docs/station-computer-replacement.md`.
+one carries and changes is in the engineering notes,
+`docs/station-computer-replacement.md`.

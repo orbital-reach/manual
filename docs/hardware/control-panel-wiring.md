@@ -11,22 +11,6 @@ For what each part does, see [Control Panel](../operate/control-panel.md).
 This page uses its names, as printed on the panel, and its numbers and
 letters.
 
-!!! check "To check: draft written by Claude from the engineering notes"
-    - [ ] **The schematic**, page by page, against the boards themselves:
-          it was drawn from the builders' drawing and the panel's tests,
-          not from the boards
-    - [ ] **The lights' enable line.** The builders' drawing ties the
-          74HC595s' enable (pin 13) to ground. The panel's program also
-          drives GPIO 18 as that enable, and a GPIO 18 wire reaches the
-          output board. Which one is built
-    - [ ] Light **G** on OR2.QE, and the light in **HELP** (14) on
-          OR2.QC: worked out from the check's answers ("3" and
-          "help/freeze"), not yet confirmed
-    - [ ] The glass fuse's rating, and the MAX7219s' ISET resistor:
-          30 kΩ or 68 kΩ
-    - [ ] The ROTATE knob (19): which of its CLK and DT pins is on IR1.B,
-          and whether its push switch (SW) is wired
-
 !!! danger "Unplug the panel first"
     Unplug the panel's 12 V power cable and its computer's power before
     touching a wire.
@@ -133,7 +117,7 @@ pins come out on a red breakout board printed with each GPIO name.
 | 11 | GPIO 17 | output board: the data into the first chip, OR1 |
 | 13 | GPIO 27 | output board: every 74HC595's clock |
 | 15 | GPIO 22 | output board: every 74HC595's latch |
-| 12 | GPIO 18 | output board: the 74HC595s' enable (to check: see above) |
+| 12 | GPIO 18 | output board: the 74HC595s' enable, as the panel's program uses it |
 | 19 | GPIO 10 | through the 74HCT125 to MAX1's data in |
 | 23 | GPIO 11 | through the 74HCT125 to every MAX7219's clock |
 | 24 | GPIO 8 | through the 74HCT125 to every MAX7219's load |

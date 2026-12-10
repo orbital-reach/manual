@@ -25,11 +25,6 @@ A simplified satellite made as a payload for the arm: a box-shaped body (the "bu
 
 The top of the bus has a built-in steel-washer target, so the electromagnet end effector can pick it up, and the gripper can grab the top of the bus between the wings.
 
-!!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
-    - [ ] Which missions use it
-
 ## Printing
 
 | | |
@@ -39,11 +34,6 @@ The top of the bus has a built-in steel-washer target, so the electromagnet end 
 | Colour | Black |
 
 Print the solar wing twice, one for each socket.
-
-!!! check "To fill in"
-    - [ ] Layer height, and whether it needs supports
-    - [ ] Its weight, measured on a printed one
-    - [ ] Anything added after printing: a magnet, a steel washer, a tag
 
 ## Station Tag
 

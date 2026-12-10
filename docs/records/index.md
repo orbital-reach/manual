@@ -15,8 +15,8 @@ there for:
 - **Network**: which computer is at which address, which cable goes
   where, the Wi-Fi's name, and where the passwords are kept (never the
   passwords themselves)
-- **Reports**, how parts were **made and put together**, the original
-  **CAD** files, and **photos and videos** of the build, as they are added
+- **Reports**, and folders for how parts were **made and put together**,
+  the original **CAD** files, and **photos and videos** of the build
 
 Each drawing there is a copy, dated by when it was last changed. Where it
 differs from this manual, this manual is the newer one.
@@ -24,8 +24,3 @@ differs from this manual, this manual is the newer one.
 If the link asks you to sign in, the archive has been made private: sign
 in with the organization's own account
 ([GitHub Access](../maintain/github-access.md#organization-account)).
-
-## Still to Come
-
-*Coming:* the decisions made and why, contacts, the change log, and the
-licenses for the files you can reproduce.

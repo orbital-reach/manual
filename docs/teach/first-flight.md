@@ -52,10 +52,3 @@ Manual mode's: see [Arm Controls](../operate/control-the-arm.md).
 
 - In step 3, have students go slowly near the floor of the enclosure.
 - Before step 4, ask them to guess the path the arm will take home.
-
-!!! check "To check"
-    - [ ] Which control makes each move. In Manual mode, **Forward and
-          back** moves the gripper towards what it points at: if home
-          points it at the floor, that is down, not away from you
-    - [ ] The game controller and control panel for each move
-    - [ ] How long a student usually takes

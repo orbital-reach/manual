@@ -20,13 +20,6 @@ A miniature spacewalking astronaut in a spacesuit with a life-support backpack. 
 | [`astronaut 3x scale.stl`](astronaut%203x%20scale.stl) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 612 KB |
 <!-- /parts:files -->
 
-## Placement and Use
-
-!!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
-    - [ ] Which missions use it
-
 ## Printing
 
 | | |
@@ -34,11 +27,6 @@ A miniature spacewalking astronaut in a spacesuit with a life-support backpack. 
 | Size | The Canadian Space Agency's model is 1:50 and 4 x 2.3 x 2 cm. The 2x file is about 1:25, about 41 x 47 x 80 mm; the 3x file is three times the agency's model. |
 | Material and infill | PLA, 10% infill (recommended) |
 | Colour | White or orange |
-
-!!! check "To fill in"
-    - [ ] Layer height, and whether it needs supports
-    - [ ] Its weight, measured on a printed one
-    - [ ] Anything added after printing: a magnet, a steel washer, a tag
 
 ## Station Tag
 

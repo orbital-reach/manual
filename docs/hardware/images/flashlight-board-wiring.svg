@@ -35,8 +35,8 @@
   <text x="165" y="346" text-anchor="middle" font-weight="bold">Vibration sensor's cord</text>
   <text x="165" y="366" text-anchor="middle" font-size="13" fill="#555">the sensor is no longer fitted;</text>
   <text x="165" y="383" text-anchor="middle" font-size="13" fill="#555">its cord is in the arm's cable bundle</text>
-  <text x="165" y="408" text-anchor="middle" font-size="13" fill="#b7791f">still wired to D34, VIN and GND?</text>
-  <text x="165" y="425" text-anchor="middle" font-size="13" fill="#b7791f">to check</text>
+  <text x="165" y="408" text-anchor="middle" font-size="13" fill="#555">it may still be wired to</text>
+  <text x="165" y="425" text-anchor="middle" font-size="13" fill="#555">D34, VIN and GND</text>
   <path d="M 310 397 L 360 397" stroke="#4a5568" stroke-width="3" fill="none" stroke-dasharray="6 4"/>
 
   <!-- motion sensor -->
@@ -90,5 +90,5 @@
   <path d="M 20 568 L 60 568" stroke="#2f855a" stroke-width="4"/>
   <text x="68" y="573" font-size="14">USB cable</text>
   <rect x="20" y="588" width="40" height="20" rx="4" fill="#ffffff" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 4"/>
-  <text x="68" y="603" font-size="14">not yet confirmed</text>
+  <text x="68" y="603" font-size="14">maybe still wired</text>
 </svg>

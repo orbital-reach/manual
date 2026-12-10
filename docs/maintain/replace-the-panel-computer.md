@@ -178,5 +178,5 @@ It asks for the panel computer's password once.
 ## Engineering Notes
 
 The program is `scripts/new_panel_pi_setup.py` in the code. What it puts
-on the panel's computer, and what is still unknown, are in the
-engineering notes, `docs/control-panel.md` section 26.
+on the panel's computer is in the engineering notes,
+`docs/control-panel.md` section 26.

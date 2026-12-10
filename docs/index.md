@@ -97,7 +97,3 @@ teach with it, and how to make new parts yourself.
     as one PDF file to save or print: [Offline Copy](read-offline.md). The
     [Running the Exhibit](operate/index.md), [Troubleshooting](fix/index.md)
     and [Maintenance](maintain/index.md) sections are also printed in the binder kept with the exhibit.
-
-!!! check "To do before this page is true"
-    - [ ] Put the manual's offline copy on the station computer
-    - [ ] Print the binder and leave it with the exhibit

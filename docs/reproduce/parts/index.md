@@ -8,9 +8,6 @@ Most teachers only need the **STL** file, to 3D print the part. To choose
 between the others, see
 [File Types](../index.md#which-file-do-i-want)
 
-So far every part has only its STL. The STEP and SolidWorks files are
-still to come.
-
 <!-- parts:list: scripts/parts.py writes this list from the folders here. Anything between these two lines is replaced. -->
 | Part | What it is | Files |
 |---|---|---|

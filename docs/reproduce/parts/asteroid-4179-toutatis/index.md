@@ -19,13 +19,6 @@ Radar images show Toutatis as a long, irregular asteroid with ridges and possibl
 | [`AsteroidToutatis_x2.stl`](AsteroidToutatis_x2.stl) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 625 KB |
 <!-- /parts:files -->
 
-## Placement and Use
-
-!!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
-    - [ ] Which missions use it
-
 ## Printing
 
 | | |
@@ -33,11 +26,6 @@ Radar images show Toutatis as a long, irregular asteroid with ridges and possibl
 | Size | No scale given. The file is very small (about 2.3 x 4.6 x 1.9 in its own units), so scale it up in the slicer. |
 | Material and infill | PLA, 10% infill (recommended) |
 | Colour | Grey |
-
-!!! check "To fill in"
-    - [ ] Layer height, and whether it needs supports
-    - [ ] Its weight, measured on a printed one
-    - [ ] Anything added after printing: a magnet, a steel washer, a tag
 
 ## Station Tag
 

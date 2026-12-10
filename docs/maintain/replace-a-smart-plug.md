@@ -108,5 +108,4 @@ Each plug should say it **answers**, and whether it is ON or OFF.
 ## Engineering Notes
 
 The program is `scripts/new_plug_setup.py` in the code. How the plugs are
-paired, and what is still unknown, are in the engineering notes,
-`docs/remote-power.md` section 16.
+paired is in the engineering notes, `docs/remote-power.md` section 16.

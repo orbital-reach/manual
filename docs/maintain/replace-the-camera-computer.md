@@ -320,6 +320,6 @@ changed in between: if a camera then shows no picture, call for help.
 
 The programs are `scripts/new_camera_pi_setup.py` (on the station
 computer) and `scripts/camera_pi_prepare.sh` (copied onto the stick) in
-the code. What each one changes, why the camera computer keeps its own
-network address, and what is still unknown are in the engineering notes,
+the code. What each one changes, and why the camera computer keeps its own
+network address, are in the engineering notes,
 `docs/camera-pi-runbook.md` section 9.

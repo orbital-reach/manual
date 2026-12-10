@@ -6,9 +6,6 @@ from the station computer. The station switches it on when it opens. The
 arm's USB strip, and the station reads them through the arm's own
 computer (see [Arm Cords](../hardware/arm-cords.md)).
 
-!!! check "To check"
-    - [ ] Where the camera computer and the cameras' cables are
-
 ## Cameras After Startup { #cameras-after-startup }
 
 When the station opens, the cameras do not all come on at once, and some

@@ -26,7 +26,3 @@ Then 5 steps:
 ## Teaching Tips
 
 - The telescope is tall: in step 4, if it knocks the satellite, it was not lifted high enough.
-
-!!! check "To check: draft written by Claude from the station's missions"
-    - [ ] Fly it once on the station, start to finish
-    - [ ] How long a group usually takes

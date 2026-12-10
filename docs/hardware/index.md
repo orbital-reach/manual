@@ -4,10 +4,6 @@ What the exhibit is made of, what each part does, and how it is powered.
 Everything on this page comes from the project's engineering notes, which
 are dated: where a part is still being built, it says so.
 
-!!! check "To check"
-    - [ ] Where each part is
-    - [ ] How many of the six cameras are fitted now
-
 ## Components
 
 | Part | What it does |
@@ -80,9 +76,6 @@ DOOR IS OPEN** or **THE DOOR IS SHUT**.
     press **STOP** first if someone has to reach in. If the switch breaks,
     **Don't stop the arm when the door is open**, in Options, lets the arm
     move with the door open.
-
-!!! check "To check"
-    - [ ] Where the flashlight's board and the door switch are fixed
 
 ## Power and Smart Plugs
 

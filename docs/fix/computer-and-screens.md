@@ -7,13 +7,6 @@ then **switch 2**, MONITORS, opens the station program (see
 [Control Panel](../operate/control-panel.md#power)). When the panel does
 not, each step can be done by hand.
 
-!!! check "To check: drafted by Claude from the project's notes"
-    - [ ] Where the station computer's power button is, and each
-          monitor's, and where the two surge protectors under the control
-          station are
-    - [ ] Whether the surge protectors have their own on/off switches, and
-          what their lights show when on
-
 ## Computer Stays Off { #computer-stays-off }
 
 Switch 1 is on, but the computer does not start, and the screens stay

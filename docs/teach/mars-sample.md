@@ -26,7 +26,3 @@ Then 5 steps:
 ## Teaching Tips
 
 - Ask what scientists might learn from a rock with crystals inside.
-
-!!! check "To check: draft written by Claude from the station's missions"
-    - [ ] Fly it once on the station, start to finish
-    - [ ] How long a group usually takes

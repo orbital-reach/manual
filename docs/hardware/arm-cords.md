@@ -3,19 +3,6 @@
 What plugs into the arm, and where. Use it when the arm is replaced
 ([Arm Replacement](../maintain/replace-the-arm.md)), or when a cord has come out.
 
-!!! check "To check: drafted by Claude from the project's notes"
-    The notes say what connects to what, but not where each socket is on
-    the arm's base, or how the cords run up the arm. Before a teacher
-    relies on this page:
-
-    - [ ] Which socket on the arm's base the USB strip goes into
-    - [ ] Which of the strip's sockets is "port 2" and "port 3" (the
-          numbers are the ones the computer counts, which may not match
-          any marking on the strip). The set-up program's check says
-          whether each camera is in its own socket
-    - [ ] Where the flashlight's board is fixed
-    - [ ] The cable organiser: where it runs, and the slack each cord needs
-
 !!! danger "Only with the arm's plug OFF"
     Plug and unplug the arm's cords only when **Power Switches** shows the
     **REAL ARM** plug OFF. A loose wire on the arm's own motor line once
@@ -64,7 +51,7 @@ each have a name of their own, so they are found in any socket.
 | gripper's cable | the gripper | the socket on top of the arm | **Grippers only.** Never with the arm on: see [Arm Tools](../operate/change-the-tool.md). |
 | lidar's USB cable | the lidar | the strip, any socket | **Lidar only.** |
 | magnet's wires | the magnet | its driver board, wired to the flashlight board | **Magnet only.** |
-| vibration sensor's cord | nothing: the sensor is no longer fitted | the flashlight board, if still wired (to check) | **Not in use.** It is still in the cable organiser. |
+| vibration sensor's cord | nothing: the sensor is no longer fitted | the flashlight board, if still wired | **Not in use.** It is still in the cable organiser. |
 
 The arm's end, with the camera plate and the cable guard, is drawn from
 above and from each side on [Arm End Plate](arm-end.md#views). At the

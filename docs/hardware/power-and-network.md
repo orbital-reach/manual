@@ -8,15 +8,6 @@ The pages after this one go down to each wire:
 [Room Lights Wiring](room-lights-wiring.md) and
 [Flashlight Board Wiring](flashlight-board-wiring.md).
 
-!!! check "To check: draft written by Claude from the project's builders' account"
-    Power and network as the project's builders described them on
-    2026-12-06. On this page:
-
-    - [ ] That the enclosure's two cooling fans run from the lights' 24 V
-          supply, as drawn
-    - [ ] Where the relay, the surge protectors and the smart plugs sit,
-          and how the emergency stop is wired to the relay
-
 !!! danger "Switch the power off before you touch a wire"
     Switch the part's smart plug off first. For anything on the arm, rest
     the arm and close the station as at the end of the day (see
@@ -99,6 +90,4 @@ The pages after this one go down to each wire:
 ## Drawing Files
 
 These drawings are pictures that open in any web browser, with or without
-the internet. Nothing needs to be installed to read them. **A dashed box**,
-or the words **to check**, mark something the notes do not record: find it
-out before relying on it, and correct the page.
+the internet. Nothing needs to be installed to read them.

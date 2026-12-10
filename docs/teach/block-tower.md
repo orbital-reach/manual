@@ -34,7 +34,3 @@ Then 8 steps:
 
 - It comes with a path for **Assisted mode**: the arm goes from block to block, and to where each one goes, with the student pushing it along. Good for younger students, or a first try: see [Arm Controls](../operate/control-the-arm.md#assisted-mode).
 - Picking up the same way three times is the point: let the students take turns, one block each.
-
-!!! check "To check: draft written by Claude from the station's missions"
-    - [ ] Fly it once on the station, start to finish
-    - [ ] How long a group usually takes

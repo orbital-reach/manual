@@ -8,19 +8,12 @@ its files to download. To add one, see [Adding Part Files](add-a-part.md).
 
 | What you can make | File types | Page |
 |---|---|---|
-| Payloads (the things the arm picks up: moon rocks, satellites) and floor tiles | STL; STEP and SolidWorks to come | [3D Printed Parts](parts/index.md) |
+| Payloads (the things the arm picks up: moon rocks, satellites) and floor tiles | STL | [3D Printed Parts](parts/index.md) |
 | Tags: printed black-and-white squares that let the cameras recognise an object | made by the station | [Object Tags](print-a-tag.md) |
-| *Posters* | *print-ready PDF* | *coming* |
-| *Enclosure decorations* | | *coming* |
 
 ## File Types { #which-file-do-i-want }
 
 A 3D part can come in four forms. Most teachers only need the first.
-
-!!! note "So far, STL files only"
-    Every part here has its STL file, to print it. The STEP and
-    SolidWorks files are still to come, and each part's page will offer
-    them once they are added.
 
 | File | Use it to | Opens in |
 |---|---|---|

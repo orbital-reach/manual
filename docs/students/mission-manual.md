@@ -8,14 +8,6 @@ Short versions, one for each job: [Startup Checklist](startup-checklist.md),
 [Screens and Missions](screens-and-missions.md) and
 [Flying the Arm](flying-the-arm.md).
 
-!!! check "For grown-ups: a draft, written by Claude from the station's code"
-    Print this page for students once it is checked. Before it is:
-
-    - [ ] Read it with a student, and change any word they trip on
-    - [ ] The control panel's names come from a picture of its top. The
-          knobs' small words (LOOK DOWN, FREE, LOOK FORWARD; DIRECT, HAND,
-          ASSEMBLY) are not confirmed: read them off the panel
-
 ## Pilot Rules
 
 1. **Something wrong? Press STOP.** The arm freezes. On the game

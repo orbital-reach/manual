@@ -31,8 +31,3 @@ Then 6 steps:
 
 - This mission has no scene in the simulation, so on the arm on the screen there is no red block to pick up. Fly it on the real arm, with the gripper on, and a red block and a blue cylinder in the enclosure.
 - In step 3, have students lower slowly and stop as soon as the block is between the fingers.
-
-!!! check "To check: draft written by Claude from the station's missions"
-    - [ ] Fly it once on the station, start to finish
-    - [ ] How long a group usually takes
-    - [ ] Whether the exhibit has a red block and a blue cylinder for it

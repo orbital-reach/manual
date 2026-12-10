@@ -19,13 +19,6 @@ description: "A peanut-shaped near-Earth asteroid about 2 km across. From NASA 3
 | [`Asteroid 4486 Mithra.stl`](Asteroid%204486%20Mithra.stl) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 293 KB |
 <!-- /parts:files -->
 
-## Placement and Use
-
-!!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
-    - [ ] Which missions use it
-
 ## Printing
 
 | | |
@@ -33,11 +26,6 @@ description: "A peanut-shaped near-Earth asteroid about 2 km across. From NASA 3
 | Size | No scale given. The file is very small (about 3.3 x 2.0 x 2.3 in its own units), so scale it up in the slicer. |
 | Material and infill | PLA, 10% infill (recommended) |
 | Colour | Grey |
-
-!!! check "To fill in"
-    - [ ] Layer height, and whether it needs supports
-    - [ ] Its weight, measured on a printed one
-    - [ ] Anything added after printing: a magnet, a steel washer, a tag
 
 ## Station Tag
 

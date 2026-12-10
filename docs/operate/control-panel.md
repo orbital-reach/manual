@@ -4,29 +4,10 @@ Every switch, button, stick, knob, slider, light and display on the
 control panel, and what it does. Each part's name is printed on the
 panel, and this page uses those names. Where the station's screen calls
 the same thing something else, the screen's name is in brackets. In the
-picture each part also has a number or a letter: look it up in the
-[index](#index) below.
+picture each part also has a number or a letter, this manual's own and
+not printed on the panel: look it up in the [index](#index) below.
 
 ![The control panel's top, each part with its number or letter](images/control-panel-labelled.jpg){ .framed }
-
-!!! check "To check: draft written by Claude from the station's code"
-    Taken from the station's software, the panel's notes in the
-    project's `docs/control-panel.md`, and a picture of the panel's top
-    (2026-12-05). Before teachers use this page:
-
-    - [ ] **The numbers and letters in the picture are this manual's**,
-          not printed on the panel. Switches 1-6, buttons 7-14 and lights
-          A-J follow the panel builders' numbering; 15-25 and K-M were
-          added for this page.
-    - [ ] **The knobs' small words are not confirmed.** They were read
-          from a small picture: **LOOK DOWN**, **FREE** and **LOOK
-          FORWARD** on ARM POSITION (17), and **DIRECT**, **HAND** and
-          **ASSEMBLY** on CONTROL MODE (18). Read them off the panel.
-    - [ ] **Which job BIG MOVE (20) and SMALL MOVE (21) do is not
-          decided.** This page gives BIG MOVE, the middle stick of FLIGHT,
-          the screen's Local move, and SMALL MOVE, the right-hand one, its
-          Global move, as the station was set up on 2026-12-05.
-    - [ ] Where the **master switch** sits: it is not in the picture.
 
 ## Panel Basics
 

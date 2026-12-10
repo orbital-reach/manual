@@ -28,8 +28,3 @@ Then 5 steps:
 - It needs sound: check the **Volume** slider is up, and that **Mute the objects' sounds** in Options is unticked. See [Music and Sound](../operate/music-and-sound.md).
 - It comes with a path for **Assisted mode**, from machine to machine: see [Arm Controls](../operate/control-the-arm.md#assisted-mode).
 - Have the group listen quietly before step 2.
-
-!!! check "To check: draft written by Claude from the station's missions"
-    - [ ] Fly it once on the station, start to finish
-    - [ ] How long a group usually takes
-    - [ ] That the machines' sounds play on the station computer's speakers, faint at first and louder as the arm comes near

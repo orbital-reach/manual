@@ -28,7 +28,3 @@ Then 4 steps:
 
 - The walls are there only while **Invisible walls** is lit in CONTROLS. It is on when the station opens: leave it on.
 - Before step 1, ask the students to guess how far the arm can reach.
-
-!!! check "To check: draft written by Claude from the station's missions"
-    - [ ] Fly it once on the station, start to finish
-    - [ ] How long a group usually takes

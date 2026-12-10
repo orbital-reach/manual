@@ -195,8 +195,6 @@ shows how, step by step.
 !!! warning "Title"        yellow: be careful
 !!! danger "Title"         red: can hurt someone or break something
 !!! tip "Title"            green: a helpful hint
-!!! photo "Photo needed"   a picture still has to go here
-!!! check "To check"       something a person must confirm
 ```
 
 The box's text goes on the lines under it, indented by 4 spaces.

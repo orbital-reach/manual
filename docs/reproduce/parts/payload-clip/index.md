@@ -20,13 +20,6 @@ What hangs payloads from the ceiling: it snaps onto the metal grate with no tool
 | [`payload clip v3.225-225.STL`](payload%20clip%20v3.225-225.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 23 KB |
 <!-- /parts:files -->
 
-## Placement and Use
-
-!!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
-    - [ ] Which missions use it
-
 ## Printing
 
 | | |
@@ -34,11 +27,6 @@ What hangs payloads from the ceiling: it snaps onto the metal grate with no tool
 | Size | About 20 x 9 x 4 mm, with a 6 mm hole through the middle for the fishing line clip. |
 | Material and infill | PLA, 50% infill (recommended) |
 | Colour | Black |
-
-!!! check "To fill in"
-    - [ ] Layer height, and whether it needs supports
-    - [ ] Its weight, measured on a printed one
-    - [ ] Anything added after printing: a magnet, a steel washer, a tag
 
 ## Station Tag
 

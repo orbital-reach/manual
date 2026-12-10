@@ -9,11 +9,6 @@ the station chooses the lighting is on [Room Lighting](../operate/room-lighting.
 There are six strips. **Strip 3 is on the enclosure's floor**; the other
 five, Strips 1, 2, 4, 5 and 6, are on its ceiling.
 
-!!! check "To check: draft written by Claude from the engineering notes"
-    - [ ] The order of each output's four terminals as printed on our
-          decoders. The close-up follows the decoder maker's drawing,
-          whose print is too small to read the order from
-
 !!! danger "Switch the lights' plug off first"
     Switch smart plug 3, **ROOM LIGHTS**, off before touching a wire: see
     [Power Switches Icon](../maintain/power-switches.md). It powers the

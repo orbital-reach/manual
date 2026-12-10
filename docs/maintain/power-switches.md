@@ -43,6 +43,3 @@ station is open, use its own buttons instead: Power Switches says so.
 | *Power Switches is already open.* | It is open in another window: find that one. |
 | *chip-tool is not installed on this machine...* or *This machine has no plugs to switch.* | This computer cannot switch the plugs. Call whoever looks after the station. |
 | *Parts of the station are still running without its window...* | The station did not close properly, and those parts are not told what you switch. Call whoever looks after the station. |
-
-!!! check "To check: steps drafted by Claude from the Power Switches code"
-    - [ ] Add a screenshot of the window

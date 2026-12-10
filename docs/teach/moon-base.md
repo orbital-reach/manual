@@ -28,7 +28,3 @@ Then 7 steps:
 ## Teaching Tips
 
 - Before they start, ask the students which part has to go first, and why.
-
-!!! check "To check: draft written by Claude from the station's missions"
-    - [ ] Fly it once on the station, start to finish
-    - [ ] How long a group usually takes

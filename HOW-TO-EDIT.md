@@ -95,9 +95,9 @@ arm_manual/
     │   └── images/            that section's pictures
     ├── fix/
     ├── teach/
-    ├── stylesheets/extra.css  the manual's own looks: the photo and check
-    │                          boxes, the frame around pictures, and the
-    │                          sections' arrows and numbers
+    ├── stylesheets/extra.css  the manual's own looks: the frame around
+    │                          pictures, and the sections' arrows and
+    │                          numbers
     └── javascripts/sections.js  numbers each page's sections and makes
                                them fold (section 3)
 ```
@@ -246,23 +246,18 @@ section starts open, and printing a page prints all of it.
 
 !!! danger "Danger"
     This can hurt someone or break something.
-
-!!! photo "Photo needed: the station's desktop"
-    A spot where a picture still has to go.
-
-!!! check "To check"
-    - [ ] Something a person must confirm
 ```
 
 **You get:**
 
-![Six boxes: note, tip, warning, danger, photo needed, to check](how-to-edit/boxes.png)
+![Four boxes: note, tip, warning, danger](how-to-edit/boxes.png)
 
 - The words in quotes are the box's title. Write whatever fits.
 - **Everything inside the box is pushed in by 4 spaces.** A line that is
   not pushed in falls out under the box, and the box is left empty.
-- **photo** and **check** are this manual's own. Use them while a page is
-  unfinished, and take them out once it is done.
+- **No box, or line, for what is still to do**: nothing "to check", "to
+  fill in" or "still to come" on a page. A page says what is known; keep
+  the list of what is not somewhere else.
 - Other types that work: `info`, `example`, `question`, `success`,
   `failure`.
 
@@ -502,15 +497,8 @@ TurboWarp's pictures need TurboWarp and one more word: the top of
 
 ### A picture you don't have yet
 
-Leave a **photo** box where it goes (section 5), saying what the picture
-must show:
-
-```markdown
-!!! photo "Photo needed: the arm's smart plug, with its light on"
-    Take it from the front, so the light shows.
-```
-
-Replace the box with the picture once you have it.
+Leave it out, and say it in words instead. Add the picture once you have
+it.
 
 ---
 

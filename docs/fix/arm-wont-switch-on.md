@@ -4,9 +4,6 @@ The arm's power cord is plugged into a **smart plug**: a plug the station
 switches on and off over the network. The arm has its own small computer
 inside it, which takes about two minutes to start.
 
-!!! check "To check"
-    - [ ] Where the arm's smart plug is, and what its light shows
-
 ## Power Messages
 
 These show in the CONTROLS line (open CONTROLS with **▲** to see it), and as

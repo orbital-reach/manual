@@ -19,13 +19,6 @@ The piece that mates with the [double wall peg](../double-wall-peg/index.md): it
 | [`female wall mount.STL`](female%20wall%20mount.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 4 KB |
 <!-- /parts:files -->
 
-## Placement and Use
-
-!!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
-    - [ ] Which missions use it
-
 ## Printing
 
 | | |
@@ -33,11 +26,6 @@ The piece that mates with the [double wall peg](../double-wall-peg/index.md): it
 | Size | About 70 x 19 x 11 mm. |
 | Material and infill | PLA, 50% infill (recommended) |
 | Colour | Black |
-
-!!! check "To fill in"
-    - [ ] Layer height, and whether it needs supports
-    - [ ] Its weight, measured on a printed one
-    - [ ] Anything added after printing: a magnet, a steel washer, a tag
 
 ## Station Tag
 

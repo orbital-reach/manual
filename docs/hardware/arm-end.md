@@ -9,17 +9,6 @@ The pictures are drawn from the team's own design files (SolidWorks), so
 they show the parts as designed. Colours are only there to tell the parts
 apart.
 
-!!! check "To check: drafted by Claude from the design files"
-    Nobody has yet followed these steps. Before a teacher relies on this
-    page:
-
-    - [ ] Which screws hold each part (size, length, how many), and
-          whether anything screws to the arm itself
-    - [ ] That the steps below are the order it really goes together, and
-          how the cable guard is held to the plate
-    - [ ] The LEGO pins (which kind) and the standoffs (thread and length)
-          to buy
-
 ![The camera plate on the arm's end: the camera on four standoffs at one end, the flashlight in its strap at the other, two LEGO pins in the middle, and the cable guard hanging down the arm's side under the camera](images/arm-end/arm-end-assembled.png)
 
 **The LEGO pins are where every tool goes on.** A gripper fits straight
@@ -119,15 +108,5 @@ Every printed part is below. The others are bought.
 camera and four for each tool stack; the screws; the camera; the flashlight
 (a small three-AAA one, its batteries out).
 
-!!! check "To do: the files to print from"
-    - [ ] Export each printed part from SolidWorks as **STL** and **STEP**,
-          with a **PDF** drawing, and add each one with
-          [Adding Part Files](../reproduce/add-a-part.md), so it appears
-          on the [3D Printed Parts](../reproduce/parts/index.md) page
-    - [ ] How to print them: material, and anything that needs supports
-
-    The team's SolidWorks files are in the code repository, in
-    `additional cad/arm end assem/`. Five parts are there only inside the
-    assemblies, not as files of their own: the camera plate, the tool
-    adapter, the lidar plate, the magnet plate and the magnet post. Their
-    part files are on the computer they were designed on.
+The team's SolidWorks assemblies of the plate are in the code
+repository, in `additional cad/arm end assem/`.

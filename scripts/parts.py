@@ -121,28 +121,18 @@ description: {description}
 {files_start}
 {files_end}
 
-## Placement and Use
-
-!!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the
-          ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or
-          magnet
-    - [ ] Which missions use it
-
-## Printing
-
-!!! check "To fill in"
-    - [ ] Material and colour
-    - [ ] Layer height, infill, and whether it needs supports
-    - [ ] Its size and weight, measured on a printed one
-    - [ ] Anything added after printing: a magnet, a steel washer, a tag
+<!-- Add these two sections here, each with what is known. This note does
+not show on the website: delete it once the page is done.
+## Placement and Use: where it goes in the enclosure (on the floor,
+hanging from the ceiling rack, or on a wall), which tool picks it up
+(flexible gripper, adaptive gripper, or magnet), and which missions use it.
+## Printing: material and colour; layer height, infill, and whether it
+needs supports; its size and weight, measured on a printed one; anything
+added after printing (a magnet, a steel washer, a tag). -->
 '''
 
-ABOUT_TO_FILL = '''!!! check "To fill in"
-    - [ ] What it is, in a sentence or two, with a photo of a printed one.
-          Put the same sentence in `description` at the top of this file,
-          for the Parts list.'''
+ABOUT_TO_FILL = '''<!-- What it is, in a sentence or two, here. Put the same sentence in
+`description` at the top of this file, for the Parts list. -->'''
 
 
 class Stop(Exception):

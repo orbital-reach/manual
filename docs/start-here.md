@@ -39,9 +39,6 @@ manual.
 - **The emergency stop** on the enclosure cuts the power to everything in
   the box, the arm included.
 
-!!! check "To check"
-    - [ ] Where the emergency stop is, and what it looks like
-
 ## Exhibit Equipment
 
 ### The Enclosure

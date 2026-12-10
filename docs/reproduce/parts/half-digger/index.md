@@ -19,13 +19,6 @@ One half of the clamshell digger: two curved scoop halves close together to pick
 | [`half digger 3.0.STL`](half%20digger%203.0.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 33 KB |
 <!-- /parts:files -->
 
-## Placement and Use
-
-!!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
-    - [ ] Which missions use it
-
 ## Printing
 
 | | |
@@ -37,11 +30,6 @@ One half of the clamshell digger: two curved scoop halves close together to pick
 **Print it twice**: the digger is two identical halves.
 
 It carries up to 100 g.
-
-!!! check "To fill in"
-    - [ ] Layer height, and whether it needs supports
-    - [ ] Its weight, measured on a printed one
-    - [ ] Anything added after printing: a magnet, a steel washer, a tag
 
 ## Station Tag
 

@@ -19,13 +19,6 @@ Hangs on the wall as a starting or ending place for payloads. Several side by si
 | [`wall platform v2.STL`](wall%20platform%20v2.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 5 KB |
 <!-- /parts:files -->
 
-## Placement and Use
-
-!!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
-    - [ ] Which missions use it
-
 ## Printing
 
 | | |
@@ -33,11 +26,6 @@ Hangs on the wall as a starting or ending place for payloads. Several side by si
 | Size | About 100 x 94 x 19 mm. In the picture: the top, and the back edge that goes against the wall. |
 | Material and infill | PLA, 10% infill (recommended) |
 | Colour | Any |
-
-!!! check "To fill in"
-    - [ ] Layer height, and whether it needs supports
-    - [ ] Its weight, measured on a printed one
-    - [ ] Anything added after printing: a magnet, a steel washer, a tag
 
 ## Station Tag
 

@@ -7,20 +7,6 @@ which gives it its power and carries the station's messages to it through
 the arm's own computer. So it is on only while the arm's plug
 (**REAL ARM**) is on. See [Arm Cords](arm-cords.md).
 
-!!! check "To check: draft written by Claude from the engineering notes"
-    - [ ] Where the board is fixed
-    - [ ] Whether the old vibration sensor's cord, still in the arm's
-          cable bundle, is still wired to the board's **D34**, **VIN** and
-          **GND**
-    - [ ] Where the buck converter, the L298N and the magnet's power
-          supply are
-    - [ ] What the buck converter is set to, measured at the L298N's
-          **+12V** terminal and at the magnet's own two wires
-    - [ ] Whether the L298N's **+5V** terminal is wired to anything
-    - [ ] Whether the door switch's wire has the 10 kΩ resistor and the
-          100 nF capacitor that were suggested for a long wire, and how
-          long the wire is
-
 !!! danger "Switch the arm's plug off first"
     Rest the arm and close the station as at the end of the day (see
     [Daily Shutdown](../operate/end-the-day.md)): that lowers the arm and

@@ -27,7 +27,3 @@ Then 6 steps:
 ## Teaching Tips
 
 - The crates can go in any order: ask the students which they would unload first, and why.
-
-!!! check "To check: draft written by Claude from the station's missions"
-    - [ ] Fly it once on the station, start to finish
-    - [ ] How long a group usually takes

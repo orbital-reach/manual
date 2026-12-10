@@ -19,13 +19,6 @@ Kleopatra is a large metal-rich (M-type) asteroid about 120 km across, shaped li
 | [`AsteroidKleopatra_x2.STL`](AsteroidKleopatra_x2.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 200 KB |
 <!-- /parts:files -->
 
-## Placement and Use
-
-!!! check "To fill in"
-    - [ ] Where it goes in the enclosure: on the floor, hanging from the ceiling rack, or on a wall
-    - [ ] Which tool picks it up: flexible gripper, adaptive gripper, or magnet
-    - [ ] Which missions use it
-
 ## Printing
 
 | | |
@@ -33,11 +26,6 @@ Kleopatra is a large metal-rich (M-type) asteroid about 120 km across, shaped li
 | Size | No scale given. The file measures about 97 x 37 x 42 in its own units (likely mm). |
 | Material and infill | PLA, 10% infill (recommended) |
 | Colour | Grey |
-
-!!! check "To fill in"
-    - [ ] Layer height, and whether it needs supports
-    - [ ] Its weight, measured on a printed one
-    - [ ] Anything added after printing: a magnet, a steel washer, a tag
 
 ## Station Tag
 

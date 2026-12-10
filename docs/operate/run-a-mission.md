@@ -87,8 +87,3 @@ The list is in the menu's own order, checked against the station's code
 on 2026-12-08: every item is always shown. An item with a small switch
 beside it turns something on or off; one ending in **...** opens a
 window.
-
-!!! check "To check"
-    - [ ] Retake the picture: it was drawn on 2026-11-22, and does not
-          show **Open the teachers' manual...** (added 2026-12-01) or
-          **Don't stop the arm when the door is open**
