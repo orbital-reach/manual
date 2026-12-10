@@ -36,15 +36,17 @@ The panel's card has moved to a new board before, and worked as it was.
 | The 40-pin header | the panel's wires, through the red breakout board | the panel's boards: [Raspberry Pi Pins](../hardware/control-panel-wiring.md#raspberry-pi-pins) lists every pin |
 
 !!! danger "Wires only with the power off"
-    Move the panel's wires and the card only with the panel switched off
-    at its master switch.
+    Move the panel's wires and the card only with the power off: switch 1
+    at OFF, the panel dark, and surge protector A switched off, as in
+    [Powering Down](#powering-down).
 
 ## Powering Down
 
 1. Press **SHUT DOWN** and follow [Daily Shutdown](../operate/end-the-day.md).
 2. Turn **switch 1** off, and wait for the panel to go dark.
-3. Turn the panel's **master switch**, on its side, off
-   ([Power and Master Switches](../operate/control-panel.md#power)).
+3. Switch **surge protector A** off, under the control station. It
+   powers both of the panel's supplies, and the station computer through
+   surge protector B ([Switch 1 and Panel Power](../operate/control-panel.md#power)).
 
 ## Removing the Old Panel Computer
 
@@ -64,7 +66,7 @@ The panel's card has moved to a new board before, and worked as it was.
 2. Put the new board where the old one was. Put the wires back on the
    same pins, from the photo ([Raspberry Pi Pins](../hardware/control-panel-wiring.md#raspberry-pi-pins)
    lists each), then its network cable and its power cable.
-3. Close the panel, turn its master switch on, and turn switch 1 on.
+3. Close the panel, switch surge protector A on, and turn switch 1 on.
 4. Run the [Check-Only Run](#check-only-run) on the station computer. It
    should end **READY**.
 
@@ -93,7 +95,7 @@ and a card reader, and the panel computer's password (see
 
     Leave the wireless network empty: the panel has no Wi-Fi to use.
 4. Write the card, put it into the panel's computer, close the panel,
-   and turn the master switch and switch 1 on. Give it two minutes.
+   switch surge protector A on, and turn switch 1 on. Give it two minutes.
 5. Run the [Set-Up Program](#run-the-set-up-program) on the station
    computer.
 
@@ -149,11 +151,11 @@ readings reach the station computer.
 |---|---|
 | *The station is still open* | Close it with **SHUT DOWN**, then run the program again. |
 | *This computer's port for the control panel is not set up* | Run the station computer's set-up program first: [Station Computer Replacement](replace-the-station-computer.md#run-the-set-up-program). |
-| *The control panel's computer was not found* | Check: the panel's master switch and switch 1 are on; its network cable goes into the station computer's own network socket; it has had two minutes; a new card was written with SSH on (above). Then run the program again. |
+| *The control panel's computer was not found* | Check: switch 1 is on, and the panel's two supplies are plugged into surge protector A; its network cable goes into the station computer's own network socket; it has had two minutes; a new card was written with SSH on (above). Then run the program again. |
 | *The password did not work three times* | Find the right password, then run the program again. |
 | *... not a Raspberry Pi* | Use a Raspberry Pi 3 Model B+. |
 | *Its system lacks Python's GPIO or I2C module* | The card's system is missing two parts the panel needs. Call for help: it needs the internet once. |
-| *It did not come back at 192.168.0.73* | Turn the panel's master switch off and on, wait two minutes, and run the program again. |
+| *It did not come back at 192.168.0.73* | Unplug both of the panel's supplies from surge protector A, wait ten seconds, plug them back in, wait two minutes, and run the program again. |
 | *The panel program answers on port 9200, but sends no readings*, or *does not answer* | Run the program again, and answer **y** to the restart. If it says so again, call for help. |
 
 ### Check-Only Run { #check-only-run }
@@ -171,7 +173,7 @@ It asks for the panel computer's password once.
 
 1. Turn **switch 1** off: the station computer switches off, and the panel
    goes dark. Turn it on: the station computer starts, and the screens
-   show **STANDBY** ([Power and Master Switches](../operate/control-panel.md#power)).
+   show **STANDBY** ([Switch 1 and Panel Power](../operate/control-panel.md#power)).
 2. Turn **switch 2** on: the station opens.
 3. Try a stick, a button and a slider on the arm on the screen.
 

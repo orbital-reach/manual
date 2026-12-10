@@ -85,5 +85,5 @@ controls and steer it back the way it came.
 | Is the mode list showing **Going home** or **Parking**? | The arm is moving by itself: wait for it to finish |
 | In **Assisted mode**, does **Going to** in CONTROLS say **No steps yet**? | The arm has nothing to move to. Give it a step first: right-click the thing in a camera view and choose **Go to**, or pick it at the bottom of **PATH** and press **ADD**. See [Assisted Mode](../operate/control-the-arm.md#assisted-mode) |
 | Is the arm floppy? | See [Floppy Arm](arm-is-floppy.md) |
-| Does one control on the control panel do nothing? | Try the same control on the screen: see [Unresponsive Panel Parts](../operate/control-panel.md#unresponsive-parts) |
+| Does one control on the control panel do nothing? | Try the same control on the screen: see [Unresponsive Panel Parts](control-panel.md#unresponsive-parts) |
 | Still nothing | [Station Restart](../maintain/restart-the-station.md) |

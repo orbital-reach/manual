@@ -23,8 +23,8 @@ The station computer is switched off at the end of each day (see
 [Daily Shutdown](end-the-day.md#switching-the-computer-off)). The control
 panel switches it back on.
 
-1. **Turn switch 1 (OFF / ON) on.** It is at the top left of the control
-   panel. The station computer starts, and logs in by itself: there is no
+1. **Turn switch 1 (OFF / ON) on.** It is the key at the top left of the
+   control panel: turn it toward the green dot. The station computer starts, and logs in by itself: there is no
    password to type. Once it is up, its screens show a loading screen that
    says **STANDBY** (*Waiting for program start*).
 2. **Turn switch 2 (MONITORS) on.** It is in the **SYSTEMS** region, on

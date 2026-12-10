@@ -17,8 +17,8 @@ order before the list below:
 1. **The power at the control station:** surge protectors **A** and
    **B**, under the students' desk, are plugged in and switched on
    ([Control Station](../hardware/power-and-network.md#control-station)).
-2. **The control panel's master switch**, on the side of the panel, is
-   on.
+2. **Switch 1 on the control panel**, the key at its top left, is at ON,
+   toward the green dot: see [Switch 1, the Key](control-panel.md#switch-1).
 3. **The emergency stop** on the enclosure is released. Pressed, it cuts
    the arm, the camera computer, the room lights and the enclosure's
    network, but not the station computer.
@@ -74,7 +74,9 @@ order before the list below:
 | What you see | Page |
 |---|---|
 | The game controller does nothing | [Game Controller](../operate/control-the-arm.md#the-game-controller): press the Logitech button in its middle |
-| One switch, button, stick or slider on the control panel does nothing | [Unresponsive Panel Parts](../operate/control-panel.md#unresponsive-parts) |
+| The control panel is dark, its displays show `----`, or the MISSION LOG says **CONTROL PANEL DISCONNECTED** | [Control Panel Problems](control-panel.md#what-the-panel-shows) |
+| The control panel's lights stay dark, but its controls work | [Panel Lights Dark](control-panel.md#lights-dark) |
+| One switch, button, stick or slider on the control panel does nothing | [Unresponsive Panel Parts](control-panel.md#unresponsive-parts) |
 | **BLOCK CODE** opens nothing | [Block Coding](../operate/block-coding.md#messages) |
 
 ### Sound, Lights, Lidar and Simulation

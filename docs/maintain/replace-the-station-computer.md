@@ -290,7 +290,7 @@ Two WARN lines to act on:
 
 | It says | Do this |
 |---|---|
-| *The control panel's computer did not answer* | Check the control panel is switched on (its master switch, on the side of the panel), and its cable is in the station computer's own network socket. Then run the program again. |
+| *The control panel's computer did not answer* | Check the control panel is switched on (switch 1 at ON, and the panel not dark: see [Control Panel Problems](../fix/control-panel.md)), and its cable is in the station computer's own network socket. Then run the program again. |
 | *The camera computer did not take this computer's login* (or *The arm*) | If this computer was not restored from the kit: [Camera Computer Replacement](replace-the-camera-computer.md#run-the-set-up-program) or [Arm Replacement](replace-the-arm.md#run-the-set-up-program), set-up program. |
 
 ### Check-Only Run { #check-only-run }
@@ -306,7 +306,7 @@ This only looks, and works while the station is open. Press
 
 1. Turn **switch 1** off, and wait for the station computer to switch off.
    Turn it on again: the station computer should start, and the screens
-   show **STANDBY** ([Power and Master Switches](../operate/control-panel.md#power)).
+   show **STANDBY** ([Switch 1 and Panel Power](../operate/control-panel.md#power)).
 2. Open the station as every day ([Daily Startup](../operate/start-the-day.md)).
 3. Look at the cameras window: the cameras show pictures.
 4. Press **SWITCH TO REAL ARM**, and try a short drive, as in

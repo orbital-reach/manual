@@ -54,7 +54,7 @@ SYSTEMS, and HELP (14) at the top right, outside the regions.
 
 | | Printed name | What it is | Region |
 |---|---|---|---|
-| 1 | OFF / ON | switch 1, the power switch | [Power](#power) |
+| 1 | OFF / ON | switch 1, the power key | [Power](#power) |
 | 2 | MONITORS | switch 2: the station program and its screens | [SYSTEMS](#systems) |
 | 3 | CAMERA | switch 3: the camera pictures (CAMERA FEED) | [SYSTEMS](#systems) |
 | 4 | LIGHTS | switch 4: the room's lights | [SYSTEMS](#systems) |
@@ -89,9 +89,11 @@ SYSTEMS, and HELP (14) at the top right, outside the regions.
 | L | PERIOD IN MISSION | display: the mission's time | [MISSION](#mission) |
 | M | SPEED | display: the gripper's speed | [MISSION](#mission) |
 
-## Power and Master Switches { #power }
+## Switch 1 and Panel Power { #power }
 
-**Switch 1**, printed **OFF / ON**, at the top left of the panel.
+**Switch 1**, printed **OFF / ON**, at the top left of the panel, is a
+key switch. Turn the key toward the **green dot** for ON, and toward the
+**red dot** for OFF.
 
 - **On:** wakes the station computer. The screens come on and show a
   loading screen that says **STANDBY**: the station computer is up, and
@@ -100,9 +102,13 @@ SYSTEMS, and HELP (14) at the top right, outside the regions.
   off, and powers the station computer down. Light A blinks while it
   goes. The panel goes dark last.
 
-**The master switch**, on the side of the panel, powers the panel itself.
-Turn switch 1 off first, wait for the panel to go dark, and only then
-turn the master switch off.
+**The panel has no power switch of its own** besides switch 1. Its two
+supplies, a 5 V one for its computer and a 12 V one for its lights, plug
+into **surge protector A** under the control station, which also powers
+the station computer through surge protector B. Switching A off cuts
+them all. Turn switch 1 off first, wait for the panel to go dark, and
+only then switch surge protector A off, as in
+[Power Off at the Wall](end-the-day.md#power-off-at-the-wall).
 
 !!! warning "Rest the real arm before switching off"
     Turning switch 1 or switch 2 (MONITORS) off switches the real arm off
@@ -309,22 +315,7 @@ Turn INPUT back **on** to fly the arm again. Hold no stick while turning
 it: a stick already held does nothing until it is let go. If HELP (14)
 is still lit, the arm stays frozen: press it to let the arm move.
 
-## Unresponsive Parts { #unresponsive-parts }
+## Panel Problems { #unresponsive-parts }
 
-When one switch, button, stick or slider on the panel does nothing:
-
-1. **Check the mode.** A button that stays dark when pressed does nothing
-   in that mode (see [Panel Basics](#panel-basics)). With switch 6, INPUT,
-   off, the panel works the screen, not the arm.
-2. **Check that THE SCREEN IS IN CHARGE is not ticked**: see
-   [SYSTEMS](#systems).
-3. **Try the same thing on the screen**, or on the game controller. This
-   page gives the screen's name for each part, in brackets.
-
-If it works on the screen but not from the panel, the panel's part or its
-wiring may be faulty. Carry on with the screen or the game controller, and
-tell whoever looks after the station which part it is, by its number on
-this page.
-
-Which pin each part is on, and the programs that check them all:
-[Control Panel Wiring](../hardware/control-panel-wiring.md).
+When one part of the panel does nothing, or its lights or the whole panel
+stay dark: see [Control Panel Problems](../fix/control-panel.md).

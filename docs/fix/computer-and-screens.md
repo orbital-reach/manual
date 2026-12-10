@@ -18,9 +18,9 @@ dark.
    monitors and the speaker are on B; the control panel is on A. Check
    that each is plugged in and switched on. See
    [Control Station](../hardware/power-and-network.md#control-station).
-2. **Check the control panel's master switch**, on the side of the
-   panel. Without it the panel has no power, and switch 1 cannot wake the
-   computer.
+2. **Check the control panel is working.** If it stays dark with switch
+   1 at ON, it cannot start the computer: see
+   [Whole Panel Dark](control-panel.md#panel-dark).
 3. **Turn switch 1 off and on again.** Wait for the panel to go dark
    before turning it back on.
 4. **Press the station computer's own power button.** It starts, and

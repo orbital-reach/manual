@@ -95,7 +95,7 @@ station: see [Station Restart](../maintain/restart-the-station.md).
 | **GAME CONTROLLER ON** / **OFF** | the Logitech button in its middle was pressed | press it again to switch |
 | **GAME CONTROLLER DISCONNECTED** | the station stopped hearing it | check its cable, then press the Logitech button |
 | **CONTROL PANEL ON** / **OFF** | its switch was moved | move it back to switch |
-| **CONTROL PANEL DISCONNECTED** | the station stopped hearing it | check the panel is switched on and its cable is in |
+| **CONTROL PANEL DISCONNECTED** | the station stopped hearing it | check the panel is switched on and its cable is in: see [Control Panel Problems](control-panel.md#what-the-panel-shows) |
 
 ## Flashlight, Door and Mission Progress
 
