@@ -5,7 +5,7 @@ switches on and off over the network. The arm has its own small computer
 inside it, which takes about two minutes to start.
 
 !!! check "To check"
-    - [ ] Where the arm's smart plug is, and what its light shows (photo)
+    - [ ] Where the arm's smart plug is, and what its light shows
 
 ## Power Messages
 

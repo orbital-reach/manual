@@ -26,7 +26,6 @@ letters.
           30 kΩ or 68 kΩ
     - [ ] The ROTATE knob (19): which of its CLK and DT pins is on IR1.B,
           and whether its push switch (SW) is wired
-    - [ ] Photos of both boards in the panel, with the cables labelled
 
 !!! danger "Unplug the panel first"
     Unplug the panel's 12 V power cable and its computer's power before

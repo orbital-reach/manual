@@ -2,9 +2,6 @@
 
 About **5 minutes**, most of it waiting. Do this before the students arrive.
 
-!!! check "To do"
-    - [ ] Replace each "Photo needed" box with a picture.
-
 ## Power On at the Wall { #power-on-at-the-wall }
 
 Only if the power was switched off at the wall the evening before (see
@@ -46,8 +43,7 @@ If the control panel is not working:
    logs in by itself. With switch 1 off, it shows its plain desktop.
 2. Double-click **Arm Station** on the desktop.
 
-!!! photo "Photo needed: the desktop, with the Arm Station icon circled"
-    Take a screenshot of the station computer's desktop, and circle the icon.
+![A drawing of the station computer's desktop with three icons: Arm Station, circled, a blue robot arm with a gold star; Power Switches, a red power symbol; and Manual, the Orbital Reach logo](images/desktop-icons.svg)
 
 ### The Station's Windows
 

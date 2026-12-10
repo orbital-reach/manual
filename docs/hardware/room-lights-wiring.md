@@ -13,8 +13,6 @@ five, Strips 1, 2, 4, 5 and 6, are on its ceiling.
     - [ ] The order of each output's four terminals as printed on our
           decoders. The close-up follows the decoder maker's drawing,
           whose print is too small to read the order from
-    - [ ] Photos: the lights board and the MAX485 with their wires, the
-          RJ45 breakout, and each decoder's switches and terminals
 
 !!! danger "Switch the lights' plug off first"
     Switch smart plug 3, **ROOM LIGHTS**, off before touching a wire: see

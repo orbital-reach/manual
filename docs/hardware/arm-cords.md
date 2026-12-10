@@ -8,14 +8,13 @@ What plugs into the arm, and where. Use it when the arm is replaced
     the arm's base, or how the cords run up the arm. Before a teacher
     relies on this page:
 
-    - [ ] The photos below
     - [ ] Which socket on the arm's base the USB strip goes into
     - [ ] Which of the strip's sockets is "port 2" and "port 3" (the
           numbers are the ones the computer counts, which may not match
           any marking on the strip). The set-up program's check says
           whether each camera is in its own socket
     - [ ] Where the flashlight's board is fixed
-    - [ ] A photo of the cable organiser, with the slack each cord needs
+    - [ ] The cable organiser: where it runs, and the slack each cord needs
 
 !!! danger "Only with the arm's plug OFF"
     Plug and unplug the arm's cords only when **Power Switches** shows the
@@ -43,10 +42,12 @@ All of this is in the lower chamber, under the floor.
 | overhead camera | the strip's **port 3** | | **Only its own socket**, or it shows STANDBY. |
 | lidar | the strip, any socket | | Only while the lidar is the tool on the arm. |
 
-!!! photo "Photos needed"
-    - The arm's base, each side with sockets, with every cord plugged in
-    - The USB strip, with each socket's cord, and which is port 2 and 3
-    - The arm's power button, pushed in
+**Finding each socket.** Each cord fits only its own kind of socket: the
+network cable's plug is square and clicks into the network socket, a USB
+plug is flat, and the power adapter's plug fits only the power socket.
+The strip's sockets carry no numbers to match **port 2** and **port 3**:
+put the cameras back where they were, and the [Device Check](#device-check)
+says whether each camera is in its own socket, and if not, where it is.
 
 **Why the cameras are fussy.** The station finds each camera by the socket
 it is plugged into: several of the project's cameras report the same serial
@@ -65,11 +66,11 @@ each have a name of their own, so they are found in any socket.
 | magnet's wires | the magnet | its driver board, wired to the flashlight board | **Magnet only.** |
 | vibration sensor's cord | nothing: the sensor is no longer fitted | the flashlight board, if still wired (to check) | **Not in use.** It is still in the cable organiser. |
 
-!!! photo "Photos needed"
-    - The arm's end from above and from each side, with the camera's cable
-      in the cable guard
-    - The socket on top of the arm, with a gripper's cable in it
-    - The flashlight board, with every wire on it labelled
+The arm's end, with the camera plate and the cable guard, is drawn from
+above and from each side on [Arm End Plate](arm-end.md#views). At the
+socket on top of the arm, a gripper's plug sits flat, with no gap:
+
+![Three drawings of a small plug on a board: pushed fully in, with no gap and no metal showing; not fully in, with a gap and metal showing in it; and with one wire backed out, sitting higher than the rest](images/plug-seated.svg)
 
 Which pin each wire goes to on the flashlight board is on
 [Flashlight Board Wiring](flashlight-board-wiring.md). The door switch is wired to the same

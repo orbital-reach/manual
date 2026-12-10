@@ -32,8 +32,12 @@ there stops the whole arm from answering.
 3. **With the power off, check the gripper's cable.** Push every wire fully
    into its socket, at both ends.
 
-    !!! photo "Photo needed: the gripper's cable and its plug, close up"
-        Show where it plugs in, and what a fully seated plug looks like.
+    The gripper's cable runs from the gripper to the socket on top of the
+    arm. At each end, a plug pushed fully in sits flat on its socket, with
+    no gap and no metal showing, and each of its wires sits as deep in the
+    plug as the others.
+
+    ![Three drawings of a small plug on a board: pushed fully in, with no gap and no metal showing; not fully in, with a gap and metal showing in it; and with one wire backed out, sitting higher than the rest](../hardware/images/plug-seated.svg)
 
     !!! danger "Only with the power off"
         Never plug or unplug the gripper's cable while the arm is on.

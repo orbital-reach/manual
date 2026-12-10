@@ -27,8 +27,7 @@ The panel's card has moved to a new board before, and worked as it was.
 
 ## Panel Computer Connections
 
-!!! photo "Photo needed: the panel's computer inside the panel, with its cables"
-    So the network cable, the power cable and the wires on its pins show.
+![The panel's computer, a Raspberry Pi 3 Model B+, from above: the 40-pin header along one long edge, with the panel's wires to the red breakout board; the network socket at one end, to the station computer's own socket, not the router; four USB sockets above it; micro-USB power on the other long edge, from surge protector A; and the card in a slot underneath, at the other end](images/panel-computer.svg)
 
 | Socket on the panel's computer | Cord | Other end |
 |---|---|---|

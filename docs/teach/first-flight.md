@@ -59,5 +59,3 @@ Manual mode's: see [Arm Controls](../operate/control-the-arm.md).
           points it at the floor, that is down, not away from you
     - [ ] The game controller and control panel for each move
     - [ ] How long a student usually takes
-    - [ ] A photo of a student flying it (with permission), or of the
-          screen during step 1

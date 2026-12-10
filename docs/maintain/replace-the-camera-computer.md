@@ -31,14 +31,13 @@ computer, the card has failed too: make a new card for the new board.
 
 ## Camera Computer Connections
 
-!!! photo "Photo needed: the camera computer, with each cord labelled"
-    From above, so every socket shows.
+![The camera computer, a Raspberry Pi 4 Model B, from above: the network socket at one end, to the router; four USB sockets below it, the cameras' hub in one of them, always the same one; USB-C power on the long edge, from Plug 1; two micro-HDMI sockets beside it, for a screen; and the card in a slot underneath, at the other end](images/camera-computer.svg)
 
 | Socket on the camera computer | Cord | Other end |
 |---|---|---|
 | USB-C, the small power socket | its power supply | **Plug 1, CAMERAS** ([Power and Smart Plugs](../hardware/index.md#power-and-smart-plugs)) |
 | The network socket, the large one | a network cable | the router |
-| One USB socket (the photo shows which) | the USB cable from the **cameras' hub** | the hub. Its own power supply is on Plug 1 too, and the four cameras plug into the hub |
+| One USB socket, always the same one: mark it before you unplug it | the USB cable from the **cameras' hub** | the hub. Its own power supply is on Plug 1 too, and the four cameras plug into the hub |
 | The other USB sockets | nothing | keep them empty: anything plugged in there draws on the camera computer's power |
 
 Its two small screen sockets (micro-HDMI) are for a screen, which only
@@ -61,7 +60,8 @@ preparing a new card needs.
 1. **Photograph it before you unplug anything**, from above, so each
    cord's socket shows.
 2. **Label every cord with tape**: *POWER*, *NETWORK* and *CAMERA HUB*.
-   The hub's cable must go back into the same USB socket.
+   The hub's cable must go back into the same USB socket: mark that
+   socket too, with a dot of tape beside it.
 3. Unplug its cords and lift it out.
 4. **Take its card out**: it is in a slot on the underside, at the end
    opposite the USB sockets. Pull it straight out. Keep it in a small bag,
@@ -275,7 +275,7 @@ Nothing in the enclosure moves. It:
 | *The board is a ...* | The board is not a Raspberry Pi 4 Model B: see *Buy the same model*, above. |
 | *The camera computer did not come back at 192.168.0.246* | In Power Switches, press **TURN OFF** on the CAMERAS row, then **TURN ON**, wait three minutes, and run the program again. |
 | *Its camera service is not running* | Run the program again, and answer **y** to the restart. |
-| *The cameras' hub is plugged into a different USB socket* | In Power Switches, **TURN OFF** the CAMERAS row. Move the hub's cable to the USB socket the photo in [Camera Computer Connections](#camera-computer-connections) shows (without the photo, try each socket in turn), **TURN ON**, wait three minutes, and run the [Check-Only Run](#check-only-run). |
+| *The cameras' hub is plugged into a different USB socket* | In Power Switches, **TURN OFF** the CAMERAS row. Move the hub's cable to the USB socket you marked ([Camera Computer Connections](#camera-computer-connections); if it was not marked, try each socket in turn), **TURN ON**, wait three minutes, and run the [Check-Only Run](#check-only-run). |
 | *Front-left corner camera: NOT FOUND in its socket* (or another camera) | That camera's cord is not in its own socket on the hub, or the hub's power is off. The line says where cameras were found instead. **TURN OFF** the CAMERAS row, swap the cords, **TURN ON**, wait three minutes, and check again. |
 | *... camera: no pictures reached this computer* | Open the station and press **RESTART CAMERAS** once ([No Camera Picture](../fix/no-camera-picture.md)). If that camera still shows nothing, call for help. |
 

@@ -16,9 +16,6 @@ computer has no printer, so you carry the tag over on a **USB stick**.
     skip step 1: choose the part in **Objects and tags...**, and start at
     step 2.
 
-!!! check "To do"
-    - [ ] Replace each "Photo needed" box with a picture
-
 ## Adding the Object to the Station
 
 1. In the mission list, press **Options**, then **Objects and tags...**
@@ -45,7 +42,7 @@ computer has no printer, so you carry the tag over on a **USB stick**.
    ruler. If your printer made it a little bigger or smaller, the station
    corrects for that.
 
-    !!! photo "Photo needed: a ruler laid along the 100 mm bar"
+    ![A ruler laid along the 100 mm bar at the bottom of a tag page, its 0 at the bar's left end. This bar ends at 98.5 mm, so 98.5 is what to type](images/measure-the-bar.svg)
 
 ## Entering the Size
 

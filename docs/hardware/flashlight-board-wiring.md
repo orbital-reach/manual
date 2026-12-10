@@ -8,8 +8,7 @@ the arm's own computer. So it is on only while the arm's plug
 (**REAL ARM**) is on. See [Arm Cords](arm-cords.md).
 
 !!! check "To check: draft written by Claude from the engineering notes"
-    - [ ] Where the board is fixed, and a photo of it with every wire
-          labelled
+    - [ ] Where the board is fixed
     - [ ] Whether the old vibration sensor's cord, still in the arm's
           cable bundle, is still wired to the board's **D34**, **VIN** and
           **GND**

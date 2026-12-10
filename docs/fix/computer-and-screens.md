@@ -8,8 +8,9 @@ then **switch 2**, MONITORS, opens the station program (see
 not, each step can be done by hand.
 
 !!! check "To check: drafted by Claude from the project's notes"
-    - [ ] Photos: the station computer's power button, each monitor's,
-          and the two surge protectors under the control station
+    - [ ] Where the station computer's power button is, and each
+          monitor's, and where the two surge protectors under the control
+          station are
     - [ ] Whether the surge protectors have their own on/off switches, and
           what their lights show when on
 

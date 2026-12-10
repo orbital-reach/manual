@@ -11,10 +11,6 @@ This page names every part of both windows, so that when another page
 says, for example, "open ARM POSES and press GO HOME", you know where
 to look. To open the station, see [Daily Startup](start-the-day.md).
 
-!!! check "To check"
-    - [ ] Replace the drawings below with photos of the real screens, with
-          the arm and the camera pictures showing
-
 ## Main Window { #the-main-window }
 
 ![The main window, with its five parts numbered](images/ops-window.png){ .framed }

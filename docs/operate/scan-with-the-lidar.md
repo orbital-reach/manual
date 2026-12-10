@@ -10,9 +10,6 @@ the station builds a 3D picture of the room out of dots, in the ARM VIEW.
 scans come from a lidar in the simulation; on the real arm, from the real
 one. Nothing else needs setting.
 
-!!! check "To do"
-    - [ ] Replace the "Photo needed" box with a picture
-
 ## Scan Display
 
 - **In the ARM VIEW:** the dots the lidar has kept, in rainbow colours by
@@ -22,7 +19,11 @@ one. Nothing else needs setting.
   SIMULATION, for a radar picture of what the lidar sees around it right
   now. It shows once the lidar is running.
 
-!!! photo "Photo needed: the ARM VIEW with a scan of the enclosure in it"
+**What a scan looks like.** The dots outline whatever the laser has
+reached: the enclosure's walls, and the things in the box. A place the
+lidar has not yet pointed at stays empty, so the picture fills in as the
+arm moves the lidar about. Dots at the same height share a colour, so a
+wall shows as bands of colour, from the floor up.
 
 ## Starting and Pausing
 

@@ -17,7 +17,6 @@ apart.
           whether anything screws to the arm itself
     - [ ] That the steps below are the order it really goes together, and
           how the cable guard is held to the plate
-    - [ ] Photos of the real thing at each step
     - [ ] The LEGO pins (which kind) and the standoffs (thread and length)
           to buy
 
@@ -27,7 +26,19 @@ apart.
 onto them; the lidar and the magnet each sit on a small stack that does
 (below).
 
-!!! photo "Photos needed: the plate on the arm, from above and from each side"
+## Views of the Plate { #views }
+
+The plate on the arm's end, as designed, from above and from its two long
+sides: what a photo of the real one would show. They are drawn with the
+arm's end pointing up. In the side views, the grey block under the middle
+of the plate is the arm's own end, and the paler one at the end away
+from the camera is the flashlight.
+
+![The plate from above: the flashlight in its strap at the left, the two LEGO pins in the middle, the camera at the right](images/arm-end/arm-end-above.png)
+
+![The plate from one long side: the flashlight at the left, the LEGO pins on top in the middle, the camera at the right with the cable guard hanging down under it](images/arm-end/arm-end-side-1.png)
+
+![The plate from its other long side: the camera with the cable guard hanging down under it at the left, the flashlight at the right](images/arm-end/arm-end-side-2.png)
 
 ## Removing the Plate { #take-it-off }
 

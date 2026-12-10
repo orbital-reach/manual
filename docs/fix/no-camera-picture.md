@@ -7,7 +7,7 @@ arm's USB strip, and the station reads them through the arm's own
 computer (see [Arm Cords](../hardware/arm-cords.md)).
 
 !!! check "To check"
-    - [ ] Where the camera computer and the cameras' cables are (photos)
+    - [ ] Where the camera computer and the cameras' cables are
 
 ## Cameras After Startup { #cameras-after-startup }
 

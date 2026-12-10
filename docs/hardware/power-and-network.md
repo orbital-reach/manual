@@ -14,8 +14,8 @@ The pages after this one go down to each wire:
 
     - [ ] That the enclosure's two cooling fans run from the lights' 24 V
           supply, as drawn
-    - [ ] Photos of the relay, the surge protectors and the smart plugs,
-          each labelled
+    - [ ] Where the relay, the surge protectors and the smart plugs sit,
+          and how the emergency stop is wired to the relay
 
 !!! danger "Switch the power off before you touch a wire"
     Switch the part's smart plug off first. For anything on the arm, rest

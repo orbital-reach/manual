@@ -5,7 +5,7 @@ Everything on this page comes from the project's engineering notes, which
 are dated: where a part is still being built, it says so.
 
 !!! check "To check"
-    - [ ] Where each part is, with a photo of each
+    - [ ] Where each part is
     - [ ] How many of the six cameras are fitted now
 
 ## Components
@@ -43,6 +43,9 @@ are dated: where a part is still being built, it says so.
 - [Flashlight Board Wiring](flashlight-board-wiring.md): the small board
   on the arm, with the flashlight, the door switch, the motion sensor and
   the magnet.
+- [Project Records](../records/index.md#archive): the project's archive,
+  with a copy of every drawing here, the control panel's circuit board,
+  and the network's addresses.
 
 ### Arm Tools
 
@@ -75,7 +78,7 @@ DOOR IS OPEN** or **THE DOOR IS SHUT**.
     move with the door open.
 
 !!! check "To check"
-    - [ ] Photos of the flashlight, the board, and the door switch
+    - [ ] Where the flashlight's board and the door switch are fixed
 
 ## Power and Smart Plugs
 

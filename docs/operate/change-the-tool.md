@@ -5,9 +5,6 @@ then tell the station which one it is, with **TOOL** in the ARM VIEW.
 
 **You need:** the station PIN, and the tool you are fitting.
 
-!!! check "To do"
-    - [ ] Photograph each tool on the arm, and where its cable plugs in
-
 ## Available Tools
 
 | TOOL | What it is | The two buttons under the sticks say |
@@ -32,7 +29,17 @@ then tell the station which one it is, with **TOOL** in the ARM VIEW.
    push every wire fully into its socket. Fit the adaptive gripper the same
    way round as the flexible gripper.
 
-    !!! photo "Photo needed: each tool on the arm, and where its cable plugs in"
+    | Tool | Its cable plugs into |
+    |---|---|
+    | **Flexible gripper** or **Adaptive gripper** | the socket on top of the arm. Both grippers use the same socket, so only one is plugged in at a time |
+    | **Lidar** | its USB cable: the arm's USB strip, under the floor, any socket ([Arm Cords](../hardware/arm-cords.md)) |
+    | **Magnet** | its two wires: its driver board, which is wired to the flashlight board |
+    | **Nothing** | nothing to plug in |
+
+    How the lidar and the magnet sit on the arm's end is drawn on
+    [Arm End Plate](../hardware/arm-end.md#lidar-and-magnet-mounts), and
+    what a plug pushed fully in looks like on
+    [Floppy Arm](../fix/arm-is-floppy.md#gripper-cable-check).
 
     !!! danger "Only with the arm's power off"
         Never plug or unplug a gripper's cable while the arm is on. The
@@ -49,6 +56,7 @@ then tell the station which one it is, with **TOOL** in the ARM VIEW.
 
     Press **Yes**. CONTROLS says *Changing what is on the arm...*, and then
     the arm in the ARM VIEW has the new tool.
+
 6. **Switch the arm on.** Press **TURN ARM ON**. It takes about two
    minutes, then the arm moves to its home position **by itself**. Keep
    hands clear.

@@ -16,9 +16,6 @@ screen: see [Real Arm and Simulation](real-arm-and-screen-arm.md).
     instructions still name keys, like "keyboard: W": use the controls
     below instead.
 
-!!! check "To check"
-    - [ ] A photo of the game controller, with its buttons labelled
-
 ## STOP Button
 
 **STOP** is the big red button at the top right of CONTROLS. It is in the
@@ -114,6 +111,8 @@ then use **Move this joint**. To leave, pick another mode in the list.
 The game controller starts **switched off**. Press the **Logitech button**
 in its middle to switch it on or off. The MISSION LOG says **GAME
 CONTROLLER ON** or **GAME CONTROLLER OFF**.
+
+![The game controller, each part named: LT and LB on the left of its top edge, RT and RB on the right; the cross pad and the left stick on the left; the Y, X, B and A buttons and the right stick on the right, B being STOP; BACK, the Logitech button and START in the middle; and MODE, whose light should stay off. A switch on its back edge stays on X](images/game-controller.svg)
 
 In Manual mode:
 

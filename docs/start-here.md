@@ -38,7 +38,7 @@ space-themed **trailer** at an elementary school.
   the box, the arm included.
 
 !!! check "To check"
-    - [ ] Where the emergency stop is, and what it looks like (photo)
+    - [ ] Where the emergency stop is, and what it looks like
 
 ## Exhibit Equipment
 
@@ -73,8 +73,8 @@ computer whether it is shut. The lid lifts off. LED strips on the ceiling
 and the floor light the inside, and the station can change their colour,
 for example for a mission.
 
-!!! check "To check"
-    - [ ] A photo of the whole exhibit: the enclosure and the desk
+The project's drawings and build records, such as its wiring and network,
+are kept in its archive: see [Project Records](records/index.md#archive).
 
 ### The Student Desk
 

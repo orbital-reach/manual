@@ -39,8 +39,7 @@ teachers made are lost: call for help.
 
 ## Station Computer Connections { #station-computer-connections }
 
-!!! photo "Photo needed: the back of the station computer, with each cord labelled"
-    So every socket shows.
+![How to tell the station computer's sockets apart, by shape: two DisplayPort sockets, each with one lower corner cut off, to the two monitors; its own network socket, to the control panel's computer, not the router; the USB network adapter, in a blue USB socket, to the router; the other USB sockets, to the keyboard, mouse, game controller and the Bluetooth and Wi-Fi adapters; the round audio socket, to the speaker; and power, to surge protector B](images/station-computer-sockets.svg)
 
 | Socket on the station computer | Cord | Other end |
 |---|---|---|

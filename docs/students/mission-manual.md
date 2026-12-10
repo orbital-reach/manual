@@ -11,7 +11,6 @@ first.
     - [ ] The control panel's names come from a picture of its top. The
           knobs' small words (LOOK DOWN, FREE, LOOK FORWARD; DIRECT, HAND,
           ASSEMBLY) are not confirmed: read them off the panel
-    - [ ] Photo: the game controller, with its parts labelled
 
 ## Pilot Rules
 
@@ -104,7 +103,7 @@ into its box.
 First press the **Logitech button** in its middle, to switch it on. The
 MISSION LOG says **GAME CONTROLLER ON**.
 
-!!! photo "Photo needed: the game controller, with its buttons labelled"
+![The game controller, each part named: LT and LB on the left of its top edge, RT and RB on the right; the cross pad and the left stick on the left; the Y, X, B and A buttons and the right stick on the right, B being STOP; BACK, the Logitech button and START in the middle; and MODE, whose light should stay off. A switch on its back edge stays on X](../operate/images/game-controller.svg)
 
 | To... | Use... |
 |---|---|
