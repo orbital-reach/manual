@@ -35,6 +35,10 @@ If both switches were left on, the station opens by itself once the
 computer is up. What every switch on the panel does:
 [Control Panel](control-panel.md#power).
 
+Students can do this, and the switches after it, themselves: the
+[Startup Checklist](../students/startup-checklist.md) takes them through
+switches 1 to 6 and GO HOME.
+
 ### Without the Control Panel { #opening-the-station }
 
 If the control panel is not working:

@@ -159,3 +159,43 @@
     display: none;
   }
 }
+
+/* Student handouts, the pages whose title ends { .handout } (in
+   docs/students/): printed to hand out. On paper they use the sheet's
+   whole width, with no Home > ... line, slightly larger text than other
+   pages (0.68rem is the theme's), and tighter table rows; a table, a
+   picture or a step is kept on one sheet where it fits, and a heading, or
+   a line ending in a colon, stays with what follows it. Printed from
+   Chrome on 2026-12-09, on letter paper: Startup Checklist 2 pages,
+   Screens and Missions 2, Flying the Arm 3. Their pictures' widths were
+   chosen for that: a wider one can push a page onto a new sheet. */
+@media print {
+  body:has(h1.handout) .md-main__inner,
+  body:has(h1.handout) .md-content,
+  body:has(h1.handout) .md-content__inner {
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  body:has(h1.handout) .md-path {
+    display: none;
+  }
+  .md-typeset:has(h1.handout) {
+    font-size: 0.8rem;
+  }
+  .md-typeset:has(h1.handout) table:not([class]) th,
+  .md-typeset:has(h1.handout) table:not([class]) td {
+    padding: 0.3em 0.9em;
+  }
+  .md-typeset:has(h1.handout) .md-typeset__table,
+  .md-typeset:has(h1.handout) table,
+  .md-typeset:has(h1.handout) img,
+  .md-typeset:has(h1.handout) li {
+    break-inside: avoid;
+  }
+  .md-typeset:has(h1.handout) h2,
+  .md-typeset:has(h1.handout) p:has(+ ul),
+  .md-typeset:has(h1.handout) p:has(+ ol) {
+    break-after: avoid;
+  }
+}

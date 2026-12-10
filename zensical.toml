@@ -103,7 +103,13 @@ nav = [
           { "Mission: Planet Order" = "teach/planet-order.md" },
       ] },
   ] },
-  { "Student Mission Manual" = "students/mission-manual.md" },
+  { "Student Handouts" = [
+      "students/index.md",
+      { "Startup Checklist" = "students/startup-checklist.md" },
+      { "Screens and Missions" = "students/screens-and-missions.md" },
+      { "Flying the Arm" = "students/flying-the-arm.md" },
+      { "Student Mission Manual" = "students/mission-manual.md" },
+  ] },
   { "Printing Parts & Tags" = [
       "reproduce/index.md",
       { "3D Printed Parts" = "reproduce/parts/index.md" },
