@@ -28,13 +28,15 @@ dark.
 2. **Check the control panel's master switch**, on the side of the
    panel. Without it the panel has no power, and switch 1 cannot wake the
    computer.
-3. **Press the station computer's own power button.** It starts, and
+3. **Turn switch 1 off and on again.** Wait for the panel to go dark
+   before turning it back on.
+4. **Press the station computer's own power button.** It starts, and
    logs in by itself. With switch 1 on and the panel working, its screens
    then show **STANDBY**, as when switch 1 starts it. If they show the
    plain desktop instead, double-click **Arm Station** to open the
    station.
-4. If its screens stay dark, see [Dark Screens](#dark-screens).
-5. If they stay on STANDBY, see [Station Not Opening](#station-not-opening).
+5. If its screens stay dark, see [Dark Screens](#dark-screens).
+6. If they stay on STANDBY, see [Station Not Opening](#station-not-opening).
 
 A computer started by its own button is safe from the panel: the panel
 switches it off only when someone turns switch 1 off.

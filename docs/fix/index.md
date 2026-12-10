@@ -9,13 +9,37 @@ main window (see [Screen Layout](../operate/the-screens.md)), and
 Jobs that are not the fix for one problem, like restarting the station or
 replacing the arm, are in [Maintenance](../maintain/index.md).
 
+## First Checks { #first-checks }
+
+When the station does not start, or nothing seems to work, try these in
+order before the list below:
+
+1. **The power at the control station:** surge protectors **A** and
+   **B**, under the students' desk, are plugged in and switched on
+   ([Control Station](../hardware/power-and-network.md#control-station)).
+2. **The control panel's master switch**, on the side of the panel, is
+   on.
+3. **The emergency stop** on the enclosure is released. Pressed, it cuts
+   the arm, the camera computer, the room lights and the enclosure's
+   network, but not the station computer.
+4. **Turn it all off and on again.** Rest the real arm first if it is
+   standing (**GO TO REST POSE**). Turn **switch 1** off, and wait for
+   the panel to go dark: the station computer has then shut down. If the
+   panel stays lit, hold the station computer's power button until the
+   computer goes off. Then turn switch 1 on, wait for **STANDBY** on the
+   screens, and turn **switch 2**, MONITORS, on, as in
+   [Daily Startup](../operate/start-the-day.md).
+5. **If the panel does not start the computer,** press the station
+   computer's own power button. When the desktop shows, double-click
+   **Arm Station**.
+
 ## Symptoms
 
 ### Station Computer and Power
 
 | What you see | Page |
 |---|---|
-| The station computer does not come on | [Computer Stays Off](computer-and-screens.md#computer-stays-off): check its surge protectors are switched on |
+| The station computer does not come on | [First Checks](#first-checks), above, then [Computer Stays Off](computer-and-screens.md#computer-stays-off) |
 | A monitor stays dark | [Dark Screens](computer-and-screens.md#dark-screens) |
 | The screens stay on **STANDBY**, and the station does not open | [Station Not Opening](computer-and-screens.md#station-not-opening) |
 | The students are told to "restart the station", or several things stop working at once | [Station Restart](../maintain/restart-the-station.md) |

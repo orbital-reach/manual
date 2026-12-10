@@ -8,8 +8,8 @@ see [Glossary](glossary.md).
 ## Overview
 
 A small **robot arm** works inside a closed box, the **enclosure**.
-Students sit at a desk beside the box and steer the arm with a
-game controller, a control panel, or controls drawn on a computer screen. The
+Students sit at a desk beside the box, the **control station**, and
+steer the arm with a game controller, a control panel, or controls drawn on a computer screen. The
 outside of the box is black, so the students watch the arm through
 cameras inside it, on one of the desk's two monitors.
 
@@ -20,7 +20,9 @@ pick up a rock from a crater on Mars and put it in a sample box. In
 another, they stack the three parts of a moon base.
 
 The whole exhibit, the enclosure and the students' desk, is built into a
-space-themed **trailer** at an elementary school.
+space-themed **trailer** at an elementary school. It was designed and
+built in 2026 by a team of Georgia Tech students: "the team" in this
+manual.
 
 ## Safety
 

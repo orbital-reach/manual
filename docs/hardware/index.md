@@ -32,6 +32,10 @@ are dated: where a part is still being built, it says so.
 
 ### Wiring Diagrams
 
+Power and Network is for anyone. The other three are for whoever repairs
+the wiring, and use electronics words (pins, chips, voltages) without
+explaining them.
+
 - [Power and Network](power-and-network.md): what each smart plug powers,
   what the emergency stop cuts, what is cabled to what, and the control
   station's power and cables.

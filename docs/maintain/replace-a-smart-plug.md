@@ -17,8 +17,10 @@ station computer.
     [Getting Help](../fix/index.md#when-to-call-for-help).
 
 !!! danger "Buy the same model"
-    A **Linkind Matter smart plug**, the model the exhibit has. Another
-    plug that says **Matter** on its box, and joins Wi-Fi, may work. Keep
+    A **Linkind Matter smart plug**, the model the exhibit has. **Matter**
+    is the smart-home standard the station uses to talk to the plugs:
+    another plug that says **Matter** on its box, and joins Wi-Fi, may
+    work. Keep
     its box: its pairing code is printed there too.
 
 ## Which Plug Is Which

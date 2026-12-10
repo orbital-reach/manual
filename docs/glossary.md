@@ -1,7 +1,7 @@
 # Glossary
 
 Every name this manual uses for a part of the exhibit, a button, or a
-window, in alphabetical order. Names in CAPITALS are written exactly as
+window, and the computer words its pages use, in alphabetical order. Names in CAPITALS are written exactly as
 they appear on the station's screens. If you are new to the exhibit, read
 [Project Background](start-here.md) first: it shows how the parts fit together.
 
@@ -39,6 +39,11 @@ they appear on the station's screens. If you are new to the exhibit, read
     sends them to the station computer. **RESTART CAMERAS** switches it
     off and on.
 
+**Cameras**
+:   Four in the enclosure's corners, run by the camera computer, and two
+    on the arm's USB strip: the **wrist** camera, on the arm's end, and the
+    **overhead** camera. The cameras window shows their pictures.
+
 **Cameras window**
 :   The window, on one of the two monitors, that shows the camera
     pictures. See [Screen Layout](operate/the-screens.md#the-cameras-window).
@@ -51,7 +56,13 @@ they appear on the station's screens. If you are new to the exhibit, read
 **Control panel**
 :   A board of sticks, buttons, switches, lights and number displays on
     the students' desk, made for the exhibit. It does what the on-screen
-    controls do. See [Control Panel](operate/control-panel.md).
+    controls do. It has its own small computer inside, the **control
+    panel computer**. See [Control Panel](operate/control-panel.md).
+
+**Control station**
+:   The students' desk beside the enclosure: the station computer, its
+    two monitors, the speaker and the control panel, powered from two
+    surge protectors under it.
 
 **Door**
 :   The wall of the enclosure that swings open. A switch on it tells the
@@ -64,6 +75,12 @@ they appear on the station's screens. If you are new to the exhibit, read
 **Enclosure**
 :   The closed box the arm works in.
 
+**Engineering notes**
+:   The team's own technical write-up of how the exhibit was built and
+    what went wrong, kept with its code, on the station computer and on
+    GitHub. Long and technical. See
+    [Getting Help](fix/index.md#when-to-call-for-help).
+
 **Exploration Descent**
 :   A landing game a mission can offer on its last page, for a group
     that has finished and is waiting for you. It does not move the arm. See [Exploration
@@ -72,6 +89,11 @@ they appear on the station's screens. If you are new to the exhibit, read
 **Flashlight**
 :   The small light on the end of the arm, beside its camera. The
     **Flashlight** slider in CONTROLS dims it.
+
+**Flashlight board**
+:   A small circuit board on the arm's USB strip. It dims the flashlight,
+    reads the door switch and the arm's motion sensor, and switches the
+    magnet. See [Flashlight Board Wiring](hardware/flashlight-board-wiring.md).
 
 **Game controller**
 :   A Logitech controller, like a games console's, plugged into the
@@ -110,6 +132,10 @@ they appear on the station's screens. If you are new to the exhibit, read
 :   A small spinning laser scanner that can go on the end of the arm
     instead of the gripper. As the arm moves it around, the station
     builds a 3D picture of the enclosure. See [Lidar Scanning](operate/scan-with-the-lidar.md).
+
+**Lights board**
+:   A small circuit board, on the exhibit's Wi-Fi, that drives the room's
+    LED lights. See [Room Lighting](operate/room-lighting.md).
 
 **Magnet**
 :   An electromagnet that can go on the end of the arm instead of the
@@ -150,9 +176,20 @@ they appear on the station's screens. If you are new to the exhibit, read
 :   A number code that teachers type before the buttons students should
     not press, such as **SHUT DOWN**. See [Station PIN](operate/the-pin.md).
 
+**Power Switches**
+:   An icon on the station computer's desktop that switches the three
+    smart plugs on and off while the station is closed. See
+    [Power Switches Icon](maintain/power-switches.md).
+
 **Real arm**
 :   The robot arm in the enclosure (a myCobot 280, made by Elephant
     Robotics). Compare **arm on the screen**.
+
+**Repository**
+:   A folder of files on GitHub, with its own page: the code, this manual
+    and the password list are one each. Files to download, such as the
+    station kit, are under a repository's **Releases**. See
+    [GitHub Access](maintain/github-access.md).
 
 **Rest pose** (**GO TO REST POSE**)
 :   A low position the arm is lowered into before its power goes
@@ -200,6 +237,15 @@ they appear on the station's screens. If you are new to the exhibit, read
 :   A small black-and-white square stuck on an object, so that the
     cameras can tell which object it is. See [Object Tags](reproduce/print-a-tag.md).
 
+**Team**
+:   The Georgia Tech students who designed and built the exhibit in 2026,
+    and wrote its engineering notes: "the team" in this manual. They may
+    not be reachable later: see [Getting Help](fix/index.md#when-to-call-for-help).
+
+**Terminal**
+:   A window for typing commands into a computer, opened on the station
+    computer with **Ctrl+Alt+T**. See [Terminal Commands](maintain/type-a-command.md).
+
 **Tool**
 :   What is on the end of the arm: a gripper, the magnet, the lidar, or
     nothing. **TOOL**, in the ARM VIEW, tells the station which. See
@@ -208,6 +254,15 @@ they appear on the station's screens. If you are new to the exhibit, read
 **Trailer**
 :   The space-themed trailer at an elementary school that the exhibit
     is built into, with the enclosure and the students' desk inside it.
+
+**Ubuntu**
+:   The operating system, like Windows or macOS, on the station computer
+    and the camera computer.
+
+**USB strip**
+:   A row of USB sockets on the arm, read by the arm's own computer. The
+    wrist and overhead cameras, the lidar and the flashlight board plug
+    into it. See [Arm Cords](hardware/arm-cords.md).
 
 **Waypoint**
 :   A point along a mission's path, in Assisted mode.
