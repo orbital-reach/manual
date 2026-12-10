@@ -60,11 +60,13 @@ teach with it, and how to make new parts yourself.
     The thirteen missions the station comes with: what the students do
     in each, and what it teaches.
 
--   :material-rocket-launch: **[Mission Manual](students/mission-manual.md)**
+-   :material-rocket-launch: **[Student Handouts](students/index.md)**
 
     ---
 
-    For students: the screens and the controls, in their words. Print it for each station.
+    For students, in their words: turning the exhibit on, doing a
+    mission, and flying the arm with the control panel. Print them for
+    the control station.
 
 -   :material-printer-3d: **[Printing Parts & Tags](reproduce/index.md)**
 

@@ -4,6 +4,10 @@
 shows you where everything is, and what it does. Read the **Pilot rules**
 first.
 
+Short versions, one for each job: [Startup Checklist](startup-checklist.md),
+[Screens and Missions](screens-and-missions.md) and
+[Flying the Arm](flying-the-arm.md).
+
 !!! check "For grown-ups: a draft, written by Claude from the station's code"
     Print this page for students once it is checked. Before it is:
 
@@ -15,16 +19,15 @@ first.
 
 ## Pilot Rules
 
-1. **Hands outside the arm's box.** Never reach in while the arm can move.
-2. **Something wrong? Press STOP.** The arm freezes. On the game
+1. **Something wrong? Press STOP.** The arm freezes. On the game
    controller it is **B**. On the control panel it is the big red
    **HELP** button. Press it again when it is safe to move.
-3. **Let go, and the arm stops.** The sticks spring back to the middle
+2. **Let go, and the arm stops.** The sticks spring back to the middle
    when you let go.
-4. **Go slowly near things.** Choose **Slow** speed.
-5. **One pilot at a time.** Everyone else is mission control: read the
+3. **Go slowly near things.** Choose **Slow** speed.
+4. **One pilot at a time.** Everyone else is mission control: read the
    steps out loud, and watch the cameras.
-6. **A button that asks for a PIN is for grown-ups.**
+5. **A button that asks for a PIN is for grown-ups.**
 
 ## Your Two Screens
 
@@ -82,7 +85,7 @@ unless your teacher says.
 |---|---|
 | slide the gripper left, right, up or down | the **Local move** stick |
 | push the gripper towards what it points at, or pull it back | the **Forward and back** slider |
-| turn the whole arm round, or bend it | the **Global move** stick |
+| turn the whole arm round, or tip the wrist up and down | the **Global move** stick |
 | swing the wrist from side to side | the **Swing** slider |
 | point the gripper another way | the **Tilt and turn** stick |
 | spin the gripper round | the **Spin** slider |
@@ -108,7 +111,7 @@ MISSION LOG says **GAME CONTROLLER ON**.
 
 | To... | Use... |
 |---|---|
-| turn the whole arm round, or bend it (Global move) | the left stick |
+| turn the whole arm round, or tip the wrist up and down (Global move) | the left stick |
 | swing the wrist | the right stick, left and right |
 | slide the gripper (Local move) | hold **LT**, and use the left stick |
 | push the gripper forward or back | hold **LT**, and push the right stick up or down |
@@ -136,7 +139,7 @@ panel works the screen instead: see SCREEN MODE, below.
 | Stick | Does |
 |---|---|
 | **BIG MOVE** (20) | slide the gripper left, right, up or down (**Local move** on the screen). Its FORWARD lifts the gripper up |
-| **SMALL MOVE** (21) | turn the whole arm round, or bend it (**Global move** on the screen) |
+| **SMALL MOVE** (21) | turn the whole arm round, or tip the wrist up and down (**Global move** on the screen) |
 | **TILT/TURN** (22) | point the gripper another way |
 
 Every push of a stick is full speed, so near things choose **SLOW**.
@@ -165,7 +168,9 @@ Most buttons light up while you hold them and they are doing something.
 **The sliders:** **SPEED** (24) sets Slow, Normal or Fast. **AUDIO** (23)
 is the sound, and **LIGHTS** (25) the flashlight on the arm.
 
-**The switches** (1-6) and **GO REST** (12) are for grown-ups.
+**The switches** (1-6) turn the exhibit on: see the
+[Startup Checklist](startup-checklist.md). Leave them on. **GO REST**
+(12) is for grown-ups.
 
 ### SCREEN MODE
 
