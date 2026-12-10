@@ -108,11 +108,12 @@ then use **Move this joint**. To leave, pick another mode in the list.
 
 ## Game Controller { #the-game-controller }
 
-The game controller starts **switched off**. Press the **Logitech button**
+The game controller is a **Logitech F310**, on a cable to the station
+computer. It starts **switched off**. Press the **Logitech button**
 in its middle to switch it on or off. The MISSION LOG says **GAME
 CONTROLLER ON** or **GAME CONTROLLER OFF**.
 
-![The game controller, each part named: LT and LB on the left of its top edge, RT and RB on the right; the cross pad and the left stick on the left; the Y, X, B and A buttons and the right stick on the right, B being STOP; BACK, the Logitech button and START in the middle; and MODE, whose light should stay off. A switch on its back edge stays on X](images/game-controller.svg)
+![A drawing of the game controller, a Logitech F310: dark blue-grey, with black grips. Each part is named: LT and LB on the left of its top edge, RT and RB on the right; the cross pad, in a round well, and the left stick on the left; the Y, X, B and A buttons and the right stick on the right, B being STOP; BACK, the Logitech button and START across the middle; and MODE, under BACK, whose light beside it should stay off. A switch on its back edge stays on X](images/game-controller.svg)
 
 In Manual mode:
 

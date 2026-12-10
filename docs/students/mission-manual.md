@@ -106,7 +106,7 @@ into its box.
 First press the **Logitech button** in its middle, to switch it on. The
 MISSION LOG says **GAME CONTROLLER ON**.
 
-![The game controller, each part named: LT and LB on the left of its top edge, RT and RB on the right; the cross pad and the left stick on the left; the Y, X, B and A buttons and the right stick on the right, B being STOP; BACK, the Logitech button and START in the middle; and MODE, whose light should stay off. A switch on its back edge stays on X](../operate/images/game-controller.svg)
+![A drawing of the game controller, a Logitech F310: dark blue-grey, with black grips. Each part is named: LT and LB on the left of its top edge, RT and RB on the right; the cross pad, in a round well, and the left stick on the left; the Y, X, B and A buttons and the right stick on the right, B being STOP; BACK, the Logitech button and START across the middle; and MODE, under BACK, whose light beside it should stay off. A switch on its back edge stays on X](../operate/images/game-controller.svg)
 
 | To... | Use... |
 |---|---|

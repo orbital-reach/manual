@@ -82,8 +82,8 @@ are kept in its archive: see [Project Records](records/index.md#archive).
 
 - **The station computer**: a desktop computer with **two monitors**, a
   keyboard, a mouse and speakers. It runs the whole exhibit.
-- **The game controller**: a Logitech controller, like a games console's,
-  plugged into the station computer.
+- **The game controller**: a Logitech F310, like a games console's
+  controller, on a cable to the station computer.
 - **The control panel**: a board of sticks, buttons, switches, lights and
   number displays, made for the exhibit.
 

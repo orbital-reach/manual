@@ -1,56 +1,84 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" font-family="Helvetica, Arial, sans-serif" font-size="15">
-  <title>The game controller, each part named</title>
+  <title>A drawing of the game controller, a Logitech F310, each part named</title>
   <rect x="0" y="0" width="960" height="640" fill="#ffffff"/>
 
+  <defs>
+    <path id="body" d="M 310 205 Q 480 194 650 205 Q 738 215 748 300 Q 758 400 738 475 Q 718 532 662 518 Q 625 505 600 462 Q 580 438 540 442 Q 480 450 420 442 Q 380 438 360 462 Q 335 505 298 518 Q 242 532 222 475 Q 202 400 212 300 Q 222 215 310 205 Z"/>
+    <clipPath id="inside"><use href="#body"/></clipPath>
+  </defs>
+
   <!-- triggers (LT, RT) behind the bumpers (LB, RB), on the top edge -->
-  <rect x="262" y="158" width="100" height="34" rx="12" fill="#c9ccd1" stroke="#555" stroke-width="2"/>
-  <rect x="598" y="158" width="100" height="34" rx="12" fill="#c9ccd1" stroke="#555" stroke-width="2"/>
-  <rect x="246" y="184" width="138" height="22" rx="10" fill="#b4b8be" stroke="#555" stroke-width="2"/>
-  <rect x="576" y="184" width="138" height="22" rx="10" fill="#b4b8be" stroke="#555" stroke-width="2"/>
-  <text x="312" y="180" text-anchor="middle" font-weight="bold" font-size="13">LT</text>
-  <text x="648" y="180" text-anchor="middle" font-weight="bold" font-size="13">RT</text>
-  <text x="315" y="200" text-anchor="middle" font-weight="bold" font-size="13">LB</text>
-  <text x="645" y="200" text-anchor="middle" font-weight="bold" font-size="13">RB</text>
+  <rect x="262" y="158" width="100" height="34" rx="12" fill="#2b2f35" stroke="#15171a" stroke-width="2"/>
+  <rect x="598" y="158" width="100" height="34" rx="12" fill="#2b2f35" stroke="#15171a" stroke-width="2"/>
+  <rect x="246" y="184" width="138" height="22" rx="10" fill="#3a3f47" stroke="#15171a" stroke-width="2"/>
+  <rect x="576" y="184" width="138" height="22" rx="10" fill="#3a3f47" stroke="#15171a" stroke-width="2"/>
+  <text x="312" y="180" text-anchor="middle" font-weight="bold" font-size="13" fill="#ffffff">LT</text>
+  <text x="648" y="180" text-anchor="middle" font-weight="bold" font-size="13" fill="#ffffff">RT</text>
+  <text x="315" y="200" text-anchor="middle" font-weight="bold" font-size="13" fill="#ffffff">LB</text>
+  <text x="645" y="200" text-anchor="middle" font-weight="bold" font-size="13" fill="#ffffff">RB</text>
 
-  <!-- body -->
-  <path d="M 310 205 Q 480 192 650 205 Q 735 215 745 300 Q 755 400 735 470 Q 715 530 660 515 Q 620 500 590 440 Q 560 410 480 410 Q 400 410 370 440 Q 340 500 300 515 Q 245 530 225 470 Q 205 400 215 300 Q 225 215 310 205 Z" fill="#e8eaed" stroke="#555" stroke-width="2.5"/>
+  <!-- body: dark blue-grey, with black rubber grips on the outer sides of the handles -->
+  <use href="#body" fill="#4b566b"/>
+  <g clip-path="url(#inside)" fill="#1e2125">
+    <ellipse cx="192" cy="465" rx="62" ry="135"/>
+    <ellipse cx="768" cy="465" rx="62" ry="135"/>
+  </g>
+  <use href="#body" fill="none" stroke="#252a33" stroke-width="2.5"/>
 
-  <!-- cross pad -->
-  <rect x="307" y="248" width="26" height="76" rx="4" fill="#4a4f57"/>
-  <rect x="282" y="273" width="76" height="26" rx="4" fill="#4a4f57"/>
+  <!-- cross pad, in its round well -->
+  <circle cx="322" cy="282" r="41" fill="#17191c" stroke="#3a414d" stroke-width="3"/>
+  <rect x="309" y="250" width="26" height="64" rx="4" fill="#33383f" stroke="#5a616c" stroke-width="1.2"/>
+  <rect x="290" y="269" width="64" height="26" rx="4" fill="#33383f" stroke="#5a616c" stroke-width="1.2"/>
+  <rect x="310" y="270" width="24" height="24" fill="#33383f"/>
 
   <!-- Y X B A -->
-  <circle cx="640" cy="250" r="16" fill="#e0b01f"/><text x="640" y="256" text-anchor="middle" font-weight="bold" fill="#fff">Y</text>
-  <circle cx="605" cy="285" r="16" fill="#3b78d8"/><text x="605" y="291" text-anchor="middle" font-weight="bold" fill="#fff">X</text>
-  <circle cx="675" cy="285" r="16" fill="#d64541"/><text x="675" y="291" text-anchor="middle" font-weight="bold" fill="#fff">B</text>
-  <circle cx="640" cy="320" r="16" fill="#3ea055"/><text x="640" y="326" text-anchor="middle" font-weight="bold" fill="#fff">A</text>
+  <circle cx="638" cy="249" r="16" fill="#f0a818" stroke="#252a33" stroke-width="1.5"/><text x="638" y="255" text-anchor="middle" font-weight="bold" fill="#fff">Y</text>
+  <circle cx="605" cy="282" r="16" fill="#2f6fd6" stroke="#252a33" stroke-width="1.5"/><text x="605" y="288" text-anchor="middle" font-weight="bold" fill="#fff">X</text>
+  <circle cx="671" cy="282" r="16" fill="#e0353a" stroke="#252a33" stroke-width="1.5"/><text x="671" y="288" text-anchor="middle" font-weight="bold" fill="#fff">B</text>
+  <circle cx="638" cy="315" r="16" fill="#43a047" stroke="#252a33" stroke-width="1.5"/><text x="638" y="321" text-anchor="middle" font-weight="bold" fill="#fff">A</text>
 
-  <!-- BACK, the Logitech button, START, MODE -->
-  <rect x="416" y="268" width="30" height="14" rx="7" fill="#4a4f57"/>
-  <rect x="514" y="268" width="30" height="14" rx="7" fill="#4a4f57"/>
-  <circle cx="480" cy="275" r="17" fill="#4a4f57"/>
-  <circle cx="480" cy="275" r="9" fill="none" stroke="#c9ccd1" stroke-width="2"/>
-  <rect x="468" y="340" width="24" height="12" rx="6" fill="#4a4f57"/>
-  <circle cx="502" cy="346" r="4" fill="#ffffff" stroke="#4a4f57" stroke-width="1.5"/>
+  <!-- BACK and START either side of the Logitech button; MODE under BACK, its light beside it -->
+  <rect x="414" y="255" width="28" height="13" rx="5" fill="#b9c0cb" stroke="#252a33" stroke-width="1"/>
+  <rect x="518" y="255" width="28" height="13" rx="5" fill="#b9c0cb" stroke="#252a33" stroke-width="1"/>
+  <circle cx="480" cy="280" r="19" fill="#d3d8df" stroke="#252a33" stroke-width="1.2"/>
+  <text x="480" y="283" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#3b4252">Logitech</text>
+  <rect x="415" y="300" width="26" height="12" rx="5" fill="#b9c0cb" stroke="#252a33" stroke-width="1"/>
+  <circle cx="453" cy="306" r="4" fill="#d3d8df" stroke="#252a33" stroke-width="1"/>
 
   <!-- sticks -->
-  <circle cx="395" cy="375" r="33" fill="#6b7079"/><circle cx="395" cy="375" r="21" fill="#4a4f57"/>
-  <circle cx="565" cy="375" r="33" fill="#6b7079"/><circle cx="565" cy="375" r="21" fill="#4a4f57"/>
+  <circle cx="400" cy="380" r="34" fill="#1e2125" stroke="#252a33" stroke-width="1.5"/><circle cx="400" cy="380" r="24" fill="#3a3f47" stroke="#555c66" stroke-width="1.2"/>
+  <circle cx="560" cy="380" r="34" fill="#1e2125" stroke="#252a33" stroke-width="1.5"/><circle cx="560" cy="380" r="24" fill="#3a3f47" stroke="#555c66" stroke-width="1.2"/>
 
-  <!-- label lines -->
-  <g stroke="#333" stroke-width="1.2" fill="none">
-    <path d="M 175 140 L 262 168"/>
-    <path d="M 175 200 L 246 196"/>
-    <path d="M 175 286 L 282 286"/>
-    <path d="M 175 380 L 362 375"/>
-    <path d="M 785 140 L 698 168"/>
-    <path d="M 785 200 L 714 196"/>
-    <path d="M 785 286 L 692 286"/>
-    <path d="M 785 380 L 598 375"/>
-    <path d="M 420 128 L 431 266"/>
-    <path d="M 480 100 L 480 256"/>
-    <path d="M 540 128 L 529 266"/>
-    <path d="M 480 436 L 480 354"/>
+  <!-- label lines, each on a white edge so that it shows on the dark body too -->
+  <g id="leaders" fill="none">
+    <g stroke="#ffffff" stroke-width="4" stroke-linecap="round">
+      <path d="M 175 140 L 262 168"/>
+      <path d="M 175 200 L 246 196"/>
+      <path d="M 175 286 L 281 284"/>
+      <path d="M 175 380 L 366 380"/>
+      <path d="M 785 140 L 698 168"/>
+      <path d="M 785 200 L 714 196"/>
+      <path d="M 785 286 L 688 283"/>
+      <path d="M 785 380 L 594 380"/>
+      <path d="M 420 128 L 427 254"/>
+      <path d="M 480 100 L 480 260"/>
+      <path d="M 540 128 L 533 254"/>
+      <path d="M 468 444 L 431 313"/>
+    </g>
+    <g stroke="#333" stroke-width="1.2">
+      <path d="M 175 140 L 262 168"/>
+      <path d="M 175 200 L 246 196"/>
+      <path d="M 175 286 L 281 284"/>
+      <path d="M 175 380 L 366 380"/>
+      <path d="M 785 140 L 698 168"/>
+      <path d="M 785 200 L 714 196"/>
+      <path d="M 785 286 L 688 283"/>
+      <path d="M 785 380 L 594 380"/>
+      <path d="M 420 128 L 427 254"/>
+      <path d="M 480 100 L 480 260"/>
+      <path d="M 540 128 L 533 254"/>
+      <path d="M 468 444 L 431 313"/>
+    </g>
   </g>
 
   <!-- labels, left -->
@@ -76,8 +104,8 @@
   <text x="480" y="62" font-weight="bold" text-anchor="middle">Logitech button</text>
   <text x="480" y="82" font-size="13" fill="#555" text-anchor="middle">switches the controller on and off</text>
   <text x="550" y="122" font-weight="bold">START</text>
-  <text x="480" y="452" font-weight="bold" text-anchor="middle">MODE</text>
-  <text x="480" y="470" font-size="13" fill="#d64541" text-anchor="middle">keep its light off</text>
+  <text x="480" y="462" font-weight="bold" text-anchor="middle">MODE</text>
+  <text x="480" y="480" font-size="13" fill="#d64541" text-anchor="middle">keep its light off</text>
 
   <rect x="130" y="548" width="700" height="76" rx="8" fill="#f4f5f7" stroke="#888" stroke-width="1.2"/>
   <text x="480" y="572" text-anchor="middle" font-size="14"><tspan font-weight="bold">MODE's light on</tspan> swaps the left stick with the cross pad. If the left stick</text>

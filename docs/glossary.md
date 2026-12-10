@@ -96,8 +96,8 @@ they appear on the station's screens. If you are new to the exhibit, read
     magnet. See [Flashlight Board Wiring](hardware/flashlight-board-wiring.md).
 
 **Game controller**
-:   A Logitech controller, like a games console's, plugged into the
-    station computer. It starts switched off: press the **Logitech**
+:   A Logitech F310, like a games console's controller, on a cable to
+    the station computer. It starts switched off: press the **Logitech**
     button in its middle. See [Arm Controls](operate/control-the-arm.md#the-game-controller).
 
 **GitHub**
