@@ -28,3 +28,7 @@ A 3D part can come in four forms. Most teachers only need the first.
 | **STEP** | change the part | any CAD program (Onshape, Fusion, FreeCAD) |
 | **PDF drawing** | see sizes, or make it by hand | any PDF reader |
 | **SLDPRT / SLDASM** | edit the original | SolidWorks 2025 or newer |
+
+A **slicer** turns an STL file into instructions for a 3D printer. Each
+part's page suggests a plastic (**PLA**, the most common) and an
+**infill**: how solid the inside is printed, as a percentage.
