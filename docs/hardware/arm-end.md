@@ -91,22 +91,27 @@ plate.
 
 ## Replacement Parts
 
-Every printed part is below. The others are bought.
+Every printed part is below, each with its STL, to print in any slicer
+(Cura, PrusaSlicer, Bambu Studio), and its SolidWorks part, to change
+it. The STLs are in millimetres. The other parts are bought.
 
-| Part | | How many |
-|---|---|---|
-| ![](images/arm-end/part-camera-mount_v4.png){ width="110" } | **camera plate** | 1 |
-| ![](images/arm-end/part-camera-mount-bottom_v1.png){ width="110" } | **flashlight strap** | 1 |
-| ![](images/arm-end/part-cable-reinforce-top_v1.png){ width="110" } | **cable guard** | 1 |
-| ![](images/arm-end/part-cable-reinforce-bottom_v1.png){ width="110" } | **guard clamp bars** | 2 |
-| ![](images/arm-end/part-intermediate-mnt_v1.png){ width="110" } | **tool adapter**, for the lidar and the magnet | 1 for each |
-| ![](images/arm-end/part-lidar-mount_v3.png){ width="110" } | **lidar plate** | 1 |
-| ![](images/arm-end/part-magnet-mnt_v1.png){ width="110" } | **magnet plate** | 1 |
-| ![](images/arm-end/part-magnet_v2.png){ width="110" } | **magnet post**: the magnet fits in its tip | 1 |
+| Part | | How many | Files |
+|---|---|---|---|
+| ![](images/arm-end/part-camera-mount_v4.png){ width="110" } | **camera plate** | 1 | [STL](arm-end-parts/camera-mount_v4.STL), [SolidWorks](arm-end-parts/camera-mount_v4.SLDPRT) |
+| ![](images/arm-end/part-camera-mount-bottom_v1.png){ width="110" } | **flashlight strap** | 1 | [STL](arm-end-parts/camera-mount-bottom_v1.STL), [SolidWorks](arm-end-parts/camera-mount-bottom_v1.SLDPRT) |
+| ![](images/arm-end/part-cable-reinforce-top_v1.png){ width="110" } | **cable guard** | 1 | [STL](arm-end-parts/cable-reinforce-top_v1.STL), [SolidWorks](arm-end-parts/cable-reinforce-top_v1.SLDPRT) |
+| ![](images/arm-end/part-cable-reinforce-bottom_v1.png){ width="110" } | **guard clamp bars** | 2 | [STL](arm-end-parts/cable-reinforce-bottom_v1.STL), [SolidWorks](arm-end-parts/cable-reinforce-bottom_v1.SLDPRT) |
+| ![](images/arm-end/part-intermediate-mnt_v1.png){ width="110" } | **tool adapter**, for the lidar and the magnet | 1 for each | [STL](arm-end-parts/intermediate-mnt_v1.STL), [SolidWorks](arm-end-parts/intermediate-mnt_v1.SLDPRT) |
+| ![](images/arm-end/part-lidar-mount_v3.png){ width="110" } | **lidar plate** | 1 | [STL](arm-end-parts/lidar-mount_v3.STL), [SolidWorks](arm-end-parts/lidar-mount_v3.SLDPRT) |
+| ![](images/arm-end/part-magnet-mnt_v1.png){ width="110" } | **magnet plate** | 1 | [STL](arm-end-parts/magnet-mnt_v1.STL), [SolidWorks](arm-end-parts/magnet-mnt_v1.SLDPRT) |
+| ![](images/arm-end/part-magnet_v2.png){ width="110" } | **magnet post**: the magnet fits in its tip | 1 | [STL](arm-end-parts/magnet_v2.STL), [SolidWorks](arm-end-parts/magnet_v2.SLDPRT) |
 
 **Bought, not printed:** two LEGO Technic pins; hex standoffs, four for the
 camera and four for each tool stack; the screws; the camera; the flashlight
 (a small three-AAA one, its batteries out).
 
-The team's SolidWorks assemblies of the plate are in the code
-repository, in `additional cad/arm end assem/`.
+The team's SolidWorks assemblies of the plate, alone and with the lidar
+or the magnet (`assem_arm-end_empty_v1`, `assem_arm-end_lidar_v1`,
+`assem_arm-end_magnet_v1`), are in the project archive, in
+[`cad/2026-12-11-me4783`](https://github.com/orbital-reach/archive/tree/main/cad/2026-12-11-me4783),
+with every part they use.
