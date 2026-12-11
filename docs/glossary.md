@@ -170,7 +170,8 @@ they appear on the station's screens. If you are new to the exhibit, read
 
 **Payload**
 :   A 3D printed object the arm picks up in a mission: a moon rock, a
-    satellite, a piece of cargo. See [3D Printed Parts](reproduce/parts/index.md).
+    satellite, a piece of cargo. See [Payload Setup](reproduce/payload-setup.md)
+    and [3D Printed Parts](reproduce/parts/index.md).
 
 **PIN** (the station PIN)
 :   A number code that teachers type before the buttons students should

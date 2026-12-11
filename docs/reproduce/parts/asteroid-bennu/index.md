@@ -27,6 +27,11 @@ Bennu is the asteroid the OSIRIS-REx mission visited to collect a sample, its su
 | Material and infill | PLA, 10% infill (recommended) |
 | Colour | Grey |
 
+The file's numbers are **inches**, not the millimetres a slicer expects:
+scale it up 25.4 times (2540%) in the slicer, or choose inches if the
+slicer asks, or it prints about 1.7 mm across. Measured from the file,
+this gives the size above.
+
 ## Station Tag
 
 The station knows this part as **tag 493**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.

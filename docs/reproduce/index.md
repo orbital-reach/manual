@@ -1,14 +1,18 @@
-# Printing Parts & Tags
+# Parts, Posters & Tags
 
-Everything here can be made again by a teacher: printed, 3D printed or cut.
-Each page gives the files to download and how to make it.
+The things in the enclosure, and how a teacher sets them up and makes them
+again: the payloads the arm picks up, the posters on the walls, and the
+tags the cameras recognise. Each page gives the files to download and how
+to make it.
 
 The 3D printed parts are on the [3D Printed Parts](parts/index.md) page, each with
 its files to download. To add one, see [Adding Part Files](add-a-part.md).
 
 | What you can make | File types | Page |
 |---|---|---|
+| Payloads made ready to hang or to pick up (magnets, washers, fishing line), wall pegs and platforms, moon rocks, and the limits a new payload must meet | none: glue, magnets and the printed clips | [Payload Setup](payload-setup.md) |
 | Payloads (the things the arm picks up: moon rocks, satellites) and floor tiles | STL | [3D Printed Parts](parts/index.md) |
+| Backdrop posters for the walls, floor and ceiling, nine sets made, and how to make a new set with an AI assistant | PDF, printed by a print shop | [Backdrop Posters](backdrop-posters.md) |
 | Tags: printed black-and-white squares that let the cameras recognise an object | made by the station | [Object Tags](print-a-tag.md) |
 
 ## File Types { #which-file-do-i-want }

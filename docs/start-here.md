@@ -47,10 +47,10 @@ The enclosure is a box about 2½ feet (75 cm) across inside, with two
 levels:
 
 - **The upper level** is what the cameras show. The arm works here.
-  Posters line the walls, and the floor is covered by a poster or by
+  [Posters](reproduce/backdrop-posters.md) line the walls, and the floor is covered by a poster or by
   3D printed moon tiles. The things the arm picks up are called
   **payloads**. They hang from a wire rack under the ceiling, sit on the
-  floor, or are fixed to the walls.
+  floor, or are fixed to the walls: [Payload Setup](reproduce/payload-setup.md).
 - **The lower level**, under the floor, holds the arm's base and the
   enclosure's electronics: the exhibit's network box (the **router**)
   and three **smart plugs** that the station computer can switch on and

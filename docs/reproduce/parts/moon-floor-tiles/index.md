@@ -64,10 +64,33 @@ Print each tile **flat side down, with no supports**. They fit a 256 mm bed
 (the team printed them on a Bambu P1S, each well under 8 hours; check the
 slicer's time).
 
-## Floor Layout
+## Installing the Floor { #installing-the-floor }
 
-The 4 x 4 grid is 29.5 in square, which leaves 0.25 in at each wall of the
-30 x 30 in floor. L1 to L8 go on the left half, R1 to R8 on the right.
+The 16 tiles are glued into two halves: **L1 to L8** make the left half,
+and **R1 to R8** the right. Installing the floor is setting the two halves
+into the enclosure, onto the wooden floor.
+
+1. **Line up the T-screws.** The wooden floor has four T-screws, and the
+   bottom of the tiles has four plus-shaped pockets that fit over them,
+   two in each half, beside the robot hole. Each T-screw fits only if it
+   lies parallel to one of the enclosure's walls. Turn any that sit at an
+   angle, loosening it a little first if it is stiff. It still holds when
+   loosened a little.
+2. **Put in the left half**, on the left of the enclosure, its edge of the
+   robot hole along the hole in the wooden floor, so that its two pockets
+   drop over the two left T-screws.
+3. **Put in the right half** the same way, against the left half. The
+   terrain is blended at the seam, so it runs on smoothly across the
+   middle: a step there means a half is turned round.
+
+On top of the T-screws, the finished floor has four raised bumps beside
+the robot hole.
+
+## Gluing New Tiles Into Halves { #floor-layout }
+
+To make a new half from printed tiles, lay it out like this, then glue
+the tiles together. The 4 x 4 grid is 29.5 in square, which leaves 0.25 in
+at each wall of the 30 x 30 in floor.
 
 1. Decide which wall is the top (far) wall. Every tile goes with its
    **TOP EDGE** arrow pointing at it.
@@ -78,14 +101,13 @@ The 4 x 4 grid is 29.5 in square, which leaves 0.25 in at each wall of the
    the second row, 5 and 6 in the third, 7 and 8 at the bottom (see the
    picture).
 4. Start with the four centre tiles, **L4, L6, R3 and R5**. Each has a
-   quarter circle cut from its inner corner, and together they make a
-   2.5 in hole. Centre it over the floor's 2.2 in robot hole, about 0.15 in
-   clear all round.
+   rectangle cut from its inner corner, about 77 x 93 mm, and together
+   they leave a hole about 6 x 7.25 in for the arm.
 5. Work outward, each tile in its numbered spot, arrow to the top wall.
 6. Check the seams. Neighbouring edges are blended to the same height, so
    a tile lines up only with its own neighbours: a step at a seam means a
    tile in the wrong spot, or turned.
-7. Even out the gap, about 0.25 in between the tiles and each wall.
+7. Glue the eight tiles of each half together, edge to edge.
 
 ## Station Tag
 

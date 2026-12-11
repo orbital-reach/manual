@@ -27,6 +27,11 @@ OSIRIS-REx is NASA's asteroid sample return spacecraft, sent to collect material
 | Material and infill | PLA, 10% infill (recommended) |
 | Colour | Black |
 
+The file's numbers are **inches**, not the millimetres a slicer expects:
+scale it up 25.4 times (2540%) in the slicer, or choose inches if the
+slicer asks, or it prints about 3 mm long. Measured from the file,
+this gives the size above.
+
 ## Station Tag
 
 The station knows this part as **tag 494**: scanned on a camera tile, it opens a card about it. To print the tag, or change its card: **Options**, then **Objects and tags...** (needs the PIN), then **SAVE TAG AS...**. Stick it on a flat face.

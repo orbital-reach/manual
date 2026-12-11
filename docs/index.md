@@ -68,12 +68,13 @@ teach with it, and how to make new parts yourself.
     mission, and flying the arm with the control panel. Print them for
     the control station.
 
--   :material-printer-3d: **[Printing Parts & Tags](reproduce/index.md)**
+-   :material-printer-3d: **[Parts, Posters & Tags](reproduce/index.md)**
 
     ---
 
-    Files to make things again: the 3D printed things the arm picks up,
-    and the printed tags the cameras recognise.
+    Setting up the things the arm picks up, and files to make them
+    again; the backdrop posters; and the printed tags the cameras
+    recognise.
 
 -   :material-cog: **[Hardware Docs](hardware/index.md)**
 

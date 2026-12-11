@@ -15,6 +15,8 @@ there for:
 - **Network**: which computer is at which address, which cable goes
   where, the Wi-Fi's name, and where the passwords are kept (never the
   passwords themselves)
+- **Teacher Guides**: the guides the team wrote for teachers, as handed
+  over, with photos. What in them is still true is in this manual
 - **Reports**, and folders for how parts were **made and put together**,
   the original **CAD** files, and **photos and videos** of the build
 

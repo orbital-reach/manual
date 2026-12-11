@@ -114,8 +114,9 @@ supply, which nothing else on the panel uses.
     - **The glass fuse** on the output board, which the 12 V passes
       through (see [Panel Power](../hardware/control-panel-wiring.md#panel-power)).
       If the thin wire inside it is broken, or the glass is blackened,
-      the fuse has blown. Replace it with one of the same rating, which
-      is printed on one of its metal ends.
+      the fuse has blown. Replace it with the same kind: **3 A
+      slow-blow, 5 x 20 mm**, as the builders' schematic gives it. The
+      rating is also printed on one of its metal ends.
 4. **Close the panel**, switch surge protector A on, and turn switch 1 to
    ON.
 
@@ -142,7 +143,8 @@ When one switch, button, stick or slider on the panel does nothing:
 If it works on the screen but not from the panel, the panel's part or its
 wiring may be faulty. Carry on with the screen or the game controller, and
 tell whoever looks after the station which part it is, by its number on
-the [Control Panel](../operate/control-panel.md#index) page.
+the [Control Panel](../operate/control-panel.md#index) page. Replacing a
+part: [Control Panel Part Replacement](../maintain/replace-panel-parts.md).
 
 Which pin each part is on, and the programs that check them all:
 [Control Panel Wiring](../hardware/control-panel-wiring.md).

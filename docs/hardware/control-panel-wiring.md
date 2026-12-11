@@ -98,6 +98,16 @@ schematic and the tables below**:
    after the drawing, and a repair on 2026-12-04 moved switches 2, 4 and
    6. The tables below were measured on the panel.
 
+The builders later drew the panel in KiCad too (revision 4, dated
+2026-12-10; its PDF is in the project's
+[archive](https://github.com/orbital-reach/archive/tree/main/diagrams#control-panel)).
+It agrees with points 1, 2 and 4 above, and names the controls only by
+number, so the tables below still say which part is where. It also gives
+three things this schematic leaves open: the fuse, F1, is 3 A slow-blow,
+5 x 20 mm; GPIO 18 goes to every 74HC595's enable (pin 13), with a 10 kΩ
+resistor up to 3.3 V; and each MAX7219's current resistor (ISET) is
+68 kΩ.
+
 ## Raspberry Pi Pins
 
 Each pin is given two ways: as the number the software uses (**GPIO 17**)
@@ -117,7 +127,7 @@ pins come out on a red breakout board printed with each GPIO name.
 | 11 | GPIO 17 | output board: the data into the first chip, OR1 |
 | 13 | GPIO 27 | output board: every 74HC595's clock |
 | 15 | GPIO 22 | output board: every 74HC595's latch |
-| 12 | GPIO 18 | output board: the 74HC595s' enable, as the panel's program uses it |
+| 12 | GPIO 18 | output board: the 74HC595s' enable, as the panel's program uses it; in the builders' KiCad drawing, every 74HC595's pin 13, with a 10 kΩ resistor up to 3.3 V |
 | 19 | GPIO 10 | through the 74HCT125 to MAX1's data in |
 | 23 | GPIO 11 | through the 74HCT125 to every MAX7219's clock |
 | 24 | GPIO 8 | through the 74HCT125 to every MAX7219's load |
@@ -219,7 +229,7 @@ SPEED display, one segment did not light in a 4 and one in a 7.
 |---|---|---|
 | 3.3 V | the 74HC165s and their resistors, the ADC, the sliders, the ROTATE knob and the 74HC595s | the Pi's 3.3 V pin (pin 1) |
 | 5 V | the 74HCT125 and the three MAX7219s, through the output board's terminal marked "+5.5V" | the Pi's 5 V pins (2 and 4) |
-| 12 V | the lights only, through a glass fuse on the output board | the panel's own 12 V supply, on its power cable |
+| 12 V | the lights only, through a glass fuse on the output board: 3 A slow-blow, 5 x 20 mm | the panel's own 12 V supply, on its power cable |
 | the Pi | everything above but the lights | its own 5 V supply, into its micro-USB socket |
 
 **Both supplies, the Pi's and the 12 V one, plug into surge protector A**
