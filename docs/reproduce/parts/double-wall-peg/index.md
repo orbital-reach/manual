@@ -17,6 +17,10 @@ The peg that hangs things on the enclosure wall. Wall-mounted parts, such as the
 | File | Use it to | Size |
 |---|---|---|
 | [`double peg for wall v4 +.05.STL`](double%20peg%20for%20wall%20v4%20%2B.05.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 355 KB |
+| [`double peg for wall v4 +.05.STEP`](double%20peg%20for%20wall%20v4%20%2B.05.STEP) | change it, in any CAD program (Onshape, Fusion, FreeCAD) | 73 KB |
+| [`double peg for wall v4 +.05.pdf`](double%20peg%20for%20wall%20v4%20%2B.05.pdf) | see its sizes, or make it by hand | 81 KB |
+| [`double peg for wall v4 +.05.SLDPRT`](double%20peg%20for%20wall%20v4%20%2B.05.SLDPRT) | edit the original part, in SolidWorks | 117 KB |
+| [`double peg for wall v4 +.05.SLDDRW`](double%20peg%20for%20wall%20v4%20%2B.05.SLDDRW) | edit the original drawing, in SolidWorks | 158 KB |
 <!-- /parts:files -->
 
 ## Printing

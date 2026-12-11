@@ -18,6 +18,10 @@ What hangs payloads from the ceiling: it snaps onto the metal grate with no tool
 | File | Use it to | Size |
 |---|---|---|
 | [`payload clip v3.225-225.STL`](payload%20clip%20v3.225-225.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 23 KB |
+| [`payload clip v3.225-225.STEP`](payload%20clip%20v3.225-225.STEP) | change it, in any CAD program (Onshape, Fusion, FreeCAD) | 38 KB |
+| [`payload clip v3.225-225.pdf`](payload%20clip%20v3.225-225.pdf) | see its sizes, or make it by hand | 87 KB |
+| [`payload clip v3.225-225.SLDPRT`](payload%20clip%20v3.225-225.SLDPRT) | edit the original part, in SolidWorks | 93 KB |
+| [`payload clip v3.225-225.SLDDRW`](payload%20clip%20v3.225-225.SLDDRW) | edit the original drawing, in SolidWorks | 114 KB |
 <!-- /parts:files -->
 
 ## Printing

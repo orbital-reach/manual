@@ -17,6 +17,10 @@ The team's end effector that holds an electromagnet on the arm. Instead of squee
 | File | Use it to | Size |
 |---|---|---|
 | [`electromagnet end effector 5.STL`](electromagnet%20end%20effector%205.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 138 KB |
+| [`electromagnet end effector 5.STEP`](electromagnet%20end%20effector%205.STEP) | change it, in any CAD program (Onshape, Fusion, FreeCAD) | 125 KB |
+| [`electromagnet end effector 5.pdf`](electromagnet%20end%20effector%205.pdf) | see its sizes, or make it by hand | 87 KB |
+| [`electromagnet end effector 5.SLDPRT`](electromagnet%20end%20effector%205.SLDPRT) | edit the original part, in SolidWorks | 147 KB |
+| [`electromagnet end effector 5.SLDDRW`](electromagnet%20end%20effector%205.SLDDRW) | edit the original drawing, in SolidWorks | 155 KB |
 <!-- /parts:files -->
 
 ## Printing

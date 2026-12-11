@@ -17,6 +17,10 @@ The piece that mates with the [double wall peg](../double-wall-peg/index.md): it
 | File | Use it to | Size |
 |---|---|---|
 | [`female wall mount.STL`](female%20wall%20mount.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 4 KB |
+| [`female wall mount.STEP`](female%20wall%20mount.STEP) | change it, in any CAD program (Onshape, Fusion, FreeCAD) | 50 KB |
+| [`female wall mount.pdf`](female%20wall%20mount.pdf) | see its sizes, or make it by hand | 87 KB |
+| [`female wall mount.SLDPRT`](female%20wall%20mount.SLDPRT) | edit the original part, in SolidWorks | 69 KB |
+| [`female wall mount.SLDDRW`](female%20wall%20mount.SLDDRW) | edit the original drawing, in SolidWorks | 104 KB |
 <!-- /parts:files -->
 
 ## Printing

@@ -17,6 +17,10 @@ Hangs on the wall as a starting or ending place for payloads. Several side by si
 | File | Use it to | Size |
 |---|---|---|
 | [`wall platform v2.STL`](wall%20platform%20v2.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 5 KB |
+| [`wall platform v2.STEP`](wall%20platform%20v2.STEP) | change it, in any CAD program (Onshape, Fusion, FreeCAD) | 59 KB |
+| [`wall platform v2.pdf`](wall%20platform%20v2.pdf) | see its sizes, or make it by hand | 81 KB |
+| [`wall platform v2.SLDPRT`](wall%20platform%20v2.SLDPRT) | edit the original part, in SolidWorks | 84 KB |
+| [`wall platform v2.SLDDRW`](wall%20platform%20v2.SLDDRW) | edit the original drawing, in SolidWorks | 109 KB |
 <!-- /parts:files -->
 
 ## Printing

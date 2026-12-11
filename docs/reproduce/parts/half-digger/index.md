@@ -17,6 +17,10 @@ One half of the clamshell digger: two curved scoop halves close together to pick
 | File | Use it to | Size |
 |---|---|---|
 | [`half digger 3.0.STL`](half%20digger%203.0.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 33 KB |
+| [`half digger 3.0.STEP`](half%20digger%203.0.STEP) | change it, in any CAD program (Onshape, Fusion, FreeCAD) | 63 KB |
+| [`half digger 3.0.pdf`](half%20digger%203.0.pdf) | see its sizes, or make it by hand | 91 KB |
+| [`half digger 3.0.SLDPRT`](half%20digger%203.0.SLDPRT) | edit the original part, in SolidWorks | 100 KB |
+| [`half digger 3.0.SLDDRW`](half%20digger%203.0.SLDDRW) | edit the original drawing, in SolidWorks | 129 KB |
 <!-- /parts:files -->
 
 ## Printing

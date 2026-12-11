@@ -17,6 +17,10 @@ Drops through the hole in the [payload clip](../payload-clip/index.md) and holds
 | File | Use it to | Size |
 |---|---|---|
 | [`fishing line clip v3.STL`](fishing%20line%20clip%20v3.STL) | 3D print it (in any slicer: Cura, PrusaSlicer, Bambu Studio) | 41 KB |
+| [`fishing line clip v3.STEP`](fishing%20line%20clip%20v3.STEP) | change it, in any CAD program (Onshape, Fusion, FreeCAD) | 35 KB |
+| [`fishing line clip v3.pdf`](fishing%20line%20clip%20v3.pdf) | see its sizes, or make it by hand | 77 KB |
+| [`fishing line clip v3.SLDPRT`](fishing%20line%20clip%20v3.SLDPRT) | edit the original part, in SolidWorks | 93 KB |
+| [`fishing line clip v3.SLDDRW`](fishing%20line%20clip%20v3.SLDDRW) | edit the original drawing, in SolidWorks | 114 KB |
 <!-- /parts:files -->
 
 ## Printing
