@@ -46,20 +46,26 @@ the printed top.
 
 ### Buying Replacement Controls { #buying }
 
-What the builders bought, from their parts list. **The panel's lights run
-on 12 V:** where a listing offers more than one voltage, choose 12 V.
+What the project bought for the panel, from its purchase log. **The
+panel's lights run on 12 V:** where a listing offers more than one
+voltage, choose 12 V. Where a part was bought from more than one listing,
+open each and choose the one that looks like the part you are replacing.
 
-| Part | On the panel | Comes in packs of | Where to buy |
-|---|---|---|---|
-| Key switch | switch 1 (OFF / ON) | 1 | [Amazon](https://www.amazon.com/22mm-Key-Switch-Position-380V/dp/B07L5D7TXF) |
-| Toggle switch with safety cover | switches 2 to 6 | 1 | [Amazon](https://www.amazon.com/Nilight-90014E-Rocker-Toggle-Warranty/dp/B07QKFD7Z7) |
-| Round lit push button | buttons 7 to 10, 15 and 16 | 5 | [Amazon](https://www.amazon.com/Arcity-Illuminated-Microswtich-Raspberry-Multi-Colored/dp/B08CMQPBT9) |
-| Square lit push button | buttons 11 to 13 | 5 | [Amazon](https://www.amazon.com/Switches-Illuminated-Momentary-Latching-Button/dp/B08CDPGC87) |
-| 3-position lit knob | knobs 17 and 18 | 1 | [Amazon](https://www.amazon.com/dp/B09MYXKVC3) |
-| Rotary knob (a rotary encoder) | ROTATE (19) | 5 | [Amazon](https://www.amazon.com/dp/B07WZF1TXX) |
-| Arcade stick, with its ball top | sticks 20 to 22 | 1 | [Amazon](https://www.amazon.com/EG-STARTS-Arcade-Classic-Competition/dp/B01N2G0H1T) |
-| Slider, 60 mm | sliders 23 to 25 | 5 | [Amazon](https://www.amazon.com/Heyiarbeit-Potentiometer-Electronic-Variable-Resistors/dp/B09D7P3RWZ) |
-| Indicator light, 8 mm | lights A to J | 5 | [Amazon](https://www.amazon.com/Gebildet-3V-4-5V-5V-6V-7-5V-9VDC-Indicator-Waterproof-Directional/dp/B09L7W7HKL) |
+| Part | On the panel | Where to buy |
+|---|---|---|
+| Key switch | switch 1 (OFF / ON) | [Amazon](https://www.amazon.com/dp/B0BFGGK856) |
+| Toggle switch, and its safety cover | switches 2 to 6 | Amazon: [switch](https://www.amazon.com/dp/B07WW3WW3F), [cover](https://www.amazon.com/dp/B07L2S38JT) |
+| Lit push button, round or square | buttons 7 to 16 | Amazon, four listings: [1](https://www.amazon.com/dp/B0BVP2P8CT), [2](https://www.amazon.com/dp/B07XYXSCGM), [3](https://www.amazon.com/dp/B07WNFG3N7), [4](https://www.amazon.com/dp/B09BKXXRD4) |
+| 3-position lit knob | knobs 17 and 18 | [Amazon](https://www.amazon.com/dp/B09MYXKVC3) |
+| Rotary knob (a rotary encoder) | ROTATE (19) | [Amazon](https://www.amazon.com/dp/B07WZF1TXX) |
+| Arcade stick, with its ball top | sticks 20 to 22 | [Amazon](https://www.amazon.com/EG-STARTS-Arcade-Classic-Competition/dp/B01N2G0H1T) |
+| Slider, 60 mm | sliders 23 to 25 | [Amazon](https://www.amazon.com/Heyiarbeit-Potentiometer-Electronic-Variable-Resistors/dp/B09D7P3RWZ) |
+| Indicator light | lights A to J | Amazon: [blue](https://www.amazon.com/dp/B0D3SWQQ64), [red](https://www.amazon.com/dp/B0D3T1PF6W) |
+
+Every other part the project bought, the panel's chips and displays
+among them, is in its purchase log, with a link for each: in the
+project's archive, under fabrication (see
+[Project Records](../records/index.md#archive)).
 
 ### Files for the Cover, Top and Shelf { #files }
 

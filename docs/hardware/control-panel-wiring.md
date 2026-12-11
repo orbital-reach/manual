@@ -218,7 +218,9 @@ its chip's ULN2803, which connects it to ground to light it.
 
 The three MAX7219 chips are chained: the Pi's data goes to MAX1 first,
 through the 74HCT125, which turns the Pi's 3.3 V signals into the 5 V the
-chips need.
+chips need. The project bought an SN74AHCT125N (a 74AHCT125) for it,
+where the builders' drawings name a 74HCT125: either works here, because
+both read 2 V or more as high when powered at 5 V.
 
 | Chip | Display |
 |---|---|

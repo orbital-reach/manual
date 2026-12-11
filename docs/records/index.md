@@ -17,6 +17,8 @@ there for:
   passwords themselves)
 - **Teacher Guides**: the guides the team wrote for teachers, as handed
   over, with photos. What in them is still true is in this manual
+- **Purchases**: the project's purchase log, with every part it bought,
+  where from and what it cost
 - **Reports**, and folders for how parts were **made and put together**,
   the original **CAD** files, and **photos and videos** of the build
 
