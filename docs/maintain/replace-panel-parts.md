@@ -248,3 +248,7 @@ are in the project's archive:
 Every file for building a new panel box (its walls, top, rails, clear
 cover, printed top and shelf, and a 3D model of it) is there too:
 [Control Panel Build Files](https://github.com/orbital-reach/archive/tree/main/fabrication/2026-12-11-control-panel-build-files).
+So are drawings of the box, with every hole's place and size (useful
+when a new control needs a different hole), and a SolidWorks model of it:
+[Control Panel Drawings](https://github.com/orbital-reach/archive/blob/main/fabrication/2026-12-11-control-panel-mechanical-drawings.pdf)
+and [Control Panel Box CAD](https://github.com/orbital-reach/archive/tree/main/cad/2026-12-11-control-panel-box).
