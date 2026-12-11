@@ -46,10 +46,10 @@ full size**, then zoom in (++ctrl+plus++). The PDF below holds all five.
 
 | File | What it is for | Size |
 |---|---|---|
-| [`control-panel-schematic.pdf`](control-panel-schematic/control-panel-schematic.pdf) | All five pages: read, zoom into or print (A3) in any PDF reader | 519 KB |
+| [`control-panel-schematic.pdf`](control-panel-schematic/control-panel-schematic.pdf) | All five pages: read, zoom into or print (A3) in any PDF reader | 520 KB |
 | [`control-panel.kicad_pro`](control-panel-schematic/control-panel.kicad_pro) | The KiCad project: open this one in KiCad | 1 KB |
 | [`control-panel.kicad_sch`](control-panel-schematic/control-panel.kicad_sch) | Page 1, Overview | 53 KB |
-| [`input-board.kicad_sch`](control-panel-schematic/input-board.kicad_sch) | Page 2, Input Board | 141 KB |
+| [`input-board.kicad_sch`](control-panel-schematic/input-board.kicad_sch) | Page 2, Input Board | 142 KB |
 | [`panel-controls.kicad_sch`](control-panel-schematic/panel-controls.kicad_sch) | Page 3, Controls | 83 KB |
 | [`output-lights.kicad_sch`](control-panel-schematic/output-lights.kicad_sch) | Page 4, Lights | 105 KB |
 | [`output-displays.kicad_sch`](control-panel-schematic/output-displays.kicad_sch) | Page 5, Displays | 135 KB |
@@ -103,11 +103,12 @@ The builders later drew the panel in KiCad too (revision 4, dated
 [archive](https://github.com/orbital-reach/archive/tree/main/diagrams#control-panel)).
 It agrees with points 1, 2 and 4 above, and names the controls only by
 number, so the tables below still say which part is where. The schematic
-takes four things from it: the fuse, F1, is 3 A slow-blow, 5 x 20 mm;
+takes five things from it: the fuse, F1, is 3 A slow-blow, 5 x 20 mm;
 GPIO 18 goes to every 74HC595's enable (pin 13), with a 10 kΩ resistor up
 to 3.3 V, where the hand drawing put the enables on ground; each MAX7219's
-current resistor (ISET) is 68 kΩ; and the ROTATE knob's CLK is on IR1.B
-and its DT on IR1.C.
+current resistor (ISET) is 68 kΩ; the ROTATE knob's CLK is on IR1.B and
+its DT on IR1.C; and the ADC's ADDR pin is on ground, which the hand
+drawing does not show.
 
 ## Raspberry Pi Pins
 

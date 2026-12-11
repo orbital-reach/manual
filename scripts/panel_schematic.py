@@ -28,7 +28,8 @@ the panel up to 2026-12-04, and the station's map of it (panel.yaml). The
 second version adds, from the builders' KiCad drawing (revision 4,
 2026-12-10): the fuse's rating, GPIO 18 to every 74HC595's ~OE with its
 10 kOhm pull-up (the hand drawing had ~OE on GND), the MAX7219s' 68 kOhm
-ISET resistors, and which of the encoder's pins is CLK.
+ISET resistors, which of the encoder's pins is CLK, and the ADC's ADDR
+on GND (the hand drawing does not show ADDR).
 Every connection is in the tables below, and check_netlist() compares them
 with the netlist KiCad makes from the drawn schematic.
 """
@@ -544,13 +545,13 @@ def input_board(s):
     s.to(adc, '2', 'GND')
     s.to(adc, '3', 'ADC_SCL', shape='input')
     s.to(adc, '4', 'ADC_SDA')
-    s.to(adc, '5', None)
+    s.to(adc, '5', 'GND')                    # ADDR, from the builders' KiCad drawing (rev 4)
     s.to(adc, '6', None)
     s.to(adc, '7', 'SLIDER_SPEED', shape='input')
     s.to(adc, '8', 'SLIDER_LIGHTS', shape='input')
     s.to(adc, '9', 'SLIDER_AUDIO', shape='input')
     s.to(adc, '10', None)
-    s.text("Read at I2C address 0x48.\nADDR, ALRT and A3: not wired.", 109.22, 201.93)
+    s.text("Read at I2C address 0x48: ADDR on GND,\nas in the builders' KiCad drawing (rev 4).\nALRT and A3: not wired.", 109.22, 201.93)
 
 
 def controls(s):

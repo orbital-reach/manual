@@ -1263,7 +1263,7 @@
   (symbol (lib_id "power:GND") (at 53.34 62.23 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid e6665d9a-4b0a-55d2-89fe-0162ccc5d303)
-    (property "Reference" "#PWR076" (at 53.34 62.23 0)
+    (property "Reference" "#PWR077" (at 53.34 62.23 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 53.34 67.31 0)
@@ -1278,7 +1278,7 @@
     (pin "1" (uuid 046c56d9-b7f9-5684-8cda-579c208e9b0c))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR076") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR077") (unit 1))
       )
     )
   )
@@ -1328,7 +1328,7 @@
   (symbol (lib_id "power:GND") (at 53.34 85.09 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 9606f9d9-f0f5-597e-a395-fb79d0a67e18)
-    (property "Reference" "#PWR077" (at 53.34 85.09 0)
+    (property "Reference" "#PWR078" (at 53.34 85.09 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 53.34 90.17 0)
@@ -1343,7 +1343,7 @@
     (pin "1" (uuid 1c7a2a74-bde3-528b-a8af-3de4c5e5e569))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR077") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR078") (unit 1))
       )
     )
   )
@@ -1393,7 +1393,7 @@
   (symbol (lib_id "power:GND") (at 53.34 107.95 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 77234296-8f48-54b4-a59c-8dc86a66cb51)
-    (property "Reference" "#PWR078" (at 53.34 107.95 0)
+    (property "Reference" "#PWR079" (at 53.34 107.95 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 53.34 113.03 0)
@@ -1408,7 +1408,7 @@
     (pin "1" (uuid ea1b8511-72f7-5bc0-9914-0353d270b1ca))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR078") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR079") (unit 1))
       )
     )
   )
@@ -1462,7 +1462,7 @@
   (symbol (lib_id "power:+5V") (at 53.34 133.35 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid c3a46883-d06d-592d-bd3e-6235d33a00f7)
-    (property "Reference" "#PWR079" (at 53.34 133.35 90)
+    (property "Reference" "#PWR080" (at 53.34 133.35 90)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 59.817 133.35 90)
@@ -1477,7 +1477,7 @@
     (pin "1" (uuid c675f868-f89f-5451-8a18-805d3593e0ae))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR079") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR080") (unit 1))
       )
     )
   )
@@ -1488,7 +1488,7 @@
   (symbol (lib_id "power:GND") (at 43.18 124.46 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid b305c1a7-aa44-5f76-a04e-70303d9af731)
-    (property "Reference" "#PWR080" (at 43.18 124.46 0)
+    (property "Reference" "#PWR081" (at 43.18 124.46 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 43.18 129.54 0)
@@ -1503,7 +1503,7 @@
     (pin "1" (uuid 029fa571-986e-5f0f-aa1d-3903a070cb25))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR080") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR081") (unit 1))
       )
     )
   )
@@ -1534,7 +1534,7 @@
   (symbol (lib_id "power:+5V") (at 27.94 139.7 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid a2991704-45f2-599a-8cf6-27b4f6abf6fd)
-    (property "Reference" "#PWR081" (at 27.94 139.7 0)
+    (property "Reference" "#PWR082" (at 27.94 139.7 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 27.94 135.89 0)
@@ -1549,14 +1549,14 @@
     (pin "1" (uuid c66d26bc-66e3-582e-9446-6d278a698b67))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR081") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR082") (unit 1))
       )
     )
   )
   (symbol (lib_id "power:GND") (at 27.94 165.1 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 4bcf8844-21d0-5e22-8b21-32e8eff9b4f8)
-    (property "Reference" "#PWR082" (at 27.94 165.1 0)
+    (property "Reference" "#PWR083" (at 27.94 165.1 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 27.94 170.18 0)
@@ -1571,7 +1571,7 @@
     (pin "1" (uuid 82ff88e5-1b04-561c-81a6-a9e8b0217144))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR082") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR083") (unit 1))
       )
     )
   )
@@ -1668,7 +1668,7 @@
   (symbol (lib_id "power:+5V") (at 140.97 50.8 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 90235172-56e4-56f9-a69a-0118d3bd714a)
-    (property "Reference" "#PWR083" (at 140.97 50.8 0)
+    (property "Reference" "#PWR084" (at 140.97 50.8 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 140.97 46.99 0)
@@ -1683,14 +1683,14 @@
     (pin "1" (uuid 9c3e936f-9dc2-5c72-87a9-6ec686c516cc))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR083") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR084") (unit 1))
       )
     )
   )
   (symbol (lib_id "power:GND") (at 140.97 101.6 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid e6c9383d-85ed-545a-b578-64001bfda6a1)
-    (property "Reference" "#PWR084" (at 140.97 101.6 0)
+    (property "Reference" "#PWR085" (at 140.97 101.6 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 140.97 106.68 0)
@@ -1705,7 +1705,7 @@
     (pin "1" (uuid 83b77ac0-284d-5ae1-9789-e4b067c56a7e))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR084") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR085") (unit 1))
       )
     )
   )
@@ -1743,7 +1743,7 @@
   (symbol (lib_id "power:+5V") (at 118.11 55.88 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 482cf5d8-aec0-5e68-b0c1-6101f7cb8bd6)
-    (property "Reference" "#PWR085" (at 118.11 55.88 0)
+    (property "Reference" "#PWR086" (at 118.11 55.88 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 118.11 52.07 0)
@@ -1758,7 +1758,7 @@
     (pin "1" (uuid 8b7c92b2-b3e6-5b72-b53c-eeda03357337))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR085") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR086") (unit 1))
       )
     )
   )
@@ -1811,7 +1811,7 @@
   (symbol (lib_id "power:+5V") (at 105.41 72.39 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 2767e8b6-ef1b-5dba-a815-c7cee7505aef)
-    (property "Reference" "#PWR086" (at 105.41 72.39 0)
+    (property "Reference" "#PWR087" (at 105.41 72.39 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 105.41 68.58 0)
@@ -1826,14 +1826,14 @@
     (pin "1" (uuid 5e2eeeae-ed34-5bb9-96f4-6e39c9cc1cc6))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR086") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR087") (unit 1))
       )
     )
   )
   (symbol (lib_id "power:GND") (at 105.41 80.01 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 2a0cbfc6-6d4b-5530-9269-c93fe331bf10)
-    (property "Reference" "#PWR087" (at 105.41 80.01 0)
+    (property "Reference" "#PWR088" (at 105.41 80.01 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 105.41 85.09 0)
@@ -1848,14 +1848,14 @@
     (pin "1" (uuid fba2ba9c-d6b0-57a7-bd1f-22113c5751bf))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR087") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR088") (unit 1))
       )
     )
   )
   (symbol (lib_id "power:+5V") (at 115.57 72.39 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 520fe1db-12a0-5faa-a457-ee272e29fc97)
-    (property "Reference" "#PWR088" (at 115.57 72.39 0)
+    (property "Reference" "#PWR089" (at 115.57 72.39 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 115.57 68.58 0)
@@ -1870,14 +1870,14 @@
     (pin "1" (uuid 59c489ad-1cac-587a-a831-89d04a2e014d))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR088") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR089") (unit 1))
       )
     )
   )
   (symbol (lib_id "power:GND") (at 115.57 80.01 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 22d46628-09e5-5ed5-8d6e-e4ea0ffdea3b)
-    (property "Reference" "#PWR089" (at 115.57 80.01 0)
+    (property "Reference" "#PWR090" (at 115.57 80.01 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 115.57 85.09 0)
@@ -1892,7 +1892,7 @@
     (pin "1" (uuid 7b1232a9-37aa-5552-a165-a7f6f15a61c1))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR089") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR090") (unit 1))
       )
     )
   )
@@ -2360,7 +2360,7 @@
   (symbol (lib_id "power:+5V") (at 140.97 125.73 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 6c3c5d0d-585f-5681-89a4-809e7fd60e4a)
-    (property "Reference" "#PWR090" (at 140.97 125.73 0)
+    (property "Reference" "#PWR091" (at 140.97 125.73 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 140.97 121.92 0)
@@ -2375,14 +2375,14 @@
     (pin "1" (uuid 078ff58a-5e41-57b8-9453-cdf6a61ffd60))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR090") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR091") (unit 1))
       )
     )
   )
   (symbol (lib_id "power:GND") (at 140.97 176.53 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 37b4bb97-d843-574a-9ea8-0ca37b001ffc)
-    (property "Reference" "#PWR091" (at 140.97 176.53 0)
+    (property "Reference" "#PWR092" (at 140.97 176.53 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 140.97 181.61 0)
@@ -2397,7 +2397,7 @@
     (pin "1" (uuid bc23b0c8-8fae-5481-85de-cb8e6c35869f))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR091") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR092") (unit 1))
       )
     )
   )
@@ -2435,7 +2435,7 @@
   (symbol (lib_id "power:+5V") (at 118.11 130.81 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid bbd5650c-55ca-5e1d-90d0-39bad013ce36)
-    (property "Reference" "#PWR092" (at 118.11 130.81 0)
+    (property "Reference" "#PWR093" (at 118.11 130.81 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 118.11 127 0)
@@ -2450,7 +2450,7 @@
     (pin "1" (uuid 1f41c5ab-103d-529a-b2a3-9aaf7c633ea5))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR092") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR093") (unit 1))
       )
     )
   )
@@ -2503,7 +2503,7 @@
   (symbol (lib_id "power:+5V") (at 105.41 147.32 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 4528717f-af5b-54d3-919f-49ef40c96807)
-    (property "Reference" "#PWR093" (at 105.41 147.32 0)
+    (property "Reference" "#PWR094" (at 105.41 147.32 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 105.41 143.51 0)
@@ -2518,14 +2518,14 @@
     (pin "1" (uuid 7f97f550-8ab2-523b-9230-26752483fd6e))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR093") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR094") (unit 1))
       )
     )
   )
   (symbol (lib_id "power:GND") (at 105.41 154.94 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 740490ce-c6ae-5f54-801a-681432bb264b)
-    (property "Reference" "#PWR094" (at 105.41 154.94 0)
+    (property "Reference" "#PWR095" (at 105.41 154.94 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 105.41 160.02 0)
@@ -2540,14 +2540,14 @@
     (pin "1" (uuid 76313bdd-6d8f-5f66-8e1f-51d95fa64fc0))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR094") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR095") (unit 1))
       )
     )
   )
   (symbol (lib_id "power:+5V") (at 115.57 147.32 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid e072a08d-6e70-5069-8618-712ffead0e86)
-    (property "Reference" "#PWR095" (at 115.57 147.32 0)
+    (property "Reference" "#PWR096" (at 115.57 147.32 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 115.57 143.51 0)
@@ -2562,14 +2562,14 @@
     (pin "1" (uuid 3b75ab0b-35e7-5085-82f0-531df5772190))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR095") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR096") (unit 1))
       )
     )
   )
   (symbol (lib_id "power:GND") (at 115.57 154.94 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 6f8c6e70-5e0c-52af-adc5-8c98774e03e2)
-    (property "Reference" "#PWR096" (at 115.57 154.94 0)
+    (property "Reference" "#PWR097" (at 115.57 154.94 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 115.57 160.02 0)
@@ -2584,7 +2584,7 @@
     (pin "1" (uuid e6f1e9f3-0738-5ec6-a05b-c531617f9b1a))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR096") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR097") (unit 1))
       )
     )
   )
@@ -3045,7 +3045,7 @@
   (symbol (lib_id "power:+5V") (at 140.97 200.66 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid b7ae589c-9d6d-5149-8bb3-b3faa245b82e)
-    (property "Reference" "#PWR097" (at 140.97 200.66 0)
+    (property "Reference" "#PWR098" (at 140.97 200.66 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 140.97 196.85 0)
@@ -3060,14 +3060,14 @@
     (pin "1" (uuid 74993638-1ddc-5f97-8b17-2794dde96785))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR097") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR098") (unit 1))
       )
     )
   )
   (symbol (lib_id "power:GND") (at 140.97 251.46 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid ebd91a95-ff4c-5f28-8dfc-9dd95bd90b3a)
-    (property "Reference" "#PWR098" (at 140.97 251.46 0)
+    (property "Reference" "#PWR099" (at 140.97 251.46 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 140.97 256.54 0)
@@ -3082,7 +3082,7 @@
     (pin "1" (uuid 8d8baf5d-8fb0-5aaa-bad1-a20482439301))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR098") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR099") (unit 1))
       )
     )
   )
@@ -3120,7 +3120,7 @@
   (symbol (lib_id "power:+5V") (at 118.11 205.74 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid f80a1395-0888-530b-9d47-a2ef9682a098)
-    (property "Reference" "#PWR099" (at 118.11 205.74 0)
+    (property "Reference" "#PWR100" (at 118.11 205.74 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 118.11 201.93 0)
@@ -3135,7 +3135,7 @@
     (pin "1" (uuid ad8227e8-8ef4-52ef-aa2b-2a41e397740e))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR099") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR100") (unit 1))
       )
     )
   )
@@ -3188,7 +3188,7 @@
   (symbol (lib_id "power:+5V") (at 105.41 222.25 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 78dc02b6-ca5a-5b08-81c9-2dfbfe9a75e1)
-    (property "Reference" "#PWR100" (at 105.41 222.25 0)
+    (property "Reference" "#PWR101" (at 105.41 222.25 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 105.41 218.44 0)
@@ -3203,14 +3203,14 @@
     (pin "1" (uuid eecd5896-af22-596d-872c-f558bce3217c))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR100") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR101") (unit 1))
       )
     )
   )
   (symbol (lib_id "power:GND") (at 105.41 229.87 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid c808bd3e-373f-5921-9ad5-5d1c80f3f5ba)
-    (property "Reference" "#PWR101" (at 105.41 229.87 0)
+    (property "Reference" "#PWR102" (at 105.41 229.87 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 105.41 234.95 0)
@@ -3225,14 +3225,14 @@
     (pin "1" (uuid f4258fb6-1d76-51f8-b551-77827388ba4e))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR101") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR102") (unit 1))
       )
     )
   )
   (symbol (lib_id "power:+5V") (at 115.57 222.25 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 614f8c5f-4c64-592e-a291-aecf46001759)
-    (property "Reference" "#PWR102" (at 115.57 222.25 0)
+    (property "Reference" "#PWR103" (at 115.57 222.25 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "+5V" (at 115.57 218.44 0)
@@ -3247,14 +3247,14 @@
     (pin "1" (uuid cecb0ebb-efe1-5198-b58e-6ca183471a7e))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR102") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR103") (unit 1))
       )
     )
   )
   (symbol (lib_id "power:GND") (at 115.57 229.87 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid d3b20c8e-df5c-5d01-a0c6-71e7914efa5f)
-    (property "Reference" "#PWR103" (at 115.57 229.87 0)
+    (property "Reference" "#PWR104" (at 115.57 229.87 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
     (property "Value" "GND" (at 115.57 234.95 0)
@@ -3269,7 +3269,7 @@
     (pin "1" (uuid 60f6dac0-4e89-54ab-9eea-07fd7d0d70ba))
     (instances
       (project "control-panel"
-        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR103") (unit 1))
+        (path "/19047a6c-ced7-59c9-b555-a50819de6d82/dbf926f7-ec55-5d6d-9757-8d2aee3f67f9" (reference "#PWR104") (unit 1))
       )
     )
   )
