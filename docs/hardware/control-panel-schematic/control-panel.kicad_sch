@@ -1089,7 +1089,7 @@
       )
     )
   )
-  (text "J1: the cable from the lights' own 12 V supply, which plugs into surge protector A under the control station.\n12 V feeds the panel's lights only, through F1, a 3 A slow-blow glass fuse, 5 x 20 mm. 12 V- is joined to GND." (at 226.06 72.39 0)
+  (text "J1: a screw terminal on the output board, for the panel's 12 V cable. The cable's other end joins the lights'\nown 12 V supply at a barrel-jack connector, and the supply plugs into surge protector A under the control station.\n12 V feeds the panel's lights only, through F1, a 3 A slow-blow glass fuse, 5 x 20 mm. 12 V- is joined to GND." (at 226.06 72.39 0)
     (effects (font (size 1.27 1.27)) (justify left top))
     (uuid 865ba3a9-d5de-59a1-b38e-04fecbcb38a5)
   )

@@ -479,7 +479,8 @@ def overview(s):
     s.project.intent[('J1', '1')] = 'GND'
     s.wire((x2, y2), (x2 + 2.54, y2))
     s.power('GND', x2 + 2.54, y2, (0, 1))
-    s.text("J1: the cable from the lights' own 12 V supply, which plugs into surge protector A under the control station.\n"
+    s.text("J1: a screw terminal on the output board, for the panel's 12 V cable. The cable's other end joins the lights'\n"
+           'own 12 V supply at a barrel-jack connector, and the supply plugs into surge protector A under the control station.\n'
            "12 V feeds the panel's lights only, through F1, a 3 A slow-blow glass fuse, 5 x 20 mm. 12 V- is joined to GND.",
            226.06, 72.39)
     s.text("+5 V and +3.3 V come from the Pi's own pins (5 V: pins 2 and 4; 3.3 V: pins 1 and 17). The Pi itself is\n"

@@ -104,13 +104,15 @@ time, but none of the panel's lights come on. The lights have their own 12 V
 supply, which nothing else on the panel uses.
 
 1. **Check the 12 V supply is plugged into surge protector A**, and that
-   its cord is plugged into the panel.
+   the round barrel-jack connector between its cord and the panel's 12 V
+   cord is pushed fully together.
 2. **Power the panel down before opening it.** Rest the real arm (**GO
    REST**, 12), turn switch 1 to OFF, and wait for the panel to go dark. Then switch surge
    protector A off.
 3. **Open the panel**, and check two things:
-    - **The 12 V cord's green connector**, where the cord ends inside the
-      panel: push it in firmly.
+    - **The 12 V cord's green connector**, the screw terminal where the
+      cord ends inside the panel: push it in firmly, and check that both
+      its wires are held tight.
     - **The glass fuse** on the output board, which the 12 V passes
       through (see [Panel Power](../hardware/control-panel-wiring.md#panel-power)).
       If the thin wire inside it is broken, or the glass is blackened,

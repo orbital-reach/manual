@@ -24,7 +24,7 @@ full size**, then zoom in (++ctrl+plus++). The PDF below holds all five.
 
 === "1. Overview"
 
-    [![Page 1 of the schematic: the Raspberry Pi 3 B+, with the signal on each GPIO pin the panel uses and every other pin marked not connected; switch 1 from GPIO 3 (pin 5) to ground; the power, J1, the 12 V cable, through the 3 A fuse F1, with +5 V and +3.3 V from the Pi; and the four other pages](images/control-panel-sheet-1-overview.svg)](images/control-panel-sheet-1-overview.svg)
+    [![Page 1 of the schematic: the Raspberry Pi 3 B+, with the signal on each GPIO pin the panel uses and every other pin marked not connected; switch 1 from GPIO 3 (pin 5) to ground; the power, J1, the screw terminal for the 12 V cable, through the 3 A fuse F1, with +5 V and +3.3 V from the Pi; and the four other pages](images/control-panel-sheet-1-overview.svg)](images/control-panel-sheet-1-overview.svg)
 
 === "2. Input Board"
 
@@ -108,7 +108,9 @@ GPIO 18 goes to every 74HC595's enable (pin 13), with a 10 kΩ resistor up
 to 3.3 V, where the hand drawing put the enables on ground; each MAX7219's
 current resistor (ISET) is 68 kΩ; the ROTATE knob's CLK is on IR1.B and
 its DT on IR1.C; and the ADC's ADDR pin is on ground, which the hand
-drawing does not show.
+drawing does not show. Its barrel jack, J2, is the connector at the 12 V
+supply's end of the panel's 12 V cable; the cable's other end goes into a
+screw terminal on the output board, J1 here.
 
 ## Raspberry Pi Pins
 
@@ -231,7 +233,7 @@ SPEED display, one segment did not light in a 4 and one in a 7.
 |---|---|---|
 | 3.3 V | the 74HC165s and their resistors, the ADC, the sliders, the ROTATE knob, the 74HC595s and GPIO 18's resistor | the Pi's 3.3 V pin (pin 1) |
 | 5 V | the 74HCT125 and the three MAX7219s, through the output board's terminal marked "+5.5V" | the Pi's 5 V pins (2 and 4) |
-| 12 V | the lights only, through a glass fuse on the output board: 3 A slow-blow, 5 x 20 mm | the panel's own 12 V supply, on its power cable |
+| 12 V | the lights only, through a glass fuse on the output board: 3 A slow-blow, 5 x 20 mm | the panel's own 12 V supply, through a barrel-jack connector into the panel's 12 V cable, whose two wires go into a screw terminal on the output board |
 | the Pi | everything above but the lights | its own 5 V supply, into its micro-USB socket |
 
 **Both supplies, the Pi's and the 12 V one, plug into surge protector A**
