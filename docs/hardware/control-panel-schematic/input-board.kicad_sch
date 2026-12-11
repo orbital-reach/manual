@@ -3,10 +3,10 @@
   (paper "A3")
   (title_block
     (title "Control panel: input board")
-    (date "2026-12-06")
-    (rev "1")
+    (date "2026-12-11")
+    (rev "2")
     (company "Orbital Reach: the control panel, as built")
-    (comment 1 "From the panel builders' drawing (2026-11-21) and the panel as tested to 2026-12-04")
+    (comment 1 "From the panel builders' drawings and the panel as tested to 2026-12-04")
     (comment 2 "Drawn by scripts/panel_schematic.py in the manual's repository")
   )
   (lib_symbols

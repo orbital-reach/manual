@@ -2,20 +2,33 @@
 """Write the control panel's schematic, as built, as a KiCad project.
 
     scripts/panel_schematic.py --symbols /usr/share/kicad/symbols --kicad-cli kicad-cli
+    scripts/panel_schematic.py --symbols-from docs/hardware/control-panel-schematic --kicad-cli kicad-cli
 
 writes docs/hardware/control-panel-schematic/: control-panel.kicad_pro and
-its five pages (.kicad_sch). With --kicad-cli it then has KiCad export the
-netlist, checks it against the tables below, and only if they agree exports
+its five pages (.kicad_sch), in KiCad 7's format, which KiCad 7 or later
+opens. With --kicad-cli it then has KiCad export the netlist, checks it
+against the tables below, and only if they agree exports
 control-panel-schematic.pdf beside them and one SVG per page into
-docs/hardware/images/. KiCad 7.0 made them; KiCad 7 or later opens them.
+docs/hardware/images/.
 
-This script drew the first version, on 2026-12-06. Once the schematic has
-been edited in KiCad, edit it there and export from KiCad: running this
-again overwrites the KiCad files.
+--symbols needs KiCad 7's own symbol libraries: kicadlib reads their
+layout, and KiCad 8 and later lay theirs out differently. --symbols-from
+takes the symbols instead from the schematic already drawn, which holds
+every symbol it uses as KiCad 7 wrote it. KiCad 7.0 exported the first
+version (2026-12-06); KiCad 10.0's kicad-cli the second (2026-12-11),
+from the symbols of the first.
+
+This script drew both versions. Once the schematic has been edited in
+KiCad, edit it there and export from KiCad: running this again overwrites
+the KiCad files.
 
 Sources: the panel builders' hand drawing (2026-11-21), corrected by what
 the project's engineering notes (arm_ws docs/control-panel.md) measured on
-the panel up to 2026-12-04, and the station's map of it (panel.yaml).
+the panel up to 2026-12-04, and the station's map of it (panel.yaml). The
+second version adds, from the builders' KiCad drawing (revision 4,
+2026-12-10): the fuse's rating, GPIO 18 to every 74HC595's ~OE with its
+10 kOhm pull-up (the hand drawing had ~OE on GND), the MAX7219s' 68 kOhm
+ISET resistors, and which of the encoder's pins is CLK.
 Every connection is in the tables below, and check_netlist() compares them
 with the netlist KiCad makes from the drawn schematic.
 """
@@ -42,7 +55,8 @@ PDF = 'control-panel-schematic.pdf'
 SHEET_SVG = ['control-panel-sheet-1-overview.svg', 'control-panel-sheet-2-input-board.svg',
              'control-panel-sheet-3-controls.svg', 'control-panel-sheet-4-lights.svg',
              'control-panel-sheet-5-displays.svg']
-DATE = '2026-12-06'
+DATE = '2026-12-11'
+REV = '2'
 NS = uuidlib.UUID('5b0d6c1e-6a39-4c55-9a5e-0d3c6e9b7a11')
 POWER_NETS = {'+3V3', '+5V', '+12V', 'GND'}
 FONT = '(effects (font (size 1.27 1.27))'
@@ -343,9 +357,9 @@ class Sheet:
                          for lid in sorted(self.used))
         libs = '\n'.join('  ' + line if line else line for line in libs.split('\n'))
         root = self.project.root
-        title = (f'  (title_block\n    (title {q(self.title)})\n    (date {q(DATE)})\n    (rev "1")\n'
+        title = (f'  (title_block\n    (title {q(self.title)})\n    (date {q(DATE)})\n    (rev {q(REV)})\n'
                  f'    (company "Orbital Reach: the control panel, as built")\n'
-                 f'    (comment 1 "From the panel builders\' drawing (2026-11-21) and the panel as tested to 2026-12-04")\n'
+                 f'    (comment 1 "From the panel builders\' drawings and the panel as tested to 2026-12-04")\n'
                  f'    (comment 2 "Drawn by scripts/panel_schematic.py in the manual\'s repository")\n  )')
         out = ['(kicad_sch (version 20230121) (generator eeschema)\n', f'  (uuid {self.uuid})\n',
                f'  (paper {q(self.paper)})\n', title + '\n', f'  (lib_symbols\n{libs}\n  )\n']
@@ -445,15 +459,15 @@ def overview(s):
     s.text('Switch 1: GPIO 3 (pin 5) to GND.\nPin 5 alone wakes a halted Pi.', x + 10.16, y + 8.89)
     s.text('The ADC is on a second I2C bus, set in /boot/config.txt:\n'
            'dtoverlay=i2c-gpio,bus=3,i2c_gpio_sda=21,i2c_gpio_scl=20', 45.72, 156.21)
-    s.text("GPIO 18 (OUT_EN): the panel's program drives it as the lights' enable.\n"
-           'Where it lands on the output board: to check (page 4).', 45.72, 166.37)
+    s.text("GPIO 18 (OUT_EN): the lights' enable, to ~OE of every 74HC595,\n"
+           'with a 10 kOhm pull-up to 3.3 V (page 4).', 45.72, 166.37)
     # power
     s.box(220.98, 43.18, 410.21, 137.16, 'Power')
     j = s.symbol('Connector:Screw_Terminal_01x02', 'J1', '12 V in', 236.22, 59.69, rot=180,
                  ref_at=(236.22, 53.34, 'center'), value_at=(229.87, 59.69, 'center'))
     (x1, y1, _), (x2, y2, _) = j.pin('2'), j.pin('1')            # 12V+ above, 12V- below
-    f = s.symbol('Device:Fuse', 'F1', 'glass fuse', x1 + 11.43, y1, rot=90, ref_at=(x1 + 11.43, y1 - 2.54, 'center'),
-                 value_at=(x1 + 11.43, y1 + 3.81, 'center'))
+    f = s.symbol('Device:Fuse', 'F1', '3 A slow-blow', x1 + 11.43, y1, rot=90, ref_at=(x1 + 11.43, y1 - 2.54, 'center'),
+                 value_at=(x1 + 13.97, y1 + 3.81, 'center'))       # clear of J1's GND symbol
     fl, fr = sorted([('1', f.pin('1')), ('2', f.pin('2'))], key=lambda p: p[1][0])
     s.wire((x1, y1), fl[1][:2])
     s.project.intent[('J1', '2')] = 'V12_IN'
@@ -465,11 +479,11 @@ def overview(s):
     s.wire((x2, y2), (x2 + 2.54, y2))
     s.power('GND', x2 + 2.54, y2, (0, 1))
     s.text("J1: the cable from the lights' own 12 V supply, which plugs into surge protector A under the control station.\n"
-           "12 V feeds the panel's lights only, through the glass fuse F1 (its rating: to check). 12 V- is joined to GND.",
+           "12 V feeds the panel's lights only, through F1, a 3 A slow-blow glass fuse, 5 x 20 mm. 12 V- is joined to GND.",
            226.06, 72.39)
     s.text("+5 V and +3.3 V come from the Pi's own pins (5 V: pins 2 and 4; 3.3 V: pins 1 and 17). The Pi itself is\n"
            'powered by its own 5 V supply, into its micro-USB socket; that supply also plugs into surge protector A.\n'
-           '+3.3 V: the 74HC165s and their pull-ups, the ADC, the sliders, the encoder and the 74HC595s.\n'
+           "+3.3 V: the 74HC165s and their pull-ups, the ADC, the sliders, the encoder, the 74HC595s and GPIO 18's pull-up.\n"
            "+5 V: the 74HCT125 and the MAX7219s, through the output board's terminal marked +5.5V.", 226.06, 85.09)
     s.text("Power flags, for KiCad's electrical rules check:", 226.06, 106.68)
     for i, (net, d) in enumerate((('+3V3', (0, -1)), ('+5V', (0, -1)), ('+12V', (0, -1)), ('GND', (0, 1)))):
@@ -572,8 +586,9 @@ def controls(s):
     s.to(e, '3', None)
     s.to(e, '4', '+3V3')
     s.to(e, '5', 'GND')
-    s.text('CLK and DT on IR1.B and IR1.C: which is which, to\ncheck (the station counts IR1.B changing first as\n'
-           'clockwise). SW, the push: not read by the station;\nwhether it is wired, to check.', x + 33.02, y - 6.35)
+    s.text("CLK on IR1.B and DT on IR1.C, as in the builders' KiCad\ndrawing (rev 4); the station counts IR1.B changing first\n"
+           "as clockwise. SW, the push, is drawn unconnected: the\nstation does not read it, and the builders' KiCad drawing\n"
+           'does not say where it lands.', x + 33.02, y - 6.35)
     top2 = 185.42
     s.box(15.24, top2, 405.13, 233.68, 'Sticks 20-22: each a 5-pin cable, 1 COM, 2 left, 3 right, 4 down, 5 up')
     for i, (num, name, kind, nets) in enumerate([c for c in CONTROLS if c[2] == 'stick']):
@@ -611,7 +626,7 @@ def lights(s):
         s.to(u, '11', 'OUT_CLK', shape='input')
         s.to(u, '12', 'OUT_LATCH', shape='input')
         s.to(u, '10', '+3V3')
-        s.to(u, '13', 'GND', pdir=(0, 1))
+        s.to(u, '13', 'OUT_EN', shape='input')
         s.to(u, '16', '+3V3', stub=0)
         s.to(u, '8', 'GND', stub=0)
         for q_, pin in OUT_PINS.items():
@@ -623,6 +638,16 @@ def lights(s):
             s.to(uln, str(19 - int(ipin)), light[0] if light else None)
         s.to(uln, '9', 'GND', stub=0)
         s.to(uln, '10', None)
+    # GPIO 18's pull-up, from the builders' KiCad drawing (their R4)
+    s.box(15.24, 254.0, 177.8, 281.94, "GPIO 18's pull-up")
+    x, y = 45.72, 264.16
+    r = s.symbol('Device:R', 'R60', '10k', x, y, rot=90, ref_at=(x, y - 2.54, 'center'),
+                 value_at=(x, y + 2.54, 'center'))
+    (n1, p1), (n2, p2) = sorted([('1', r.pin('1')), ('2', r.pin('2'))], key=lambda p: p[1][0])
+    s.to(r, n1, '+3V3', pdir=(0, -1))
+    s.to(r, n2, 'OUT_EN', shape='input')
+    s.text("R60 holds ~OE of every 74HC595 at 3.3 V, which turns their\noutputs off (high impedance), "
+           "until the panel's program\ndrives GPIO 18 low.", 22.86, 270.51)
     # the panel's lights
     bus = 233.68
     s.box(190.5, 35.56, 279.4, 251.46, "The panel's lights, on 12 V")
@@ -640,17 +665,18 @@ def lights(s):
     for y in ys[:-1]:
         s.junction(bus, y)
     s.power('+12V', bus, ys[0] - 5.08, (0, -1))
-    s.text("~OE (pin 13) of each 74HC595 is drawn to GND, as in the builders' drawing.\n"
-           "A GPIO 18 wire also reaches the output board, and the panel's program\n"
-           "drives GPIO 18 as the lights' enable (OUT_EN, page 1). Which is built:\nto check.\n\n"
+    s.text("~OE (pin 13) of each 74HC595 is on GPIO 18 (OUT_EN, page 1), with\n"
+           "R60, 10 kOhm, up to 3.3 V, as in the builders' KiCad drawing (rev 4).\n"
+           'Their hand drawing had ~OE on GND.\n\n'
            "The 74HC595s are chained, each QH' into the next one's SER: lit one\n"
-           "at a time on 2026-12-04, each of the 24 outputs lit one light, or\nnone. The builders' drawing put every SER on GPIO 17.\n\n"
+           "at a time on 2026-12-04, each of the 24 outputs lit one light, or\n"
+           "none. The builders' hand drawing put every SER on GPIO 17;\ntheir KiCad drawing (rev 4) chains them too.\n\n"
            'Each ULN2803A input is wired as the builders drew it (the chip sits\n'
            'upside down on the board): QA to I1, then QH to I2 down to QB to I8.\n'
            'COM (pin 10) of each ULN2803A: not connected, as drawn.\n\n'
-           'Which output lights which light: measured on 2026-12-04, except\n'
-           'light G (OR2.QE) and the light in button 14 (OR2.QC), which were\n'
-           "worked out from the check's answers: to check.\n\n"
+           'Which output lights which light: lit one at a time on 2026-12-04,\n'
+           'each light named from what was typed as it lit. Light G (OR2.QE)\n'
+           'was typed as "3", and the light in button 14 (OR2.QC) as\n"help/freeze".\n\n'
            'Free outputs: OR3 QA, QF, QG and QH.', 287.02, 43.18)
 
 
@@ -678,7 +704,8 @@ def displays(s):
                    value_at=(34.29, 149.86, 'left'))
     s.to(pwr, '14', '+5V', stub=0)
     s.to(pwr, '7', 'GND', stub=0)
-    s.text('Unit 4 is not used: its\noutput is held off.', 49.53, 154.94)
+    s.text("Unit 4 is not used, and its\noutput is not connected. Its\n~OE is on +5 V in the builders'\n"
+           'hand drawing, as drawn here,\nand on GND in their KiCad\ndrawing (rev 4).', 49.53, 154.94)
     for i, (chip, letter, name) in enumerate(DISPLAYS):
         by = 40.64 + i * 74.93
         s.box(100.33, by, 405.13 if i < 2 else 299.72, by + 71.12, f'{chip}: display {letter}, {name}')
@@ -696,7 +723,7 @@ def displays(s):
             s.to(m, dig, None)
         # ISET, through a resistor to V+
         x, y, d = m.pin('18')
-        r = s.symbol('Device:R', f'R{70 + i}', '30k or 68k', x - 8.89, y, rot=90,
+        r = s.symbol('Device:R', f'R{70 + i}', '68k', x - 8.89, y, rot=90,
                      ref_at=(x - 8.89, y - 2.54, 'center'), value_at=(x - 8.89, y + 2.54, 'center'))
         (n1, p1), (n2, p2) = sorted([('1', r.pin('1')), ('2', r.pin('2'))], key=lambda p: -p[1][0])
         s.wire((x, y), p1[:2])
@@ -728,11 +755,11 @@ def displays(s):
                       ref_at=(dx - 25.4, my - 15.24, 'left'), value_at=(dx - 25.4, my - 12.7, 'left'))
         for dpin, dnet in DISPLAY_NET.items():
             s.to(ds, dpin, f'{letter}_{dnet}')
-    s.text("ISET: \"30/68 kOhm\" in the builders' drawing; which value\nis fitted: to check.\n\n"
-           "The capacitors, 100 nF and 10 uF from V+ to GND by each\nMAX7219, are from the builders' drawing.\n\n"
+    s.text("ISET: 68 kOhm, as in the builders' KiCad drawing (rev 4);\ntheir hand drawing said \"30/68 kOhm\".\n\n"
+           "The capacitors, 100 nF and 10 uF from V+ to GND by each\nMAX7219, are from the builders' drawings.\n\n"
            'DIG 4-7 are not used: each display has 4 digits.\n\n'
            "Each display: 4 digits of 7 segments, common cathode,\ndrawn as KiCad's CC56-12EWA, whose pin numbers match\n"
-           "the builders' drawing.", 307.34, 193.04)
+           "the builders' drawings.", 307.34, 193.04)
 
 
 def build(lib_dir, out_dir):
@@ -791,10 +818,11 @@ def check_netlist(project, netlist_path):
     from kicadlib import match_paren
     text = Path(netlist_path).read_text()
     got = {}
-    for m in re.finditer(r'\(net \(code "?\d+"?\) \(name "((?:[^"\\]|\\.)*)"\)', text):
+    # \s+: KiCad 7 writes a net on one line, KiCad 10 over several
+    for m in re.finditer(r'\(net\s+\(code\s+"?\d+"?\)\s+\(name\s+"((?:[^"\\]|\\.)*)"\)', text):
         block = text[m.start():match_paren(text, m.start()) + 1]
         name = m.group(1).split('/')[-1]
-        for nm in re.finditer(r'\(node \(ref "([^"]+)"\) \(pin "([^"]+)"\)', block):
+        for nm in re.finditer(r'\(node\s+\(ref\s+"([^"]+)"\)\s+\(pin\s+"([^"]+)"\)', block):
             got[(nm.group(1), nm.group(2))] = name
     if not got:
         return ['no nets read from the netlist']
@@ -827,13 +855,56 @@ def check_netlist(project, netlist_path):
     return problems
 
 
+def symbols_from(sch_dir, into):
+    """Write into/symbols/<lib>.kicad_sym and into/template/kicad.kicad_pro from a drawn schematic.
+
+    The .kicad_sch files hold every symbol they use, as the library had it,
+    two spaces deeper; this writes each library's symbols back as KiCad 7
+    laid them out. Returns the symbols folder, for build().
+    """
+    from kicadlib import match_paren
+    sch_dir, into = Path(sch_dir), Path(into)
+    libs = {}
+    for f in sorted(sch_dir.glob('*.kicad_sch')):
+        t = f.read_text()
+        start = t.index('(lib_symbols')
+        end = match_paren(t, start)
+        for m in re.finditer(r'\n    \(symbol "([^":]+):([^"]+)"', t[start:end]):
+            lib, name = m.groups()
+            if lib == 'Panel':
+                continue                                    # this script's own, in CUSTOM
+            s = start + m.start() + 1
+            block = t[s:match_paren(t, s + 4) + 1]
+            block = '\n'.join(line[2:] if line.startswith('  ') else line for line in block.split('\n'))
+            block = block.replace(f'(symbol "{lib}:{name}"', f'(symbol "{name}"', 1)
+            old = libs.setdefault(lib, {}).setdefault(name, block)
+            if old != block:
+                sys.exit(f'{lib}:{name} differs between the pages in {sch_dir}')
+    if not libs:
+        sys.exit(f'no symbols found in {sch_dir}')
+    (into / 'symbols').mkdir(parents=True, exist_ok=True)
+    for lib, syms in libs.items():
+        (into / 'symbols' / f'{lib}.kicad_sym').write_text(
+            '(kicad_symbol_lib (version 20220914) (generator kicad_symbol_editor)\n'
+            + ''.join(syms[n] + '\n' for n in sorted(syms)) + ')\n')
+    (into / 'template').mkdir(exist_ok=True)
+    shutil.copyfile(sch_dir / f'{PROJECT}.kicad_pro', into / 'template' / 'kicad.kicad_pro')
+    print(f'symbols from {sch_dir}: ' + ', '.join(f'{lib} {len(s)}' for lib, s in sorted(libs.items())))
+    return into / 'symbols'
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
-    ap.add_argument('--symbols', required=True, help="KiCad's symbol library folder")
+    src = ap.add_mutually_exclusive_group(required=True)
+    src.add_argument('--symbols', help="KiCad 7's symbol library folder")
+    src.add_argument('--symbols-from', help='a folder of this schematic, already drawn: take its symbols')
     ap.add_argument('--kicad-cli', help='the kicad-cli command: check the netlist, then export the PDF and SVGs')
     ap.add_argument('--out', default=str(OUT), help='where the KiCad files go')
     ap.add_argument('--check', help='only check this netlist, exported from the written schematic')
     a = ap.parse_args()
+    if a.symbols_from:
+        # read before build() overwrites them, when they are the files it writes
+        a.symbols = str(symbols_from(a.symbols_from, tempfile.mkdtemp(prefix='panel_symbols_')))
     proj = build(a.symbols, a.out)
     print(f'wrote {len(proj.sheets)} pages to {a.out}, {len(proj.intent)} pin connections')
     if a.check:

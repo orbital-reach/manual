@@ -24,7 +24,7 @@ full size**, then zoom in (++ctrl+plus++). The PDF below holds all five.
 
 === "1. Overview"
 
-    [![Page 1 of the schematic: the Raspberry Pi 3 B+, with the signal on each GPIO pin the panel uses and every other pin marked not connected; switch 1 from GPIO 3 (pin 5) to ground; the power, J1, the 12 V cable, through fuse F1, with +5 V and +3.3 V from the Pi; and the four other pages](images/control-panel-sheet-1-overview.svg)](images/control-panel-sheet-1-overview.svg)
+    [![Page 1 of the schematic: the Raspberry Pi 3 B+, with the signal on each GPIO pin the panel uses and every other pin marked not connected; switch 1 from GPIO 3 (pin 5) to ground; the power, J1, the 12 V cable, through the 3 A fuse F1, with +5 V and +3.3 V from the Pi; and the four other pages](images/control-panel-sheet-1-overview.svg)](images/control-panel-sheet-1-overview.svg)
 
 === "2. Input Board"
 
@@ -36,7 +36,7 @@ full size**, then zoom in (++ctrl+plus++). The PDF below holds all five.
 
 === "4. Lights"
 
-    [![Page 4: the three 74HC595 chips, OR1 to OR3, chained, each driving a ULN2803A; and the 20 lights, each from 12 V to its ULN2803A output](images/control-panel-sheet-4-lights.svg)](images/control-panel-sheet-4-lights.svg)
+    [![Page 4: the three 74HC595 chips, OR1 to OR3, chained, each driving a ULN2803A, their enables on GPIO 18 with a 10 kΩ resistor up to 3.3 V; and the 20 lights, each from 12 V to its ULN2803A output](images/control-panel-sheet-4-lights.svg)](images/control-panel-sheet-4-lights.svg)
 
 === "5. Displays"
 
@@ -46,12 +46,12 @@ full size**, then zoom in (++ctrl+plus++). The PDF below holds all five.
 
 | File | What it is for | Size |
 |---|---|---|
-| [`control-panel-schematic.pdf`](control-panel-schematic/control-panel-schematic.pdf) | All five pages: read, zoom into or print (A3) in any PDF reader | 1.6 MB |
+| [`control-panel-schematic.pdf`](control-panel-schematic/control-panel-schematic.pdf) | All five pages: read, zoom into or print (A3) in any PDF reader | 519 KB |
 | [`control-panel.kicad_pro`](control-panel-schematic/control-panel.kicad_pro) | The KiCad project: open this one in KiCad | 1 KB |
 | [`control-panel.kicad_sch`](control-panel-schematic/control-panel.kicad_sch) | Page 1, Overview | 53 KB |
 | [`input-board.kicad_sch`](control-panel-schematic/input-board.kicad_sch) | Page 2, Input Board | 141 KB |
 | [`panel-controls.kicad_sch`](control-panel-schematic/panel-controls.kicad_sch) | Page 3, Controls | 83 KB |
-| [`output-lights.kicad_sch`](control-panel-schematic/output-lights.kicad_sch) | Page 4, Lights | 102 KB |
+| [`output-lights.kicad_sch`](control-panel-schematic/output-lights.kicad_sch) | Page 4, Lights | 105 KB |
 | [`output-displays.kicad_sch`](control-panel-schematic/output-displays.kicad_sch) | Page 5, Displays | 135 KB |
 
 **To open it in KiCad**, download the six KiCad files (all but the PDF)
@@ -61,9 +61,9 @@ Windows, macOS and Linux, from
 or later. Saved from a newer KiCad, they take on that version's format.
 
 **How it was made:** a script in this manual's repository,
-`scripts/panel_schematic.py`, drew it from the builders' drawing and the
-panel's tests. It then had KiCad list every connection on the pages, and
-checked all 601 pins against its own tables. **To change the schematic,
+`scripts/panel_schematic.py`, drew it from the builders' two drawings and
+the panel's tests. It then had KiCad list every connection on the pages, and
+checked all 603 pins against its own tables. **To change the schematic,
 edit it in KiCad**, then export the PDF again (**File → Plot**), and each
 page as an SVG for the pictures on this page. Running the script again
 would overwrite edits made in KiCad.
@@ -102,11 +102,12 @@ The builders later drew the panel in KiCad too (revision 4, dated
 2026-12-10; its PDF is in the project's
 [archive](https://github.com/orbital-reach/archive/tree/main/diagrams#control-panel)).
 It agrees with points 1, 2 and 4 above, and names the controls only by
-number, so the tables below still say which part is where. It also gives
-three things this schematic leaves open: the fuse, F1, is 3 A slow-blow,
-5 x 20 mm; GPIO 18 goes to every 74HC595's enable (pin 13), with a 10 kΩ
-resistor up to 3.3 V; and each MAX7219's current resistor (ISET) is
-68 kΩ.
+number, so the tables below still say which part is where. The schematic
+takes four things from it: the fuse, F1, is 3 A slow-blow, 5 x 20 mm;
+GPIO 18 goes to every 74HC595's enable (pin 13), with a 10 kΩ resistor up
+to 3.3 V, where the hand drawing put the enables on ground; each MAX7219's
+current resistor (ISET) is 68 kΩ; and the ROTATE knob's CLK is on IR1.B
+and its DT on IR1.C.
 
 ## Raspberry Pi Pins
 
@@ -127,7 +128,7 @@ pins come out on a red breakout board printed with each GPIO name.
 | 11 | GPIO 17 | output board: the data into the first chip, OR1 |
 | 13 | GPIO 27 | output board: every 74HC595's clock |
 | 15 | GPIO 22 | output board: every 74HC595's latch |
-| 12 | GPIO 18 | output board: the 74HC595s' enable, as the panel's program uses it; in the builders' KiCad drawing, every 74HC595's pin 13, with a 10 kΩ resistor up to 3.3 V |
+| 12 | GPIO 18 | output board: every 74HC595's enable (pin 13), with a 10 kΩ resistor up to 3.3 V |
 | 19 | GPIO 10 | through the 74HCT125 to MAX1's data in |
 | 23 | GPIO 11 | through the 74HCT125 to every MAX7219's clock |
 | 24 | GPIO 8 | through the 74HCT125 to every MAX7219's load |
@@ -164,7 +165,7 @@ reads as ground.
 | 16 | TURN RIGHT | IR4.F |
 | 17 | ARM POSITION knob | left IR5.B, right IR5.C; the middle is neither |
 | 18 | CONTROL MODE knob | left IR5.A, right IR5.D; the middle is neither |
-| 19 | ROTATE knob | IR1.C and IR1.B |
+| 19 | ROTATE knob | CLK IR1.B, DT IR1.C |
 | 20 | BIG MOVE stick | up IR2.C, down IR2.D, left IR2.A, right IR2.B |
 | 21 | SMALL MOVE stick | up IR4.D, down IR4.C, left IR4.B, right IR4.A |
 | 22 | TILT/TURN stick | up IR3.D, down IR3.C, left IR3.B, right IR3.A |
@@ -227,7 +228,7 @@ SPEED display, one segment did not light in a 4 and one in a 7.
 
 | Supply | Feeds | From |
 |---|---|---|
-| 3.3 V | the 74HC165s and their resistors, the ADC, the sliders, the ROTATE knob and the 74HC595s | the Pi's 3.3 V pin (pin 1) |
+| 3.3 V | the 74HC165s and their resistors, the ADC, the sliders, the ROTATE knob, the 74HC595s and GPIO 18's resistor | the Pi's 3.3 V pin (pin 1) |
 | 5 V | the 74HCT125 and the three MAX7219s, through the output board's terminal marked "+5.5V" | the Pi's 5 V pins (2 and 4) |
 | 12 V | the lights only, through a glass fuse on the output board: 3 A slow-blow, 5 x 20 mm | the panel's own 12 V supply, on its power cable |
 | the Pi | everything above but the lights | its own 5 V supply, into its micro-USB socket |

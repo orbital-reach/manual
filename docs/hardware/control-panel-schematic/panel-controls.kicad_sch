@@ -3,10 +3,10 @@
   (paper "A3")
   (title_block
     (title "Control panel: the controls on the faceplate")
-    (date "2026-12-06")
-    (rev "1")
+    (date "2026-12-11")
+    (rev "2")
     (company "Orbital Reach: the control panel, as built")
-    (comment 1 "From the panel builders' drawing (2026-11-21) and the panel as tested to 2026-12-04")
+    (comment 1 "From the panel builders' drawings and the panel as tested to 2026-12-04")
     (comment 2 "Drawn by scripts/panel_schematic.py in the manual's repository")
   )
   (lib_symbols
@@ -1600,7 +1600,7 @@
       )
     )
   )
-  (text "CLK and DT on IR1.B and IR1.C: which is which, to\ncheck (the station counts IR1.B changing first as\nclockwise). SW, the push: not read by the station;\nwhether it is wired, to check." (at 248.92 140.97 0)
+  (text "CLK on IR1.B and DT on IR1.C, as in the builders' KiCad\ndrawing (rev 4); the station counts IR1.B changing first\nas clockwise. SW, the push, is drawn unconnected: the\nstation does not read it, and the builders' KiCad drawing\ndoes not say where it lands." (at 248.92 140.97 0)
     (effects (font (size 1.27 1.27)) (justify left top))
     (uuid 3c09b780-b0f3-51d8-a34f-1123ce93f682)
   )
