@@ -44,6 +44,34 @@ Spares worth keeping, from the builders:
 Work on a clear table, with a towel down to protect the clear cover and
 the printed top.
 
+### Buying Replacement Controls { #buying }
+
+What the builders bought, from their parts list. **The panel's lights run
+on 12 V:** where a listing offers more than one voltage, choose 12 V.
+
+| Part | On the panel | Comes in packs of | Where to buy |
+|---|---|---|---|
+| Key switch | switch 1 (OFF / ON) | 1 | [Amazon](https://www.amazon.com/22mm-Key-Switch-Position-380V/dp/B07L5D7TXF) |
+| Toggle switch with safety cover | switches 2 to 6 | 1 | [Amazon](https://www.amazon.com/Nilight-90014E-Rocker-Toggle-Warranty/dp/B07QKFD7Z7) |
+| Round lit push button | buttons 7 to 10, 15 and 16 | 5 | [Amazon](https://www.amazon.com/Arcity-Illuminated-Microswtich-Raspberry-Multi-Colored/dp/B08CMQPBT9) |
+| Square lit push button | buttons 11 to 13 | 5 | [Amazon](https://www.amazon.com/Switches-Illuminated-Momentary-Latching-Button/dp/B08CDPGC87) |
+| 3-position lit knob | knobs 17 and 18 | 1 | [Amazon](https://www.amazon.com/dp/B09MYXKVC3) |
+| Rotary knob (a rotary encoder) | ROTATE (19) | 5 | [Amazon](https://www.amazon.com/dp/B07WZF1TXX) |
+| Arcade stick, with its ball top | sticks 20 to 22 | 1 | [Amazon](https://www.amazon.com/EG-STARTS-Arcade-Classic-Competition/dp/B01N2G0H1T) |
+| Slider, 60 mm | sliders 23 to 25 | 5 | [Amazon](https://www.amazon.com/Heyiarbeit-Potentiometer-Electronic-Variable-Resistors/dp/B09D7P3RWZ) |
+| Indicator light, 8 mm | lights A to J | 5 | [Amazon](https://www.amazon.com/Gebildet-3V-4-5V-5V-6V-7-5V-9VDC-Indicator-Waterproof-Directional/dp/B09L7W7HKL) |
+
+### Files for the Cover, Top and Shelf { #files }
+
+| File | Use it to | Size |
+|---|---|---|
+| [`Acrylic_Overlay_v4_with_strip_screws_24x16.svg`](panel-parts/Acrylic_Overlay_v4_with_strip_screws_24x16.svg) | laser-cut a new [clear cover](#clear-cover) | 11 KB |
+| [`Acrylic_Overlay_v4_with_strip_screws_24x16.dxf`](panel-parts/Acrylic_Overlay_v4_with_strip_screws_24x16.dxf) | the same, for a cutter that takes DXF files | 21 KB |
+| [`Orbital_Reach_Poster_v3_tight_holes_11132026_19x15.pdf`](panel-parts/Orbital_Reach_Poster_v3_tight_holes_11132026_19x15.pdf) | print a new [printed top](#printed-top) | 1.1 MB |
+| [`Orbital_Reach_Poster_v3_tight_holes_11132026.pptx`](panel-parts/Orbital_Reach_Poster_v3_tight_holes_11132026.pptx) | change the printed top's labels, in PowerPoint or LibreOffice Impress, then save it as a PDF | 1.2 MB |
+| [`Pi_Shelf_3D_print.stl`](panel-parts/Pi_Shelf_3D_print.stl) | 3D print a new [computer shelf](#computer-shelf), in PLA | 163 KB |
+| [`Pi_Shelf_3D_print.step`](panel-parts/Pi_Shelf_3D_print.step) | change the shelf, in any CAD program | 72 KB |
+
 ## Opening the Panel { #opening }
 
 About 15 #8 x 3/4 in screws hold the panel down, two of them through the
@@ -124,6 +152,52 @@ and a nut holds it from underneath.
    arrow on the fan's side shows which way it blows.
 4. Plug its wires back in as they were.
 
+### Clear Cover { #clear-cover }
+
+1. Unscrew the three ball tops, take out the cover's two screws, and lift
+   the cover off ([Opening the Panel](#opening), steps 1 to 3).
+2. Have a new cover laser-cut from the clear cover file
+   ([Files](#files)), at 100% scale, in **3 mm clear cast acrylic**.
+   Cast acrylic cuts cleanly; extruded acrylic can melt or crack at the
+   cut. The file is in inches, with its cut lines in red hairline.
+3. Peel the protective film off, lay the cover over the controls, each
+   through its cut-out, and drive the two screws until just snug.
+4. Screw the ball tops back on.
+
+### Printed Top { #printed-top }
+
+The longest repair: every control comes out of the panel.
+
+1. Take off the clear cover. **Photograph the wiring and label each
+   control's wires**, then take every control out
+   ([Replacing a Part](#replacing)).
+2. Peel off the old printed top.
+3. Print the printed top's PDF ([Files](#files)) on matte photo paper, at
+   **100% ("actual size", never "fit to page")**, and check that it
+   measures exactly 19 x 15 in. A print shop can print it. Matte keeps
+   the glare down under the clear cover.
+4. Lay it face up on the panel, edges flush, each + mark over the centre
+   of its hole.
+5. From underneath, cut the paper out of each hole with a craft knife,
+   along the hole's edge.
+6. Put every control back from its photo, then the clear cover.
+
+### Computer Shelf { #computer-shelf }
+
+The panel's computer sits on a 3D printed shelf, screwed to the inside of
+the box's right wall. If the shelf cracks:
+
+1. Photograph the computer, then unplug its cables and lift its wires off
+   its header as one, as in
+   [Removing the Old Panel Computer](replace-the-panel-computer.md#removing-the-old-panel-computer),
+   steps 2 and 3.
+2. Unscrew the computer from its four plastic standoffs, and the shelf
+   from the wall.
+3. 3D print a new shelf from its STL ([Files](#files)), in PLA.
+4. Screw the new shelf where the old one was, the computer on it on four
+   M2.5 plastic standoffs, and put its wires and cables back from the
+   photo.
+
 ### Broken Wire on a Circuit Board { #broken-wire }
 
 When controls stop working after the panel was knocked:
@@ -165,3 +239,6 @@ next.
 The builders' guides to building and repairing the panel, with pictures,
 are in the project's archive:
 [Teacher Guides](https://github.com/orbital-reach/archive/tree/main/guides).
+Every file for building a new panel box (its walls, top, rails, clear
+cover, printed top and shelf, and a 3D model of it) is there too:
+[Control Panel Build Files](https://github.com/orbital-reach/archive/tree/main/fabrication/2026-12-11-control-panel-build-files).
