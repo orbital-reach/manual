@@ -101,16 +101,19 @@ schematic and the tables below**:
 The builders later drew the panel in KiCad too (revision 4, dated
 2026-12-10; its PDF is in the project's
 [archive](https://github.com/orbital-reach/archive/tree/main/diagrams#control-panel)).
-It agrees with points 1, 2 and 4 above, and names the controls only by
-number, so the tables below still say which part is where. The schematic
-takes five things from it: the fuse, F1, is 3 A slow-blow, 5 x 20 mm;
-GPIO 18 goes to every 74HC595's enable (pin 13), with a 10 kΩ resistor up
-to 3.3 V, where the hand drawing put the enables on ground; each MAX7219's
-current resistor (ISET) is 68 kΩ; the ROTATE knob's CLK is on IR1.B and
-its DT on IR1.C; and the ADC's ADDR pin is on ground, which the hand
-drawing does not show. Its barrel jack, J2, is the connector at the 12 V
-supply's end of the panel's 12 V cable; the cable's other end goes into a
-screw terminal on the output board, J1 here.
+It agrees with points 1, 2 and 4 above. It does not say which control or
+light is on which pin of the chips, and names the controls only by number:
+the tables below, measured on the panel, say which part is where. The
+schematic takes six things from it: the fuse, F1, is 3 A slow-blow,
+5 x 20 mm; GPIO 18 goes to every 74HC595's enable (pin 13), with a 10 kΩ resistor
+up to 3.3 V, where the hand drawing put the enables on ground; each
+MAX7219's current resistor (ISET) is 68 kΩ; the ROTATE knob's CLK is on
+IR1.B and its DT on IR1.C; the ADC's ADDR pin is on ground, which the hand
+drawing does not show; and the 74HCT125's unused fourth gate has its
+enable and its input on ground, where the hand drawing put the enable on
+5 V. Its barrel jack, J2, is the connector at the 12 V supply's end of the
+panel's 12 V cable; the cable's other end goes into a screw terminal on
+the output board, J1 here.
 
 ## Raspberry Pi Pins
 

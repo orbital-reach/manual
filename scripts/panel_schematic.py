@@ -28,8 +28,9 @@ the panel up to 2026-12-04, and the station's map of it (panel.yaml). The
 second version adds, from the builders' KiCad drawing (revision 4,
 2026-12-10): the fuse's rating, GPIO 18 to every 74HC595's ~OE with its
 10 kOhm pull-up (the hand drawing had ~OE on GND), the MAX7219s' 68 kOhm
-ISET resistors, which of the encoder's pins is CLK, and the ADC's ADDR
-on GND (the hand drawing does not show ADDR).
+ISET resistors, which of the encoder's pins is CLK, the ADC's ADDR on GND
+(the hand drawing does not show ADDR), and the 74HCT125's unused fourth
+gate, its ~OE and input on GND (the hand drawing had its ~OE on +5 V).
 Every connection is in the tables below, and check_netlist() compares them
 with the netlist KiCad makes from the drawn schematic.
 """
@@ -688,7 +689,7 @@ def displays(s):
             'through two screw terminals on the board, of 8 and 4 wires.')
     s.box(15.24, 40.64, 92.71, 175.26, '74HCT125')
     units = [(1, '1', '2', '3', 'GND', 'DISP_DATA', 'MAX_DIN'), (2, '4', '5', '6', 'GND', 'DISP_CLK', 'MAX_CLK'),
-             (3, '10', '9', '8', 'GND', 'DISP_LOAD', 'MAX_LOAD'), (4, '13', '12', '11', '+5V', 'GND', None)]
+             (3, '10', '9', '8', 'GND', 'DISP_LOAD', 'MAX_LOAD'), (4, '13', '12', '11', 'GND', 'GND', None)]
     for i, (unit, oe, a, y_, oen, an, yn) in enumerate(units):
         x, y = 53.34, g(55.88 + i * 22.86)
         gate = s.symbol('74xx:74LS125', 'U20', '74HCT125', x, y, unit=unit, ref_at=(x, y - 6.35, 'center'),
@@ -706,8 +707,8 @@ def displays(s):
                    value_at=(34.29, 149.86, 'left'))
     s.to(pwr, '14', '+5V', stub=0)
     s.to(pwr, '7', 'GND', stub=0)
-    s.text("Unit 4 is not used, and its\noutput is not connected. Its\n~OE is on +5 V in the builders'\n"
-           'hand drawing, as drawn here,\nand on GND in their KiCad\ndrawing (rev 4).', 49.53, 154.94)
+    s.text("Unit 4 is not used: its ~OE\nand its input are on GND, as in\nthe builders' KiCad drawing\n"
+           '(rev 4), and its output is not\nconnected. Their hand drawing\nhad its ~OE on +5 V.', 49.53, 154.94)
     for i, (chip, letter, name) in enumerate(DISPLAYS):
         by = 40.64 + i * 74.93
         s.box(100.33, by, 405.13 if i < 2 else 299.72, by + 71.12, f'{chip}: display {letter}, {name}')
