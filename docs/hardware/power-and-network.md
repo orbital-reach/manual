@@ -70,12 +70,22 @@ The pages after this one go down to each wire:
       adapter** in a blue USB socket, and one straight to the control
       panel's computer, in the station computer's own network socket.
 
-## Network
+## Network and USB Cables { #network }
 
-![The router in the middle. Cabled to it: the station computer, the camera computer and the arm's own computer. The control panel's computer is cabled to the station computer, not to the router. On the router's Wi-Fi: the three smart plugs and the lights board. The flashlight board is not on the network: it is plugged into the arm's USB strip.](images/network.svg)
+![The router in the middle. Cabled to it: the station computer, the camera computer and the arm's own computer. The control panel's computer is cabled to the station computer, not to the router. The game controller, keyboard and mouse are on the station computer's USB. On the router's Wi-Fi: the three smart plugs and the lights board. Below the camera computer, by USB: the cameras' USB hub, and into the hub the four corner cameras, front-left, front-right, back-left and back-right. Beside the arm, by USB: the arm's USB strip, and into the strip the wrist camera, the overhead camera, the flashlight board, and the lidar while it is the tool.](images/network.svg)
 
 - **Cabled to the router:** the station computer, the camera computer and
   the arm's own computer.
+- **The four corner cameras** plug into the **cameras' USB hub**, which
+  has its own power supply, on plug 1, and one USB cable to the camera
+  computer. Each camera stays in its own socket on the hub: after a cord
+  has been moved, the camera computer's
+  [Check-Only Run](../maintain/replace-the-camera-computer.md#check-only-run)
+  says whether each camera is where it should be.
+- **The wrist and overhead cameras, the flashlight board and the lidar**
+  plug into the **arm's USB strip**, which has its own power supply, on
+  plug 2, and one USB cable to the arm. Which of them needs its own
+  socket: [Arm Cords](arm-cords.md).
 - **The control panel's computer is cabled straight to the station
   computer**, not to the router: from the Ethernet socket of the
   panel's computer, inside the panel, to the station computer's own

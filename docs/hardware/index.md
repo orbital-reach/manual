@@ -33,8 +33,9 @@ the wiring, and use electronics words (pins, chips, voltages) without
 explaining them.
 
 - [Power and Network](power-and-network.md): what each smart plug powers,
-  what the emergency stop cuts, what is cabled to what, and the control
-  station's power and cables.
+  what the emergency stop cuts, what is cabled to what (the network, and
+  the USB cables to the cameras' hub and the arm's USB strip), and the
+  control station's power and cables.
 - [Control Panel Wiring](control-panel-wiring.md): the panel's computer
   and its two boards, its schematic, drawn in KiCad, and which part and
   light is on which pin.
