@@ -193,4 +193,4 @@ Other brands work too.
 | Model Magic | moon rocks | [on Amazon](https://www.amazon.com/dp/B0BDM5WLQX) |
 
 The team's full guide, with photos, is in the project's archive:
-[Teacher Guides](https://github.com/orbital-reach/archive/tree/main/guides).
+[Payloads and Backdrops](https://github.com/orbital-reach/archive/tree/main/payloads-and-backdrops).

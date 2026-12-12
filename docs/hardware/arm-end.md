@@ -113,5 +113,5 @@ camera and four for each tool stack; the screws; the camera; the flashlight
 The team's SolidWorks assemblies of the plate, alone and with the lidar
 or the magnet (`assem_arm-end_empty_v1`, `assem_arm-end_lidar_v1`,
 `assem_arm-end_magnet_v1`), are in the project archive, in
-[`cad/2026-12-11-me4783`](https://github.com/orbital-reach/archive/tree/main/cad/2026-12-11-me4783),
+[`arm/end-plate/cad`](https://github.com/orbital-reach/archive/tree/main/arm/end-plate/cad),
 with every part they use.

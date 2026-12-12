@@ -64,7 +64,7 @@ open each and choose the one that looks like the part you are replacing.
 
 Every other part the project bought, the panel's chips and displays
 among them, is in its purchase log, with a link for each: in the
-project's archive, under fabrication (see
+project's archive, under project (see
 [Project Records](../records/index.md#archive)).
 
 ### Files for the Cover, Top and Shelf { #files }
@@ -244,11 +244,11 @@ next.
 
 The builders' guides to building and repairing the panel, with pictures,
 are in the project's archive:
-[Teacher Guides](https://github.com/orbital-reach/archive/tree/main/guides).
+[Control Panel](https://github.com/orbital-reach/archive/tree/main/control-panel#guides).
 Every file for building a new panel box (its walls, top, rails, clear
 cover, printed top and shelf, and a 3D model of it) is there too:
-[Control Panel Build Files](https://github.com/orbital-reach/archive/tree/main/fabrication/2026-12-11-control-panel-build-files).
+[Control Panel Build Files](https://github.com/orbital-reach/archive/tree/main/control-panel/box/2026-12-11-build-files).
 So are drawings of the box, with every hole's place and size (useful
 when a new control needs a different hole), and a SolidWorks model of it:
-[Control Panel Drawings](https://github.com/orbital-reach/archive/blob/main/fabrication/2026-12-11-control-panel-mechanical-drawings.pdf)
-and [Control Panel Box CAD](https://github.com/orbital-reach/archive/tree/main/cad/2026-12-11-control-panel-box).
+[Control Panel Drawings](https://github.com/orbital-reach/archive/blob/main/control-panel/box/2026-12-11-control-panel-mechanical-drawings.pdf)
+and [Control Panel Box CAD](https://github.com/orbital-reach/archive/tree/main/control-panel/box/cad).

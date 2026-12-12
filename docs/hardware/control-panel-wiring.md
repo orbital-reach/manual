@@ -100,7 +100,7 @@ schematic and the tables below**:
 
 The builders later drew the panel in KiCad too (revision 4, dated
 2026-12-10; its PDF is in the project's
-[archive](https://github.com/orbital-reach/archive/tree/main/diagrams#control-panel)).
+[archive](https://github.com/orbital-reach/archive/tree/main/control-panel#schematic)).
 It agrees with points 1, 2 and 4 above. It does not say which control or
 light is on which pin of the chips, and names the controls only by number:
 the tables below, measured on the panel, say which part is where. The
