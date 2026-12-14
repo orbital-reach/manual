@@ -32,8 +32,8 @@ computers and the network that joins them. In them:
 and what it cost. [Future Ideas](https://github.com/orbital-reach/archive/tree/main/future-ideas) holds the team's
 ideas for future projects and for lessons.
 
-Each drawing there is kept once. Where it differs from this manual, this
-manual is the newer one.
+Where a drawing or guide there differs from this manual, go by this
+manual: it is kept up to date.
 
 If the link asks you to sign in, the archive has been made private: sign
 in with the organization's own account
