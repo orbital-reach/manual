@@ -63,9 +63,9 @@ open each and choose the one that looks like the part you are replacing.
 | Indicator light | lights A to J | Amazon: [blue](https://www.amazon.com/dp/B0D3SWQQ64), [red](https://www.amazon.com/dp/B0D3T1PF6W) |
 
 Every other part the project bought, the panel's chips and displays
-among them, is in its purchase log, with a link for each: in the
-project's archive, under project (see
-[Project Records](../records/index.md#archive)).
+among them, is in its purchase log, with a link for each, in the
+project's archive: [Purchase Log](https://github.com/orbital-reach/archive/tree/main/reports-and-logs#purchase-log)
+(see also [Project Records](../records/index.md#archive)).
 
 ### Files for the Cover, Top and Shelf { #files }
 

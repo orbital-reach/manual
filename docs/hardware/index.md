@@ -45,8 +45,8 @@ explaining them.
   on the arm, with the flashlight, the door switch, the motion sensor and
   the magnet.
 - [Project Records](../records/index.md#archive): the project's archive,
-  with a copy of every drawing here, the control panel's circuit board,
-  and the network's addresses.
+  with a copy of every drawing here, how each part was built, and the
+  network's addresses.
 
 ### Arm Tools
 

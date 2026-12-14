@@ -75,8 +75,10 @@ is not this one.
 
 ### Where the Panel Differs From the Builders' Drawing
 
-The panel's builders drew it by hand as they built it. The schematic
-follows the panel as tested since. Where the two differ, **go by the
+The panel's builders drew it by hand as they built it (the drawing is in
+the project's
+[archive](https://github.com/orbital-reach/archive/tree/main/control-station/control-panel#the-builders-drawings)).
+The schematic follows the panel as tested since. Where the two differ, **go by the
 schematic and the tables below**:
 
 1. **Switch 1 (OFF / ON) is on the Pi's pin 5** (GPIO 3) and ground, not
