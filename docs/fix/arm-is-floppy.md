@@ -54,7 +54,7 @@ there stops the whole arm from answering.
    gripper's cable completely, and open the station again. If the arm is
    stiff now, the gripper
    or its cable is the problem: leave it unplugged and
-   [call for help](index.md#when-to-call-for-help).
+   [call for help](../help.md).
 
     **Classes can go on without the gripper.** Take it off the arm, and
     choose **Nothing** for **TOOL**, as in

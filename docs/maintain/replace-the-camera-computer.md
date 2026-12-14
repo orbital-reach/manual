@@ -19,7 +19,7 @@ computer, the card has failed too: make a new card for the new board.
     this page have only been tried against a pretend one. The times
     on this page are estimates. If anything differs from this page,
     stop there, and see
-    [Getting Help](../fix/index.md#when-to-call-for-help).
+    [Getting Help](../help.md).
 
 !!! danger "Buy the same model"
     **Raspberry Pi 4 Model B**, with 4 GB of memory or more (the one there
@@ -235,7 +235,7 @@ Every line it prints starts with a mark:
 |---|---|
 | **[ OK ]** | as it should be |
 | **[FAIL]** | must be fixed before the station can use the camera computer |
-| **[WARN]** | the cameras can be used, but something is worth looking into, for example that the camera computer was short of power: [Getting Help](../fix/index.md#when-to-call-for-help) |
+| **[WARN]** | the cameras can be used, but something is worth looking into, for example that the camera computer was short of power: [Getting Help](../help.md) |
 | **[ -- ]** | worth knowing; nothing to do |
 
 It keeps a record of each run. Its last line says where, in a folder called

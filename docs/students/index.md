@@ -9,7 +9,7 @@ panel.
     These pages were written from the station's software on 2026-12-09,
     and nobody has yet followed them with students at the control panel.
     If the exhibit does something a page does not say, follow the exhibit,
-    and see [Getting Help](../fix/index.md#when-to-call-for-help).
+    and see [Getting Help](../help.md).
 
 | Page | What it tells students | Where to keep it |
 |---|---|---|

@@ -67,4 +67,4 @@ The loading screen goes away by itself once the station is up.
 station tried and stopped, and the lines above that message say why. Take
 a photo of the window, press **Enter** to close it, and try the
 **Arm Station** icon once more. If it stops again,
-[call for help](index.md#when-to-call-for-help) and send the photo.
+[call for help](../help.md) and send the photo.

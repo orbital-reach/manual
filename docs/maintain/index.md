@@ -52,4 +52,4 @@ computer.
 ## Getting Help
 
 If a page's steps did not work, stop there and call for help: see
-[Getting Help](../fix/index.md#when-to-call-for-help).
+[Getting Help](../help.md).

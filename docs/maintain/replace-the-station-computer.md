@@ -28,7 +28,7 @@ teachers made are lost: call for help.
     this page have only been tried against a pretend one. The times
     on this page are estimates. If anything differs from this page,
     stop there, and see
-    [Getting Help](../fix/index.md#when-to-call-for-help).
+    [Getting Help](../help.md).
 
 !!! danger "Buy a computer like it"
     Best: another **Dell OptiPlex 5060** (refurbished ones are sold).
@@ -251,7 +251,7 @@ Every line it prints starts with a mark:
 |---|---|
 | **[ OK ]** | as it should be |
 | **[FAIL]** | must be fixed before the station can run on this computer |
-| **[WARN]** | the station can run, but something is worth looking into: [Getting Help](../fix/index.md#when-to-call-for-help) |
+| **[WARN]** | the station can run, but something is worth looking into: [Getting Help](../help.md) |
 | **[ -- ]** | worth knowing; nothing to do |
 
 It keeps a record of each run. Its last line says where, in a folder called

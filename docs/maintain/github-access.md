@@ -22,7 +22,7 @@ the whole organization on to whoever looks after the exhibit next.
     The button names are from GitHub's, Duo's and Google's own help pages,
     linked below. If a screen differs from this page, follow that
     company's help pages; if they do not help, see
-    [Getting Help](../fix/index.md#when-to-call-for-help).
+    [Getting Help](../help.md).
 
 ## Who Can Open What
 

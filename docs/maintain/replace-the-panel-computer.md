@@ -18,7 +18,7 @@ The panel's card has moved to a new board before, and worked as it was.
     Nobody has replaced the panel's computer with this page yet, and its
     set-up program has only been tried against a pretend one. If
     anything differs from this page, stop there, and see
-    [Getting Help](../fix/index.md#when-to-call-for-help).
+    [Getting Help](../help.md).
 
 !!! danger "Buy the same model"
     **Raspberry Pi 3 Model B+**. The panel's wiring is made for its 40-pin
@@ -132,7 +132,7 @@ is not on this public website.
 
 Every line it prints starts with a mark: **[ OK ]** as it should be,
 **[FAIL]** must be fixed, **[WARN]** the panel works, but something is
-worth looking into ([Getting Help](../fix/index.md#when-to-call-for-help)),
+worth looking into ([Getting Help](../help.md)),
 **[ -- ]** worth knowing. It keeps a record of each run in a folder called
 `new_panel_pi_setup`; its last line says where.
 

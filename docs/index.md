@@ -20,6 +20,11 @@ teach with it, and how to make new parts yourself.
     clear of it while it is switched on, and never reach into the enclosure
     while it is moving.
 
+!!! question "Need help?"
+    If something on the exhibit is not working, find it in
+    [Troubleshooting](fix/index.md). If its steps do not fix it,
+    [Getting Help](help.md) says where to look next and who to contact.
+
 ## Manual Sections
 
 <div class="grid cards" markdown>
@@ -96,5 +101,6 @@ teach with it, and how to make new parts yourself.
     This manual works without it. The station computer has its own copy,
     and you can download one for your own computer, or the whole manual
     as one PDF file to save or print: [Offline Copy](read-offline.md). The
-    [Running the Exhibit](operate/index.md), [Troubleshooting](fix/index.md)
-    and [Maintenance](maintain/index.md) sections are also printed in the binder kept with the exhibit.
+    [Running the Exhibit](operate/index.md), [Troubleshooting](fix/index.md),
+    [Getting Help](help.md) and [Maintenance](maintain/index.md) sections are
+    also printed in the binder kept with the exhibit.

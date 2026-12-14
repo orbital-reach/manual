@@ -51,7 +51,7 @@ ON**). If it does not:
   socket on the arm's USB strip, with the arm's plug off: see
   [Arm Cords](../hardware/arm-cords.md#base-connections).
 - **A corner camera:** try **RESTART CAMERAS** once. If it is still on
-  STANDBY afterwards, [call for help](index.md#when-to-call-for-help).
+  STANDBY afterwards, [call for help](../help.md).
 
 ## Colour Tint { #colour-tint }
 

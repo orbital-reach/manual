@@ -14,7 +14,7 @@ station computer.
     Nobody has replaced a smart plug with this page yet, and its program
     has only been tried against a pretend one. The times on this page are
     estimates. If anything differs from this page, stop there, and see
-    [Getting Help](../fix/index.md#when-to-call-for-help).
+    [Getting Help](../help.md).
 
 !!! danger "Buy the same model"
     A **Linkind Matter smart plug**, the model the exhibit has. **Matter**

@@ -79,7 +79,7 @@ they appear on the station's screens. If you are new to the exhibit, read
 :   The team's own technical write-up of how the exhibit was built and
     what went wrong, kept with its code, on the station computer and on
     GitHub. Long and technical. See
-    [Getting Help](fix/index.md#when-to-call-for-help).
+    [Getting Help](help.md).
 
 **Exploration Descent**
 :   A landing game a mission can offer on its last page, for a group
@@ -241,7 +241,7 @@ they appear on the station's screens. If you are new to the exhibit, read
 **Team**
 :   The Georgia Tech students who designed and built the exhibit in 2026,
     and wrote its engineering notes: "the team" in this manual. They may
-    not be reachable later: see [Getting Help](fix/index.md#when-to-call-for-help).
+    not be reachable later: see [Getting Help](help.md).
 
 **Terminal**
 :   A window for typing commands into a computer, opened on the station

@@ -61,6 +61,7 @@ nav = [
       { "No Camera Picture" = "fix/no-camera-picture.md" },
       { "Lost Passwords" = "fix/lost-passwords.md" },
   ] },
+  { "Getting Help" = "help.md" },
   { "Maintenance" = [
       "maintain/index.md",
       { "Restarts, Power and Commands" = [

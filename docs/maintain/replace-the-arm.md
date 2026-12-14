@@ -14,7 +14,7 @@ whatever opens the arm's base bolts and the plate's screws.
     Nobody has replaced the arm yet, and the set-up program has only
     been tried against a pretend arm. If anything differs from this
     page, stop there, and see
-    [Getting Help](../fix/index.md#when-to-call-for-help).
+    [Getting Help](../help.md).
 
 !!! danger "Buy the same model"
     **myCobot 280 JN**, by Elephant Robotics: the one with the Jetson Nano
@@ -115,7 +115,7 @@ Every line it prints starts with a mark:
 |---|---|
 | **[ OK ]** | as it should be |
 | **[FAIL]** | must be fixed before the station can use the arm |
-| **[WARN]** | the arm can be used, but something is worth looking into, for example that the new arm's software is a different version from the old one's: [Getting Help](../fix/index.md#when-to-call-for-help) |
+| **[WARN]** | the arm can be used, but something is worth looking into, for example that the new arm's software is a different version from the old one's: [Getting Help](../help.md) |
 | **[ -- ]** | worth knowing; nothing to do |
 
 It keeps a record of each run. Its last line says where, in a folder called

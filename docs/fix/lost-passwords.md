@@ -15,7 +15,7 @@ replaced by someone at the exhibit. This page says how.
 !!! warning "Not yet tried"
     The steps on this page have not been followed with the real exhibit.
     If anything differs from this page, stop there, and see
-    [Getting Help](index.md#when-to-call-for-help).
+    [Getting Help](../help.md).
 
 ## Each Password
 

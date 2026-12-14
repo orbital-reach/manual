@@ -10,7 +10,7 @@ carries only the internet.
 !!! warning "Not yet tried"
     These steps have not been followed by a teacher. If anything differs
     from this page, stop there, and see
-    [Getting Help](../fix/index.md#when-to-call-for-help).
+    [Getting Help](../help.md).
 
 ## Jobs That Need Internet
 
@@ -62,7 +62,7 @@ icon or from the station's **Options** menu, it shows the new copy.
 |---|---|---|
 | **Could not resolve host: github.com** | The station computer has no internet | Join the hotspot again, then paste the command again |
 | **could not fetch the PDF** | The copy was built, but the one-file PDF was not downloaded | Paste the command again once the internet works. The rest of the copy is up to date |
-| anything else | | [Getting Help](../fix/index.md#when-to-call-for-help) |
+| anything else | | [Getting Help](../help.md) |
 
 ## Updating the Station's Code { #updating-the-code }
 
@@ -106,10 +106,10 @@ only, not the camera computer or the control panel computer.
 | It says | What happened | Do this |
 |---|---|---|
 | **Could not resolve host: github.com** | The station computer has no internet | Join the hotspot again, then step 3 again |
-| **Not possible to fast-forward** | The station computer has changes of its own that GitHub does not have. Nothing was changed | Open the station again: it runs the code it had. Then see [Getting Help](../fix/index.md#when-to-call-for-help) |
+| **Not possible to fast-forward** | The station computer has changes of its own that GitHub does not have. Nothing was changed | Open the station again: it runs the code it had. Then see [Getting Help](../help.md) |
 | **Your local changes to the following files would be overwritten** | A file of the code was changed on the station computer itself. Nothing was changed | The same |
 | **the build FAILED** | The new code did not build | [Going Back to the Code Before](#going-back), below |
-| anything else | | [Getting Help](../fix/index.md#when-to-call-for-help) |
+| anything else | | [Getting Help](../help.md) |
 
 ### Going Back to the Code Before { #going-back }
 
