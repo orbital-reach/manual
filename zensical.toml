@@ -61,7 +61,6 @@ nav = [
       { "No Camera Picture" = "fix/no-camera-picture.md" },
       { "Lost Passwords" = "fix/lost-passwords.md" },
   ] },
-  { "Getting Help" = "help.md" },
   { "Maintenance" = [
       "maintain/index.md",
       { "Restarts, Power and Commands" = [
@@ -135,6 +134,7 @@ nav = [
   { "Software Docs" = "software/index.md" },
   { "Offline Copy" = "read-offline.md" },
   { "Project Records" = "records/index.md" },
+  { "Getting Help" = "help.md" },
 ]
 
 [project.theme]
