@@ -244,11 +244,11 @@ next.
 
 The builders' guides to building and repairing the panel, with pictures,
 are in the project's archive:
-[Control Panel](https://github.com/orbital-reach/archive/tree/main/control-panel#guides).
+[Control Panel](https://github.com/orbital-reach/archive/tree/main/control-station/control-panel#guides).
 Every file for building a new panel box (its walls, top, rails, clear
 cover, printed top and shelf, and a 3D model of it) is there too:
-[Control Panel Build Files](https://github.com/orbital-reach/archive/tree/main/control-panel/box/2026-12-11-build-files).
+[Control Panel Build Files](https://github.com/orbital-reach/archive/tree/main/control-station/control-panel/box/build-files).
 So are drawings of the box, with every hole's place and size (useful
 when a new control needs a different hole), and a SolidWorks model of it:
-[Control Panel Drawings](https://github.com/orbital-reach/archive/blob/main/control-panel/box/2026-12-11-control-panel-mechanical-drawings.pdf)
-and [Control Panel Box CAD](https://github.com/orbital-reach/archive/tree/main/control-panel/box/cad).
+[Control Panel Drawings](https://github.com/orbital-reach/archive/blob/main/control-station/control-panel/box/control-panel-mechanical-drawings.pdf)
+and [Control Panel Box CAD](https://github.com/orbital-reach/archive/tree/main/control-station/control-panel/box/cad).

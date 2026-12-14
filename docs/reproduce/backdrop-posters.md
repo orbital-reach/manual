@@ -247,5 +247,5 @@ the set.
 | A dark line where the walls meet the floor in a preview | Usually only in the preview, not the print: ask Claude to check the print file itself. |
 
 The team's original guides, with pictures, are in the project's archive:
-[Payloads and Backdrops](https://github.com/orbital-reach/archive/tree/main/payloads-and-backdrops)
+[Payloads and Backdrops](https://github.com/orbital-reach/archive/tree/main/enclosure#payloads-and-backdrops)
 and [Enclosure](https://github.com/orbital-reach/archive/tree/main/enclosure#guide).
